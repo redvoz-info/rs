@@ -18,8 +18,8 @@ API_URL = "https://www.srbvoz.rs/wp-json/wp/v2/info_post?per_page=10"
 SITE_URL = "https://w3.srbvoz.rs/redvoznje"
 STATE_FILE = "seen_news.json"
 
-START_HOUR = 8             # Начало отправки: 08:00
-END_HOUR = 20              # Конец отправки: 19:00 (ночной режим)
+START_HOUR = 6             # Начало отправки: 06:00
+END_HOUR = 22              # Конец отправки: 22:00 (ночной режим)
 REQUEST_DELAY = 5          # Пауза 5 секунд при задержке ответа сервера
 MAX_RETRIES = 3
 TIMEZONE = ZoneInfo("Europe/Belgrade")
