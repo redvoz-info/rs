@@ -1,7 +1,8 @@
 import os
+import re
 import json
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
@@ -17,6 +18,13 @@ VIBER_USER_ID = os.environ.get("VIBER_USER_ID", "").strip()
 API_URL = "https://www.srbvoz.rs/wp-json/wp/v2/info_post?per_page=10"
 SITE_URL = "https://w3.srbvoz.rs/redvoznje"
 STATE_FILE = "seen_news.json"
+STATUS_DIR = "data/status"
+STATUS_FILES = {
+    "cancellations": os.path.join(STATUS_DIR, "cancellations.json"),
+    "delays": os.path.join(STATUS_DIR, "delays.json"),
+    "replacements": os.path.join(STATUS_DIR, "replacements.json"),
+    "changes": os.path.join(STATUS_DIR, "changes.json"),
+}
 
 START_HOUR = 6             # Начало отправки: 06:00
 END_HOUR = 22              # Конец отправки: 22:00 (ночной режим)
@@ -156,9 +164,210 @@ def send_to_viber(text: str):
         print(f"Viber ошибка запроса: {e}")
 
 
+def _load_status_file(filepath: str) -> dict:
+    # Загружаем JSON-файл статусов; при отсутствии возвращаем пустой словарь
+    if os.path.exists(filepath):
+        with open(filepath, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            if isinstance(data, dict):
+                return data
+    return {}
+
+
+def _save_status_file(filepath: str, data: dict):
+    # Сохраняем JSON-файл статусов с отсортированными ключами
+    os.makedirs(os.path.dirname(filepath), exist_ok=True)
+    with open(filepath, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2, sort_keys=True)
+        f.write("\n")
+
+
+def rotate_status_files(now: datetime | None = None):
+    # Удаляем записи старше вчерашнего дня по времени Europe/Belgrade
+    current_date = (now or datetime.now(TIMEZONE)).date()
+    cutoff_date = current_date - timedelta(days=1)
+
+    for filepath in STATUS_FILES.values():
+        if not os.path.exists(filepath):
+            continue
+        data = _load_status_file(filepath)
+        filtered = {}
+        changed = False
+        for date_key, trains in data.items():
+            try:
+                parsed_date = datetime.strptime(date_key, "%Y-%m-%d").date()
+            except ValueError:
+                changed = True
+                continue
+            if parsed_date >= cutoff_date:
+                filtered[date_key] = trains
+            else:
+                changed = True
+
+        if changed:
+            _save_status_file(filepath, filtered)
+            print(f"Ротация статусов: обновлён {filepath}")
+
+
+def _detect_status_file(first_line: str) -> str | None:
+    # Определяем целевой файл статусов по префиксу первой строки
+    line = first_line.strip()
+    if line.startswith("❌ ОТМЕНА"):
+        return STATUS_FILES["cancellations"]
+    if line.startswith("⏳ ОПОЗДАНИЕ"):
+        return STATUS_FILES["delays"]
+    if line.startswith("🚌 ЗАМЕНА"):
+        return STATUS_FILES["replacements"]
+    if line.startswith("⚠️ ИЗМЕНЕНИЕ") or line.startswith("⚠ ИЗМЕНЕНИЕ"):
+        return STATUS_FILES["changes"]
+    return None
+
+
+def _extract_event_dates(ru_text: str, now: datetime | None = None) -> list[str]:
+    # Извлекаем дату (ДД.ММ.ГГГГ) или диапазон дат (ДД.ММ.ГГГГ–ДД.ММ.ГГГГ) из скобок
+    today = (now or datetime.now(TIMEZONE)).date()
+    first_line = ru_text.strip().splitlines()[0] if ru_text.strip() else ""
+
+    # Сначала проверяем диапазон дат в скобках
+    range_match = re.search(
+        r"\(\s*(\d{2}\.\d{2}\.\d{4})\s*[–—-]\s*(\d{2}\.\d{2}\.\d{4})\s*\)",
+        first_line,
+    ) or re.search(
+        r"\(\s*(\d{2}\.\d{2}\.\d{4})\s*[–—-]\s*(\d{2}\.\d{2}\.\d{4})\s*\)",
+        ru_text,
+    )
+    if range_match:
+        try:
+            start_d = datetime.strptime(range_match.group(1), "%d.%m.%Y").date()
+            end_d = datetime.strptime(range_match.group(2), "%d.%m.%Y").date()
+            if start_d > end_d:
+                start_d, end_d = end_d, start_d
+            # Ограничиваем диапазон 60 днями на случай опечатки в новости
+            span = min((end_d - start_d).days, 60)
+            return [(start_d + timedelta(days=i)).isoformat() for i in range(span + 1)]
+        except ValueError:
+            pass
+
+    # Иначе ищем одиночную дату в скобках
+    single_match = re.search(r"\(\s*(\d{2}\.\d{2}\.\d{4})\s*\)", first_line) or re.search(
+        r"\(\s*(\d{2}\.\d{2}\.\d{4})\s*\)", ru_text
+    )
+    if single_match:
+        try:
+            parsed = datetime.strptime(single_match.group(1), "%d.%m.%Y").date()
+            return [parsed.isoformat()]
+        except ValueError:
+            pass
+
+    return [today.isoformat()]
+
+
+def _extract_trains_and_descriptions(ru_text: str, raw_serbian_text: str) -> dict[str, str]:
+    # Извлекаем номера поездов и описание статуса из переведённого русского текста
+    lines = [line.strip() for line in ru_text.strip().splitlines() if line.strip()]
+    if not lines:
+        return {}
+
+    body_lines = lines[1:]
+    bullet_lines = [line for line in body_lines if line.startswith(("-", "•"))]
+    non_bullet_lines = [line for line in body_lines if not line.startswith(("-", "•"))]
+    base_description = non_bullet_lines[-1] if non_bullet_lines else ""
+
+    trains_map: dict[str, str] = {}
+
+    # Обрабатываем строки-списки поездов
+    for bline in bullet_lines:
+        clean_line = re.sub(r"\b\d{2}\.\d{2}\.\d{4}\b", "", bline)
+        nums = []
+        for grp in re.findall(r"№\s*(\d{3,5}(?:\s*[,и&]\s*\d{3,5})*)", clean_line):
+            nums.extend(re.findall(r"\d{3,5}", grp))
+        if not nums:
+            nums = re.findall(r"\b\d{4,5}\b", clean_line)
+
+        # Проверяем, есть ли в конце строки индивидуальное примечание в скобках (не время)
+        extra_note = ""
+        tail_match = re.search(r"\(([^()]+)\)\s*$", bline)
+        if tail_match:
+            candidate = tail_match.group(1).strip()
+            if not re.fullmatch(r"[\d:,\s–—-]+", candidate):
+                extra_note = candidate
+
+        if base_description and extra_note and extra_note.lower() not in base_description.lower():
+            desc = f"{base_description} ({extra_note})"
+        elif base_description:
+            desc = base_description
+        else:
+            desc = bline.lstrip("-• ").strip()
+
+        for num in nums:
+            trains_map[num] = desc
+
+    # Если поездов не нашлось в строках со списком — ищем по всему телу ru_text
+    if not trains_map:
+        body_no_dates = re.sub(r"\b\d{2}\.\d{2}\.\d{4}\b", "", "\n".join(body_lines))
+        nums = []
+        for grp in re.findall(r"№\s*(\d{3,5}(?:\s*[,и&]\s*\d{3,5})*)", body_no_dates):
+            nums.extend(re.findall(r"\d{3,5}", grp))
+        if not nums:
+            nums = re.findall(r"\b\d{4,5}\b", body_no_dates)
+        desc = base_description or lines[0]
+        for num in nums:
+            trains_map[num] = desc
+
+    # Резервный поиск номеров поездов в исходном сербском тексте, если в ru_text их не оказалось
+    if not trains_map and raw_serbian_text:
+        sr_no_dates = re.sub(r"\b\d{1,2}\.\d{1,2}\.\d{4}\.?", "", raw_serbian_text)
+        nums = re.findall(r"(?:br\.|broj\w*|voz\w*)\s*(\d{3,5})", sr_no_dates, flags=re.IGNORECASE)
+        desc = base_description or lines[0]
+        for num in nums:
+            trains_map[num] = desc
+
+    return trains_map
+
+
+def update_train_statuses(ru_text: str, raw_serbian_text: str):
+    # Сохраняем распарсенный статус поездов в соответствующий JSON-файл в data/status/
+    if not ru_text or not ru_text.strip():
+        return
+
+    first_line = ru_text.strip().splitlines()[0]
+    target_file = _detect_status_file(first_line)
+    if not target_file:
+        print(f"Статус не распознан для строки: {first_line}")
+        return
+
+    now = datetime.now(TIMEZONE)
+    cutoff_date = now.date() - timedelta(days=1)
+    date_keys = _extract_event_dates(ru_text, now=now)
+    trains_map = _extract_trains_and_descriptions(ru_text, raw_serbian_text)
+    if not trains_map:
+        print(f"Номера поездов не найдены, пропуск записи статуса ({target_file})")
+        return
+
+    data = _load_status_file(target_file)
+    written_dates = []
+    for date_key in date_keys:
+        parsed_date = datetime.strptime(date_key, "%Y-%m-%d").date()
+        if parsed_date < cutoff_date:
+            continue
+        day_bucket = data.setdefault(date_key, {})
+        day_bucket.update(trains_map)
+        written_dates.append(date_key)
+
+    if written_dates:
+        _save_status_file(target_file, data)
+        print(
+            f"Статусы обновлены в {target_file}: даты {written_dates}, "
+            f"поезда {list(trains_map.keys())}"
+        )
+
+
 def main():
     now = datetime.now(TIMEZONE)
     print(f"[{now.strftime('%Y-%m-%d %H:%M:%S')}] Запуск проверки...")
+
+    # Ротация файлов статусов выполняется при каждом запуске
+    rotate_status_files(now)
 
     if not (START_HOUR <= now.hour < END_HOUR):
         print(f"Ночной режим (рабочие часы {START_HOUR}:00 - {END_HOUR}:00). Выход.")
@@ -174,6 +383,8 @@ def main():
         summaries = translate_and_shorten(item["text"], fallback_date=post_date)
         ru_text = summaries.get("ru", "")
         sr_text = summaries.get("sr", "")
+
+        update_train_statuses(ru_text, item["text"])
 
         tg_message = (
             f"{ru_text}\n\n"
