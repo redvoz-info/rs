@@ -183,8 +183,7 @@ def main():
 
         viber_message = (
             f"{sr_text}\n\n"
-            f"Detaljnije: {item['link']}\n"
-            f"Red vožnje: {SITE_URL}"
+            f"Detaljnije: https://www.srbvoz.rs/?p={item['id']}"
         )
         send_to_viber(viber_message)
 
