@@ -30,6 +30,8 @@ START_HOUR = 6             # Начало отправки: 06:00
 END_HOUR = 22              # Конец отправки: 22:00 (ночной режим)
 REQUEST_DELAY = 5          # Пауза 5 секунд при задержке ответа сервера
 MAX_RETRIES = 3
+GEMINI_MODELS = ("gemini-3.5-flash-lite", "gemini-2.5-flash-lite")  # Основная и резервная модели
+GEMINI_RETRY_DELAYS = (10, 15)  # Паузы между повторными попытками при 503/сбое API
 TIMEZONE = ZoneInfo("Europe/Belgrade")
 
 client = genai.Client(api_key=GEMINI_API_KEY)
@@ -116,12 +118,33 @@ Example output JSON:
 News:
 {serbian_text}"""
 
-    res = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
-        contents=prompt,
-        config={"response_mime_type": "application/json"},
-    )
-    return json.loads(res.text.strip())
+    last_error = None
+    for model_name in GEMINI_MODELS:
+        total_attempts = len(GEMINI_RETRY_DELAYS) + 1
+        for attempt in range(1, total_attempts + 1):
+            try:
+                res = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config={"response_mime_type": "application/json"},
+                )
+                parsed = json.loads(res.text.strip())
+                if isinstance(parsed, dict) and parsed.get("ru"):
+                    return parsed
+                raise ValueError(f"Некорректный JSON-ответ модели {model_name}: {parsed}")
+            except Exception as exc:
+                last_error = exc
+                print(
+                    f"Gemini ошибка ({model_name}, попытка {attempt}/{total_attempts}): {exc}"
+                )
+                if attempt <= len(GEMINI_RETRY_DELAYS):
+                    delay = GEMINI_RETRY_DELAYS[attempt - 1]
+                    print(f"Ждём {delay} сек перед повтором...")
+                    time.sleep(delay)
+        if model_name != GEMINI_MODELS[-1]:
+            print(f"Переключение с модели {model_name} на резервную...")
+
+    raise last_error
 
 
 def send_to_telegram(text: str):
@@ -380,7 +403,13 @@ def main():
 
     for item in new_items:
         post_date = format_post_date(item.get("date", ""))
-        summaries = translate_and_shorten(item["text"], fallback_date=post_date)
+        try:
+            summaries = translate_and_shorten(item["text"], fallback_date=post_date)
+        except Exception as exc:
+            # Не добавляем ID в seen_news.json, чтобы новость обработалась при следующем запуске
+            print(f"Пропуск новости ID {item['id']} из-за сбоя Gemini API: {exc}")
+            continue
+
         ru_text = summaries.get("ru", "")
         sr_text = summaries.get("sr", "")
 
