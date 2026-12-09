@@ -101,19 +101,29 @@ def format_post_date(iso_date: str) -> str:
 
 def translate_and_shorten(serbian_text: str, fallback_date: str = "") -> dict:
     date_hint = fallback_date or datetime.now(TIMEZONE).strftime("%d.%m.%Y")
-    prompt = f"""Summarize this Srbijavoz train alert into concise Russian ("ru") and Serbian Latin ("sr") texts. Strip boilerplate ("Srbijavoz obaveštava...", "Zahvaljujemo se..."). No HTML tags.
+    prompt = f"""Extract the alert type, date, and train list from this Srbijavoz news into ultra-concise Russian ("ru") and Serbian Latin ("sr") texts. Strip all boilerplate ("Srbijavoz obaveštava...", "Zahvaljujemo se..."). No HTML tags.
 
-STRICT 3-BLOCK STRUCTURE FOR BOTH LANGUAGES:
-1) Line 1: ONLY status tag + event date in DD.MM.YYYY (or DD.MM.YYYY–DD.MM.YYYY; fallback: {date_hint}). NO colon, NO extra text on Line 1:
-   - Cancelled (full/partial): "❌ ОТМЕНА (DD.MM.YYYY)" / "❌ OTKAZANO (DD.MM.YYYY)"
-   - Delayed: "⏳ ОПОЗДАНИЕ (DD.MM.YYYY)" / "⏳ KAŠNJENJE (DD.MM.YYYY)"
-   - Bus replacement: "🚌 ЗАМЕНА (DD.MM.YYYY)" / "🚌 ZAMENA AUTOBUSOM (DD.MM.YYYY)"
-   - Other changes/restored traffic: "⚠️ ИЗМЕНЕНИЕ (DD.MM.YYYY)" / "⚠️ IZMENA (DD.MM.YYYY)"
-2) Train list: List EVERY mentioned train on its own line starting with "- " as: `- № <number> (<time>) <Origin> — <Destination>` (add brief route/delay note in brackets if applicable). Omit this block if no train numbers exist.
-3) Final line (AFTER train list): 1 short sentence summarizing the reason, BG:VOZ system, affected section, or change.
+CRITICAL CLASSIFICATION RULE (CLASSIFY BY BODY CONTENT, NOT HEADLINE):
+Srbijavoz titles almost ALL alerts as "Izmena saobraćaja..." ("Traffic change...") even when trains are actually cancelled!
+IGNORE the generic word "Izmena" in the headline and choose the status tag STRICTLY by what actually happens in the body, using this priority:
+1. "❌ ОТМЕНА (DD.MM.YYYY)" / "❌ OTKAZANO (DD.MM.YYYY)" — if ANY train will not run / is cancelled fully or on part of its route (e.g. "neće saobraćati", "izostaje", "otkazan", "otkazuje se", "ne saobraća", "obustavljen") WITHOUT a replacement bus.
+2. "🚌 ЗАМЕНА (DD.MM.YYYY)" / "🚌 ZAMENA AUTOBUSOM (DD.MM.YYYY)" — if a replacement bus ("autobuski prevoz", "organizovan autobus", "prevoz autobusima") is organized on all or part of the route.
+3. "⏳ ОПОЗДАНИЕ (DD.MM.YYYY)" / "⏳ KAŠNJENJE (DD.MM.YYYY)" — if trains are delayed ("kasni", "kašnjenje", "zakašnjenje").
+4. "⚠️ ИЗМЕНЕНИЕ (DD.MM.YYYY)" / "⚠️ IZMENA (DD.MM.YYYY)" — ONLY if no train is cancelled, replaced by bus, or delayed (e.g. schedule/stop shift, single-track works, or restored normal traffic).
 
-Example output JSON:
-{{"ru": "❌ ОТМЕНА (06.12.2026)\\n- № 8323 (14:20) Ресник — Овча\\n- № 8320 (14:20) Овча — Ресник\\nПо техническим причинам отменены поезда системы BG:VOZ", "sr": "❌ OTKAZANO (06.12.2026)\\n- № 8323 (14:20) Resnik — Ovča\\n- № 8320 (14:20) Ovča — Resnik\\nIz tehničkih razloga otkazani su vozovi iz sistema BG:VOZ"}}
+STRICT OUTPUT FORMAT FOR BOTH LANGUAGES:
+- Line 1: ONLY the status tag + event date in (DD.MM.YYYY) or (DD.MM.YYYY–DD.MM.YYYY); fallback date if not stated: {date_hint}. NO colon, NO extra text on Line 1.
+- Following lines: List EVERY mentioned train on its own line starting with "- " as: `- № <number> (<time>) <Origin> — <Destination>`.
+  - Add a brief note in parentheses ONLY when essential (e.g. partial cancellation section `(отменён на участке Ресник — Карађорђев парк)`, bus section `(автобус ...)`, or delay `(+25 мин)`).
+  - Do NOT add redundant notes like `(отменён)` or `(не будет курсировать)` when Line 1 is already `❌ ОТМЕНА`.
+- DO NOT write any summary, reason, or description paragraph after the train list! The message already includes a link to the official news, so do NOT repeat the news text or reason ("по техническим причинам...", "системы BG:VOZ...", etc.).
+- ONLY if the news mentions NO specific train numbers at all, write 1 very short line stating the affected route/station so the message is not empty.
+
+Example 1 (headline says "Izmena saobraćaja", body says trains won't run):
+{{"ru": "❌ ОТМЕНА (09.12.2026)\\n- № 8323 (14:20) Ресник — Овча\\n- № 8320 (14:20) Овча — Ресник", "sr": "❌ OTKAZANO (09.12.2026)\\n- № 8323 (14:20) Resnik — Ovča\\n- № 8320 (14:20) Ovča — Resnik"}}
+
+Example 2 (partial cancellation):
+{{"ru": "❌ ОТМЕНА (09.12.2026)\\n- № 8325 (15:00) Ресник — Овча (отменён на участке Ресник — Карађорђев парк)", "sr": "❌ OTKAZANO (09.12.2026)\\n- № 8325 (15:00) Resnik — Ovča (otkazan na relaciji Resnik — Karađorđev park)"}}
 
 News:
 {serbian_text}"""
@@ -285,6 +295,13 @@ def _extract_event_dates(ru_text: str, now: datetime | None = None) -> list[str]
     return [today.isoformat()]
 
 
+def _strip_dates_and_years(text: str) -> str:
+    # Убираем даты (ДД.ММ.ГГГГ) и упоминания года («2026 года», «2026. godine»), чтобы год не принимался за номер поезда
+    cleaned = re.sub(r"\b\d{1,2}\.\d{1,2}\.\d{4}\.?", "", text)
+    cleaned = re.sub(r"\b20\d{2}\.?\s*(?:г\.?|год\w*|god\w*)", "", cleaned, flags=re.IGNORECASE)
+    return cleaned
+
+
 def _extract_trains_and_descriptions(ru_text: str, raw_serbian_text: str) -> dict[str, str]:
     # Извлекаем номера поездов и описание статуса из переведённого русского текста
     lines = [line.strip() for line in ru_text.strip().splitlines() if line.strip()]
@@ -300,7 +317,7 @@ def _extract_trains_and_descriptions(ru_text: str, raw_serbian_text: str) -> dic
 
     # Обрабатываем строки-списки поездов
     for bline in bullet_lines:
-        clean_line = re.sub(r"\b\d{2}\.\d{2}\.\d{4}\b", "", bline)
+        clean_line = _strip_dates_and_years(bline)
         nums = []
         for grp in re.findall(r"№\s*(\d{3,5}(?:\s*[,и&]\s*\d{3,5})*)", clean_line):
             nums.extend(re.findall(r"\d{3,5}", grp))
@@ -319,29 +336,32 @@ def _extract_trains_and_descriptions(ru_text: str, raw_serbian_text: str) -> dic
             desc = f"{base_description} ({extra_note})"
         elif base_description:
             desc = base_description
+        elif extra_note:
+            desc = extra_note
         else:
-            desc = bline.lstrip("-• ").strip()
+            # Если описания нет — сохраняем пустую строку, чтобы кнопочный бот показал чистый тег статуса
+            desc = ""
 
         for num in nums:
             trains_map[num] = desc
 
     # Если поездов не нашлось в строках со списком — ищем по всему телу ru_text
     if not trains_map:
-        body_no_dates = re.sub(r"\b\d{2}\.\d{2}\.\d{4}\b", "", "\n".join(body_lines))
+        body_no_dates = _strip_dates_and_years("\n".join(body_lines))
         nums = []
         for grp in re.findall(r"№\s*(\d{3,5}(?:\s*[,и&]\s*\d{3,5})*)", body_no_dates):
             nums.extend(re.findall(r"\d{3,5}", grp))
         if not nums:
             nums = re.findall(r"\b\d{4,5}\b", body_no_dates)
-        desc = base_description or lines[0]
+        desc = base_description or ""
         for num in nums:
             trains_map[num] = desc
 
     # Резервный поиск номеров поездов в исходном сербском тексте, если в ru_text их не оказалось
     if not trains_map and raw_serbian_text:
-        sr_no_dates = re.sub(r"\b\d{1,2}\.\d{1,2}\.\d{4}\.?", "", raw_serbian_text)
+        sr_no_dates = _strip_dates_and_years(raw_serbian_text)
         nums = re.findall(r"(?:br\.|broj\w*|voz\w*)\s*(\d{3,5})", sr_no_dates, flags=re.IGNORECASE)
-        desc = base_description or lines[0]
+        desc = base_description or ""
         for num in nums:
             trains_map[num] = desc
 
