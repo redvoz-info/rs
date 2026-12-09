@@ -76,8 +76,8 @@
     { key: "changes", css: "change", label: "⚠️ IZMENA" },
   ];
 
-  const STORAGE_ROUTE_KEY = "srbvoz_red_voznje_route_v1";
-  const STORAGE_THEME_KEY = "srbvoz_red_voznje_theme_v1";
+  const STORAGE_ROUTE_KEY = "redvoz_route_v1";
+  const STORAGE_THEME_KEY = "redvoz_theme_v1";
   const MAX_TRAINS = 6;
 
   // Таблица точной транслитерации сербской кириллицы в сербскую латиницу
