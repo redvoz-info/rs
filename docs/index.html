@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f3f5f9" media="(prefers-color-scheme: light)">
+  <meta name="description" content="BG:VOZ i Srbijavoz — red vožnje, polasci uživo i aktuelna otkazivanja vozova.">
+  <title>RED VOŽNJE INFO — BG:VOZ i Srbijavoz</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5ed7'/%3E%3Cpath d='M18 16h28a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H18a6 6 0 0 1-6-6V22a6 6 0 0 1 6-6zm2 6v10h24V22H20zm4 16a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm16 0a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm-22 14h28l4 6H14l4-6z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">🚆</div>
+          <div class="brand-text">
+            <h1>RED VOŽNJE INFO</h1>
+            <p class="subtitle">BG:VOZ i Srbijavoz — red vožnje i aktuelna otkazivanja</p>
+          </div>
+        </div>
+        <button
+          id="themeToggle"
+          class="icon-btn"
+          type="button"
+          aria-label="Promeni temu"
+          title="Promeni temu"
+        >
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+        </button>
+      </div>
+
+      <div class="header-meta">
+        <div class="clock-pill" id="belgradeClock" aria-live="polite">
+          <span class="clock-dot" aria-hidden="true"></span>
+          <span id="clockText">Beograd: --:--</span>
+        </div>
+        <div class="day-pill" id="dayTypeBadge">—</div>
+      </div>
+
+      <nav id="modeTabs" class="mode-tabs" aria-label="Izbor sistema" hidden>
+        <button type="button" class="mode-tab active" data-mode="bg">BG:VOZ</button>
+        <button type="button" class="mode-tab" data-mode="sr">Soko i Regio</button>
+      </nav>
+    </header>
+
+    <main class="app-main">
+      <section class="route-card" aria-label="Izbor relacije">
+        <div class="field-group">
+          <label for="fromSelect" class="field-label">Polazak (Od)</label>
+          <div class="select-wrap">
+            <select id="fromSelect" class="station-select" aria-label="Stanica polaska"></select>
+          </div>
+        </div>
+
+        <div class="swap-row">
+          <button id="swapBtn" type="button" class="swap-btn">
+            <span aria-hidden="true">⇄</span> Obrni smer
+          </button>
+        </div>
+
+        <div class="field-group">
+          <label for="toSelect" class="field-label">Dolazak (Do)</label>
+          <div class="select-wrap">
+            <select id="toSelect" class="station-select" aria-label="Stanica dolaska"></select>
+          </div>
+        </div>
+      </section>
+
+      <section class="results-section" aria-label="Naredni polasci">
+        <div class="results-header">
+          <h2 id="routeHeading" class="results-title">Naredni polasci</h2>
+          <span id="resultsCount" class="results-count"></span>
+        </div>
+
+        <div id="statusBanner" class="status-banner" hidden></div>
+        <div id="trainsList" class="trains-list" aria-live="polite">
+          <div class="empty-card">Učitavanje reda vožnje…</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <button id="refreshBtn" type="button" class="refresh-btn">
+        <span class="refresh-icon" aria-hidden="true">🔄</span>
+        <span id="refreshLabel">Osveži podatke</span>
+      </button>
+
+      <p id="lastUpdated" class="last-updated">Osveženo: —</p>
+
+      <!-- Замени href ниже на точную ссылку-приглашение твоего Viber-канала -->
+      <a
+        id="viberLink"
+        class="viber-link"
+        href="https://invite.viber.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span aria-hidden="true">💬</span>
+        <span>Viber kanal: <strong>RED VOŽNJE INFO</strong></span>
+      </a>
+    </footer>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
