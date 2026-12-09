@@ -2,7 +2,7 @@
   "use strict";
 
   // Базовые пути к JSON-данным (относительно docs/ и fallback на raw.githubusercontent.com)
-  const RAW_BASE = "https://raw.githubusercontent.com/srbvozinfo/srbvoz_bot/main/data";
+  const RAW_BASE = "https://raw.githubusercontent.com/redvoz-info/rs/main/data";
   const LOCAL_BASE = "../data";
 
   const DATA_PATHS = {
