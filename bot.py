@@ -1,3 +1,4 @@
+import html
 import os
 import re
 import json
@@ -114,7 +115,7 @@ IGNORE the generic word "Izmena" in the headline and choose the status tag STRIC
 STRICT OUTPUT FORMAT FOR BOTH LANGUAGES:
 - Line 1: ONLY the status tag + event date in (DD.MM.YYYY) or (DD.MM.YYYY–DD.MM.YYYY); fallback date if not stated: {date_hint}. NO colon, NO extra text on Line 1.
 - Following lines: List EVERY mentioned train on its own line starting with "- " as: `- № <number> (<time>) <Origin> — <Destination>`.
-  - Add a brief note in parentheses ONLY when essential (e.g. partial cancellation section `(отменён на участке Ресник — Карађорђев парк)`, bus section `(автобус ...)`, or delay `(+25 мин)`).
+  - Add a brief note in parentheses ONLY when essential (e.g. partial cancellation section `(отменён на участке Ресник — Караджорджев парк)`, bus section `(автобус ...)`, or delay `(+25 мин)`).
   - Do NOT add redundant notes like `(отменён)` or `(не будет курсировать)` when Line 1 is already `❌ ОТМЕНА`.
 - DO NOT write any summary, reason, or description paragraph after the train list! The message already includes a link to the official news, so do NOT repeat the news text or reason ("по техническим причинам...", "системы BG:VOZ...", etc.).
 - ONLY if the news mentions NO specific train numbers at all, write 1 very short line stating the affected route/station so the message is not empty.
@@ -123,7 +124,7 @@ Example 1 (headline says "Izmena saobraćaja", body says trains won't run):
 {{"ru": "❌ ОТМЕНА (09.12.2026)\\n- № 8323 (14:20) Ресник — Овча\\n- № 8320 (14:20) Овча — Ресник", "sr": "❌ OTKAZANO (09.12.2026)\\n- № 8323 (14:20) Resnik — Ovča\\n- № 8320 (14:20) Ovča — Resnik"}}
 
 Example 2 (partial cancellation):
-{{"ru": "❌ ОТМЕНА (09.12.2026)\\n- № 8325 (15:00) Ресник — Овча (отменён на участке Ресник — Карађорђев парк)", "sr": "❌ OTKAZANO (09.12.2026)\\n- № 8325 (15:00) Resnik — Ovča (otkazan na relaciji Resnik — Karađorđev park)"}}
+{{"ru": "❌ ОТМЕНА (09.12.2026)\\n- № 8325 (15:00) Ресник — Овча (отменён на участке Ресник — Караджорджев парк)", "sr": "❌ OTKAZANO (09.12.2026)\\n- № 8325 (15:00) Resnik — Ovča (otkazan na relaciji Resnik — Karađorđev park)"}}
 
 News:
 {serbian_text}"""
@@ -138,8 +139,11 @@ News:
                     contents=prompt,
                     config={"response_mime_type": "application/json"},
                 )
-                parsed = json.loads(res.text.strip())
-                if isinstance(parsed, dict) and parsed.get("ru"):
+                raw_text = (res.text or "").strip()
+                if not raw_text:
+                    raise ValueError(f"Пустой ответ модели {model_name}")
+                parsed = json.loads(raw_text)
+                if isinstance(parsed, dict) and str(parsed.get("ru", "")).strip():
                     return parsed
                 raise ValueError(f"Некорректный JSON-ответ модели {model_name}: {parsed}")
             except Exception as exc:
@@ -157,8 +161,12 @@ News:
     raise last_error
 
 
-def send_to_telegram(text: str):
+def send_to_telegram(text: str) -> bool:
+    if not TG_CHAT_IDS:
+        print("Telegram: список TG_CHAT_ID пуст, пропуск.")
+        return True
     url = f"https://api.telegram.org/bot{TG_BOT_TOKEN}/sendMessage"
+    any_sent = False
     for chat_id in TG_CHAT_IDS:
         try:
             data = {
@@ -169,9 +177,11 @@ def send_to_telegram(text: str):
             }
             resp = requests.post(url, json=data, timeout=15)
             resp.raise_for_status()
+            any_sent = True
             print(f"Telegram: отправлено в {chat_id}")
         except Exception as e:
             print(f"Telegram ошибка ({chat_id}): {e}")
+    return any_sent
 
 
 def send_to_viber(text: str):
@@ -263,10 +273,10 @@ def _extract_event_dates(ru_text: str, now: datetime | None = None) -> list[str]
 
     # Сначала проверяем диапазон дат в скобках
     range_match = re.search(
-        r"\(\s*(\d{2}\.\d{2}\.\d{4})\s*[–—-]\s*(\d{2}\.\d{2}\.\d{4})\s*\)",
+        r"\(\s*(\d{1,2}\.\d{1,2}\.\d{4})\s*[–—-]\s*(\d{1,2}\.\d{1,2}\.\d{4})\s*\)",
         first_line,
     ) or re.search(
-        r"\(\s*(\d{2}\.\d{2}\.\d{4})\s*[–—-]\s*(\d{2}\.\d{2}\.\d{4})\s*\)",
+        r"\(\s*(\d{1,2}\.\d{1,2}\.\d{4})\s*[–—-]\s*(\d{1,2}\.\d{1,2}\.\d{4})\s*\)",
         ru_text,
     )
     if range_match:
@@ -282,8 +292,8 @@ def _extract_event_dates(ru_text: str, now: datetime | None = None) -> list[str]
             pass
 
     # Иначе ищем одиночную дату в скобках
-    single_match = re.search(r"\(\s*(\d{2}\.\d{2}\.\d{4})\s*\)", first_line) or re.search(
-        r"\(\s*(\d{2}\.\d{2}\.\d{4})\s*\)", ru_text
+    single_match = re.search(r"\(\s*(\d{1,2}\.\d{1,2}\.\d{4})\s*\)", first_line) or re.search(
+        r"\(\s*(\d{1,2}\.\d{1,2}\.\d{4})\s*\)", ru_text
     )
     if single_match:
         try:
@@ -296,10 +306,34 @@ def _extract_event_dates(ru_text: str, now: datetime | None = None) -> list[str]
 
 
 def _strip_dates_and_years(text: str) -> str:
-    # Убираем даты (ДД.ММ.ГГГГ) и упоминания года («2026 года», «2026. godine»), чтобы год не принимался за номер поезда
+    # Убираем даты (Д.М.ГГГГ) и упоминания года («2026 года», «на 2026», «2026. godine»), чтобы год не принимался за номер поезда
     cleaned = re.sub(r"\b\d{1,2}\.\d{1,2}\.\d{4}\.?", "", text)
     cleaned = re.sub(r"\b20\d{2}\.?\s*(?:г\.?|год\w*|god\w*)", "", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(
+        r"\b(?:в|с|до|на|за|от|по|u|od|do|za)\s+20\d{2}\b", "", cleaned, flags=re.IGNORECASE
+    )
     return cleaned
+
+
+def _extract_train_numbers_from_text(text: str) -> list[str]:
+    # Сначала извлекаем номера, явно помеченные знаком № или словом «поезд» / «воз»
+    clean_text = _strip_dates_and_years(text)
+    nums: list[str] = []
+    for grp in re.findall(r"№\s*(\d{3,5}(?:\s*[,и&/–—-]\s*\d{3,5})*)", clean_text):
+        nums.extend(re.findall(r"\d{3,5}", grp))
+    if not nums:
+        nums = re.findall(
+            r"(?:поезд\w*|br\.|broj\w*|voz\w*)\s*(\d{3,5})\b",
+            clean_text,
+            flags=re.IGNORECASE,
+        )
+    if not nums:
+        # В резервном поиске без явного маркера отсекаем календарные годы (2020–2039)
+        nums = [
+            n for n in re.findall(r"\b\d{4,5}\b", clean_text)
+            if not (2020 <= int(n) <= 2039)
+        ]
+    return nums
 
 
 def _extract_trains_and_descriptions(ru_text: str, raw_serbian_text: str) -> dict[str, str]:
@@ -317,12 +351,7 @@ def _extract_trains_and_descriptions(ru_text: str, raw_serbian_text: str) -> dic
 
     # Обрабатываем строки-списки поездов
     for bline in bullet_lines:
-        clean_line = _strip_dates_and_years(bline)
-        nums = []
-        for grp in re.findall(r"№\s*(\d{3,5}(?:\s*[,и&]\s*\d{3,5})*)", clean_line):
-            nums.extend(re.findall(r"\d{3,5}", grp))
-        if not nums:
-            nums = re.findall(r"\b\d{4,5}\b", clean_line)
+        nums = _extract_train_numbers_from_text(bline)
 
         # Проверяем, есть ли в конце строки индивидуальное примечание в скобках (не время)
         extra_note = ""
@@ -347,12 +376,7 @@ def _extract_trains_and_descriptions(ru_text: str, raw_serbian_text: str) -> dic
 
     # Если поездов не нашлось в строках со списком — ищем по всему телу ru_text
     if not trains_map:
-        body_no_dates = _strip_dates_and_years("\n".join(body_lines))
-        nums = []
-        for grp in re.findall(r"№\s*(\d{3,5}(?:\s*[,и&]\s*\d{3,5})*)", body_no_dates):
-            nums.extend(re.findall(r"\d{3,5}", grp))
-        if not nums:
-            nums = re.findall(r"\b\d{4,5}\b", body_no_dates)
+        nums = _extract_train_numbers_from_text("\n".join(body_lines))
         desc = base_description or ""
         for num in nums:
             trains_map[num] = desc
@@ -360,7 +384,7 @@ def _extract_trains_and_descriptions(ru_text: str, raw_serbian_text: str) -> dic
     # Резервный поиск номеров поездов в исходном сербском тексте, если в ru_text их не оказалось
     if not trains_map and raw_serbian_text:
         sr_no_dates = _strip_dates_and_years(raw_serbian_text)
-        nums = re.findall(r"(?:br\.|broj\w*|voz\w*)\s*(\d{3,5})", sr_no_dates, flags=re.IGNORECASE)
+        nums = re.findall(r"(?:br\.|broj\w*|voz\w*)\s*(\d{3,5})\b", sr_no_dates, flags=re.IGNORECASE)
         desc = base_description or ""
         for num in nums:
             trains_map[num] = desc
@@ -430,26 +454,36 @@ def main():
             print(f"Пропуск новости ID {item['id']} из-за сбоя Gemini API: {exc}")
             continue
 
-        ru_text = summaries.get("ru", "")
-        sr_text = summaries.get("sr", "")
+        ru_text = str(summaries.get("ru", "")).strip()
+        sr_text = str(summaries.get("sr", "")).strip()
 
         update_train_statuses(ru_text, item["text"])
 
+        safe_ru = html.escape(ru_text)
+        safe_link = html.escape(str(item["link"]), quote=True)
         tg_message = (
-            f"{ru_text}\n\n"
-            f"<a href='{item['link']}'>Подробнее</a> | <a href='{SITE_URL}'>Расписание</a>"
+            f"{safe_ru}\n\n"
+            f"<a href='{safe_link}'>Подробнее</a> | <a href='{SITE_URL}'>Расписание</a>"
         )
-        send_to_telegram(tg_message)
+        tg_ok = send_to_telegram(tg_message)
 
-        viber_message = (
-            f"{sr_text}\n\n"
-            f"Detaljnije: https://www.srbvoz.rs/?p={item['id']}"
-        )
-        send_to_viber(viber_message)
+        if sr_text:
+            viber_message = (
+                f"{sr_text}\n\n"
+                f"Detaljnije: https://www.srbvoz.rs/?p={item['id']}"
+            )
+            send_to_viber(viber_message)
+        else:
+            print(f"Viber: пустой сербский текст для ID {item['id']}, пропуск.")
 
-        seen.add(item["id"])
-        save_seen(seen)
-        print(f"Обработано (ID {item['id']})")
+        if tg_ok:
+            seen.add(item["id"])
+            save_seen(seen)
+            print(f"Обработано (ID {item['id']})")
+        else:
+            print(
+                f"Новость ID {item['id']} не отмечена как обработанная из-за сбоя отправки в Telegram"
+            )
         time.sleep(2)
 
 
