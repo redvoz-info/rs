@@ -1,10 +1,11 @@
 import html
+import json
 import os
 import re
-import json
 import time
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
+
 import requests
 from bs4 import BeautifulSoup
 from google import genai
@@ -19,12 +20,62 @@ VIBER_USER_ID = os.environ.get("VIBER_USER_ID", "").strip()
 API_URL = "https://www.srbvoz.rs/wp-json/wp/v2/info_post?per_page=10"
 SITE_URL = "https://w3.srbvoz.rs/redvoznje"
 STATE_FILE = "seen_news.json"
-STATUS_DIR = "data/status"
+
+SCHEDULE_FILES = (
+    os.path.join("data", "schedule", "bg_voz.json"),
+    os.path.join("data", "schedule", "soko_regio.json"),
+)
+
+STATUS_DIR = os.path.join("data", "status")
 STATUS_FILES = {
-    "cancellations": os.path.join(STATUS_DIR, "cancellations.json"),
-    "delays": os.path.join(STATUS_DIR, "delays.json"),
-    "replacements": os.path.join(STATUS_DIR, "replacements.json"),
-    "changes": os.path.join(STATUS_DIR, "changes.json"),
+    "cancel": os.path.join(STATUS_DIR, "cancellations.json"),
+    "delay": os.path.join(STATUS_DIR, "delays.json"),
+    "bus": os.path.join(STATUS_DIR, "replacements.json"),
+    "change": os.path.join(STATUS_DIR, "changes.json"),
+}
+STATUS_ORDER = ("cancel", "bus", "delay", "change")
+STATUS_HEADERS_RU = {
+    "cancel": "❌ ОТМЕНА",
+    "bus": "🚌 ЗАМЕНА",
+    "delay": "⏳ ОПОЗДАНИЕ",
+    "change": "⚠️ ИЗМЕНЕНИЕ",
+}
+STATUS_HEADERS_SR = {
+    "cancel": "❌ OTKAZANO",
+    "bus": "🚌 ZAMENA AUTOBUSOM",
+    "delay": "⏳ KAŠNJENJE",
+    "change": "⚠️ IZMENA",
+}
+
+# Лишние формулировки в примечаниях к полной отмене, которые дублируют заголовок
+REDUNDANT_CANCEL_NOTES = {
+    "отмена",
+    "отменен",
+    "отменён",
+    "отменена",
+    "отменено",
+    "отменены",
+    "не будет курсировать",
+    "не курсирует",
+    "не пойдет",
+    "не пойдёт",
+    "не пойдут",
+    "otkazano",
+    "otkazan",
+    "otkazani",
+    "neće saobraćati",
+    "ne saobraća",
+    "izostaje",
+}
+
+# Таблица транслитерации сербской кириллицы в сербскую латиницу (для Viber)
+SERBIAN_CYR_TO_LAT = {
+    "А": "A", "Б": "B", "В": "V", "Г": "G", "Д": "D", "Ђ": "Đ", "Е": "E", "Ж": "Ž", "З": "Z", "И": "I",
+    "Ј": "J", "К": "K", "Л": "L", "Љ": "Lj", "М": "M", "Н": "N", "Њ": "Nj", "О": "O", "П": "P", "Р": "R",
+    "С": "S", "Т": "T", "Ћ": "Ć", "У": "U", "Ф": "F", "Х": "H", "Ц": "C", "Ч": "Č", "Џ": "Dž", "Ш": "Š",
+    "а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "ђ": "đ", "е": "e", "ж": "ž", "з": "z", "и": "i",
+    "ј": "j", "к": "k", "л": "l", "љ": "lj", "м": "m", "н": "n", "њ": "nj", "о": "o", "п": "p", "р": "r",
+    "с": "s", "т": "t", "ћ": "ć", "у": "u", "ф": "f", "х": "h", "ц": "c", "ч": "č", "џ": "dž", "ш": "š",
 }
 
 START_HOUR = 6             # Начало отправки: 06:00
@@ -36,6 +87,33 @@ GEMINI_RETRY_DELAYS = (10, 15)  # Паузы между повторными п�
 TIMEZONE = ZoneInfo("Europe/Belgrade")
 
 client = genai.Client(api_key=GEMINI_API_KEY)
+
+
+def load_schedules() -> dict[str, dict[str, str]]:
+    # Загружаем локальные справочники расписаний (БГ:ВОЗ и Соко/Регио) без фильтрации по участкам
+    schedules: dict[str, dict[str, str]] = {}
+    for path in SCHEDULE_FILES:
+        if not os.path.exists(path):
+            continue
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                raw = json.load(f)
+            if not isinstance(raw, dict):
+                continue
+            for train_num, info in raw.items():
+                if not isinstance(info, dict):
+                    continue
+                stops = info.get("stops")
+                dep_time = ""
+                if isinstance(stops, list) and stops and isinstance(stops[0], dict):
+                    dep_time = str(stops[0].get("time", "")).strip()
+                schedules[str(train_num).strip()] = {
+                    "line": str(info.get("line", "")).strip(),
+                    "dep_time": dep_time,
+                }
+        except Exception as exc:
+            print(f"Ошибка чтения справочника {path}: {exc}")
+    return schedules
 
 
 def load_seen():
@@ -93,42 +171,87 @@ def get_latest_news():
     return list(reversed(items))
 
 
-def format_post_date(iso_date: str) -> str:
+def format_post_date_iso(iso_date: str) -> str:
+    # Преобразуем дату публикации WordPress в YYYY-MM-DD
     try:
-        return datetime.fromisoformat(iso_date).strftime("%d.%m.%Y")
+        return datetime.fromisoformat(iso_date).date().isoformat()
     except (TypeError, ValueError):
-        return datetime.now(TIMEZONE).strftime("%d.%m.%Y")
+        return datetime.now(TIMEZONE).date().isoformat()
 
 
-def translate_and_shorten(serbian_text: str, fallback_date: str = "") -> dict:
-    date_hint = fallback_date or datetime.now(TIMEZONE).strftime("%d.%m.%Y")
-    prompt = f"""Extract the alert type, date, and train list from this Srbijavoz news into ultra-concise Russian ("ru") and Serbian Latin ("sr") texts. Strip all boilerplate ("Srbijavoz obaveštava...", "Zahvaljujemo se..."). No HTML tags.
+def normalize_route_ru(route: str) -> str:
+    # Приводим сербскую кириллицу в названии маршрута к естественному русскому виду
+    out = route or ""
+    phrase_replacements = (
+        ("Београд Центар", "Белград Центр"),
+        ("Београд", "Белград"),
+        ("Кијево", "Киево"),
+        ("Степојевац", "Степоевац"),
+        ("Барајево", "Бараево"),
+    )
+    for src, dst in phrase_replacements:
+        out = out.replace(src, dst)
 
-CRITICAL CLASSIFICATION RULE (CLASSIFY BY BODY CONTENT, NOT HEADLINE):
-Srbijavoz titles almost ALL alerts as "Izmena saobraćaja..." ("Traffic change...") even when trains are actually cancelled!
-IGNORE the generic word "Izmena" in the headline and choose the status tag STRICTLY by what actually happens in the body, using this priority:
-1. "❌ ОТМЕНА (DD.MM.YYYY)" / "❌ OTKAZANO (DD.MM.YYYY)" — if ANY train will not run / is cancelled fully or on part of its route (e.g. "neće saobraćati", "izostaje", "otkazan", "otkazuje se", "ne saobraća", "obustavljen") WITHOUT a replacement bus.
-2. "🚌 ЗАМЕНА (DD.MM.YYYY)" / "🚌 ZAMENA AUTOBUSOM (DD.MM.YYYY)" — if a replacement bus ("autobuski prevoz", "organizovan autobus", "prevoz autobusima") is organized on all or part of the route.
-3. "⏳ ОПОЗДАНИЕ (DD.MM.YYYY)" / "⏳ KAŠNJENJE (DD.MM.YYYY)" — if trains are delayed ("kasni", "kašnjenje", "zakašnjenje").
-4. "⚠️ ИЗМЕНЕНИЕ (DD.MM.YYYY)" / "⚠️ IZMENA (DD.MM.YYYY)" — ONLY if no train is cancelled, replaced by bus, or delayed (e.g. schedule/stop shift, single-track works, or restored normal traffic).
+    char_replacements = (
+        ("Љ", "Ль"), ("љ", "ль"),
+        ("Њ", "Нь"), ("њ", "нь"),
+        ("Ђ", "Дж"), ("ђ", "дж"),
+        ("Ћ", "Ч"), ("ћ", "ч"),
+        ("Џ", "Дж"), ("џ", "дж"),
+        ("Ј", "Й"), ("ј", "й"),
+    )
+    for src, dst in char_replacements:
+        out = out.replace(src, dst)
+    return out
 
-STRICT OUTPUT FORMAT FOR BOTH LANGUAGES:
-- Line 1: ONLY the status tag + event date in (DD.MM.YYYY) or (DD.MM.YYYY–DD.MM.YYYY); fallback date if not stated: {date_hint}. NO colon, NO extra text on Line 1.
-- Following lines: List EVERY mentioned train on its own line starting with "- " as: `- № <number> (<time>) <Origin> — <Destination>`.
-  - Add a brief note in parentheses ONLY when essential (e.g. partial cancellation section `(отменён на участке Ресник — Караджорджев парк)`, bus section `(автобус ...)`, or delay `(+25 мин)`).
-  - Do NOT add redundant notes like `(отменён)` or `(не будет курсировать)` when Line 1 is already `❌ ОТМЕНА`.
-- DO NOT write any summary, reason, or description paragraph after the train list! The message already includes a link to the official news, so do NOT repeat the news text or reason ("по техническим причинам...", "системы BG:VOZ...", etc.).
-- ONLY if the news mentions NO specific train numbers at all, write 1 very short line stating the affected route/station so the message is not empty.
 
-Example 1 (headline says "Izmena saobraćaja", body says trains won't run):
-{{"ru": "❌ ОТМЕНА (09.12.2026)\\n- № 8323 (14:20) Ресник — Овча\\n- № 8320 (14:20) Овча — Ресник", "sr": "❌ OTKAZANO (09.12.2026)\\n- № 8323 (14:20) Resnik — Ovča\\n- № 8320 (14:20) Ovča — Resnik"}}
+def cyr_to_lat(text: str) -> str:
+    # Точная транслитерация сербской кириллицы в сербскую латиницу
+    if not text:
+        return ""
+    chars = list(str(text))
+    out = []
+    for i, ch in enumerate(chars):
+        mapped = SERBIAN_CYR_TO_LAT.get(ch)
+        if not mapped:
+            out.append(ch)
+            continue
+        if ch in ("Љ", "Њ", "Џ"):
+            nxt = chars[i + 1] if i + 1 < len(chars) else ""
+            prv = chars[i - 1] if i > 0 else ""
+            if nxt.isupper() or (not nxt.islower() and prv.isupper()):
+                out.append(mapped.upper())
+            else:
+                out.append(mapped)
+        else:
+            out.append(mapped)
+    return "".join(out)
 
-Example 2 (partial cancellation):
-{{"ru": "❌ ОТМЕНА (09.12.2026)\\n- № 8325 (15:00) Ресник — Овча (отменён на участке Ресник — Караджорджев парк)", "sr": "❌ OTKAZANO (09.12.2026)\\n- № 8325 (15:00) Resnik — Ovča (otkazan na relaciji Resnik — Karađorđev park)"}}
 
-News:
-{serbian_text}"""
+def _strip_dates_and_times(text: str) -> str:
+    # Убираем даты (Д.М.ГГ / Д.М.ГГГГ), время (ЧЧ:ММ) и годы, чтобы не путать их с номерами поездов
+    cleaned = re.sub(r"\b\d{1,2}\.\d{1,2}\.\d{2,4}\.?", " ", text)
+    cleaned = re.sub(r"\b\d{1,2}:\d{2}\b", " ", cleaned)
+    cleaned = re.sub(r"\b20\d{2}\.?\s*(?:god\w*|г\.?|год\w*)", " ", cleaned, flags=re.IGNORECASE)
+    return cleaned
 
+
+def extract_matched_trains(serbian_text: str, schedule_data: dict[str, dict[str, str]]) -> list[str]:
+    # Детерминированно находим номера поездов из локального справочника расписаний
+    if not schedule_data:
+        return []
+    cleaned = _strip_dates_and_times(serbian_text)
+    matched: list[str] = []
+    seen_nums: set[str] = set()
+    for num in re.findall(r"\b\d{2,5}\b", cleaned):
+        if num in schedule_data and num not in seen_nums:
+            matched.append(num)
+            seen_nums.add(num)
+    return matched
+
+
+def _call_gemini_json(prompt: str) -> dict:
+    # Запрашиваем структурированный JSON у Gemini с повторами и переключением на резервную модель
     last_error = None
     for model_name in GEMINI_MODELS:
         total_attempts = len(GEMINI_RETRY_DELAYS) + 1
@@ -143,7 +266,7 @@ News:
                 if not raw_text:
                     raise ValueError(f"Пустой ответ модели {model_name}")
                 parsed = json.loads(raw_text)
-                if isinstance(parsed, dict) and str(parsed.get("ru", "")).strip():
+                if isinstance(parsed, dict):
                     return parsed
                 raise ValueError(f"Некорректный JSON-ответ модели {model_name}: {parsed}")
             except Exception as exc:
@@ -161,10 +284,287 @@ News:
     raise last_error
 
 
+def _parse_iso_date(value: str) -> datetime | None:
+    raw = str(value or "").strip()
+    if not raw:
+        return None
+    for fmt in ("%Y-%m-%d", "%d.%m.%Y"):
+        try:
+            return datetime.strptime(raw, fmt)
+        except ValueError:
+            continue
+    return None
+
+
+def _build_date_range(date_start_raw: str, date_end_raw: str, fallback_iso: str) -> tuple[list[str], str]:
+    # Формируем список дат YYYY-MM-DD (до 60 дней) и человекочитаемую метку для заголовка
+    start_dt = _parse_iso_date(date_start_raw) or _parse_iso_date(fallback_iso) or datetime.now(TIMEZONE)
+    end_dt = _parse_iso_date(date_end_raw) or start_dt
+
+    start_d = start_dt.date()
+    end_d = end_dt.date()
+    if start_d > end_d:
+        start_d, end_d = end_d, start_d
+
+    span = min((end_d - start_d).days, 60)
+    effective_end = start_d + timedelta(days=span)
+    date_keys = [(start_d + timedelta(days=i)).isoformat() for i in range(span + 1)]
+
+    if start_d == effective_end:
+        date_label = start_d.strftime("%d.%m.%Y")
+    else:
+        date_label = f"{start_d.strftime('%d.%m.%Y')}–{effective_end.strftime('%d.%m.%Y')}"
+
+    return date_keys, date_label
+
+
+def _clean_note(note: str, status: str) -> str:
+    cleaned = str(note or "").strip().strip("()")
+    if not cleaned:
+        return ""
+    if status == "cancel" and cleaned.lower() in REDUNDANT_CANCEL_NOTES:
+        return ""
+    return cleaned
+
+
+def _clean_train_time(value: str) -> str:
+    raw = str(value or "").strip().replace(",", ":")
+    m = re.fullmatch(r"(\d{1,2}):(\d{2})", raw)
+    if not m:
+        return ""
+    h, mn = int(m.group(1)), int(m.group(2))
+    if 0 <= h <= 23 and 0 <= mn <= 59:
+        return f"{h:02d}:{mn:02d}"
+    return ""
+
+
+def _build_schedule_train_entry(
+    train_num: str,
+    status: str,
+    schedule_data: dict[str, dict[str, str]],
+    note_ru: str = "",
+    note_sr: str = "",
+) -> dict[str, str]:
+    info = schedule_data[train_num]
+    line = info.get("line", "")
+    return {
+        "number": train_num,
+        "status": status,
+        "time": _clean_train_time(info.get("dep_time", "")),
+        "route_ru": normalize_route_ru(line),
+        "route_sr": cyr_to_lat(line),
+        "note_ru": _clean_note(note_ru, status),
+        "note_sr": _clean_note(note_sr, status),
+    }
+
+
+def analyze_news(
+    serbian_text: str,
+    fallback_date_iso: str,
+    schedule_data: dict[str, dict[str, str]],
+) -> dict:
+    # Детерминированно находим поезда из локальных справочников и передаём их в промпт как контроль полноты
+    matched_trains = extract_matched_trains(serbian_text, schedule_data)
+    matched_hint = ""
+    if matched_trains:
+        matched_hint = (
+            f"\nKnown schedule train numbers found in the text (MUST include every one of them): "
+            f"{', '.join(matched_trains)}\n"
+        )
+
+    prompt = f"""Analyze this Srbijavoz news alert and extract structured JSON data for ALL trains across Serbia (BG:VOZ, Soko, Regio, InterCity).
+
+CRITICAL CLASSIFICATION RULE (CLASSIFY BY BODY CONTENT, NOT HEADLINE):
+Srbijavoz titles almost ALL posts as "Izmena saobraćaja..." even when trains are actually cancelled!
+IGNORE the word "Izmena" in the headline and classify EACH train strictly by what actually happens to it in the body:
+- "cancel": train will NOT run / is cancelled fully or on part of its route ("neće saobraćati", "izostaje", "otkazan", "otkazuje se", "ne saobraća", "obustavljen") WITHOUT a replacement bus.
+- "bus": replacement bus ("autobuski prevoz", "organizovan autobus", "prevoz autobusima") is organized on all or part of the route.
+- "delay": train is delayed ("kasni", "kašnjenje", "zakašnjenje").
+- "change": ONLY if the train is NOT cancelled, NOT replaced by bus, and NOT delayed (e.g. time/stop/platform change, single-track works, or restored normal traffic).
+
+RULES:
+- Extract EVERY train number mentioned in the news (never skip any train; never confuse years like 2026 with train numbers).{matched_hint}
+- Different trains in the same news can have DIFFERENT statuses (e.g., one "cancel", another "bus").
+- Dates: extract event date_start and date_end in YYYY-MM-DD. If single day, set date_end equal to date_start. If not stated, use {fallback_date_iso}.
+- For each train provide:
+  - "number": digits only (e.g. "8323", "540")
+  - "status": "cancel" | "bus" | "delay" | "change"
+  - "time": departure time in HH:MM (or "" if not mentioned)
+  - "route_ru": origin and destination in Russian with em-dash (e.g. "Ресник — Овча")
+  - "route_sr": origin and destination in Serbian Latin with em-dash (e.g. "Resnik — Ovča")
+  - "note_ru" / "note_sr": leave EMPTY "" for full cancellations! Fill ONLY when essential to understand an exception: partial cancellation section (e.g. "отменён на участке Шид — Сремска Митровица" / "otkazan na relaciji Šid — Sremska Mitrovica"), bus section, or delay ("+25 мин" / "+25 min"). NEVER write reasons like "по техническим причинам" or "системы BG:VOZ".
+- If the news has NO specific train numbers at all, leave "trains": [] and fill "general_status", "general_ru" (1 ultra-short Russian phrase, max 12 words), "general_sr" (1 ultra-short Serbian Latin phrase, max 12 words). Otherwise leave general_ru and general_sr empty "".
+
+Return JSON ONLY:
+{{
+  "date_start": "2026-12-11",
+  "date_end": "2026-12-11",
+  "trains": [
+    {{
+      "number": "8323",
+      "status": "cancel",
+      "time": "14:20",
+      "route_ru": "Ресник — Овча",
+      "route_sr": "Resnik — Ovča",
+      "note_ru": "",
+      "note_sr": ""
+    }}
+  ],
+  "general_status": "change",
+  "general_ru": "",
+  "general_sr": ""
+}}
+
+News:
+{serbian_text}"""
+
+    parsed = _call_gemini_json(prompt)
+    return normalize_analysis(parsed, fallback_date_iso, matched_trains, schedule_data)
+
+
+def normalize_analysis(
+    parsed: dict,
+    fallback_date_iso: str,
+    matched_trains: list[str],
+    schedule_data: dict[str, dict[str, str]],
+) -> dict:
+    # Валидируем и нормализуем JSON-ответ Gemini, страхуя поезда из локальных справочников
+    date_keys, date_label = _build_date_range(
+        parsed.get("date_start", ""),
+        parsed.get("date_end", ""),
+        fallback_date_iso,
+    )
+
+    valid_statuses = set(STATUS_ORDER)
+    raw_general_status = str(parsed.get("general_status", "change")).strip().lower()
+    general_status = raw_general_status if raw_general_status in valid_statuses else "change"
+    general_ru = str(parsed.get("general_ru", "")).strip()
+    general_sr = str(parsed.get("general_sr", "")).strip()
+
+    raw_trains = parsed.get("trains")
+    if not isinstance(raw_trains, list):
+        raw_trains = []
+
+    trains: list[dict[str, str]] = []
+    seen_train_nums: set[str] = set()
+
+    for entry in raw_trains:
+        if not isinstance(entry, dict):
+            continue
+        num_match = re.search(r"\d{2,5}", str(entry.get("number", "")))
+        if not num_match:
+            continue
+        num = num_match.group(0)
+        # Отсекаем календарный год (2020–2039), если такого поезда нет в справочнике
+        if num not in schedule_data and 2020 <= int(num) <= 2039:
+            continue
+        if num in seen_train_nums:
+            continue
+
+        raw_st = str(entry.get("status", "")).strip().lower()
+        status = raw_st if raw_st in valid_statuses else general_status
+        note_ru = _clean_note(entry.get("note_ru", ""), status)
+        note_sr = _clean_note(entry.get("note_sr", ""), status)
+
+        if num in schedule_data:
+            # Для известных поездов берём точные время и маршрут из локального справочника
+            item = _build_schedule_train_entry(num, status, schedule_data, note_ru, note_sr)
+            # Если в справочнике не было времени отправления, оставляем время из ответа модели
+            if not item["time"]:
+                item["time"] = _clean_train_time(entry.get("time", ""))
+        else:
+            route_ru = str(entry.get("route_ru", "")).strip()
+            route_sr = str(entry.get("route_sr", "")).strip() or cyr_to_lat(route_ru)
+            item = {
+                "number": num,
+                "status": status,
+                "time": _clean_train_time(entry.get("time", "")),
+                "route_ru": route_ru,
+                "route_sr": route_sr,
+                "note_ru": note_ru,
+                "note_sr": note_sr,
+            }
+
+        trains.append(item)
+        seen_train_nums.add(num)
+
+    # Защита от пропуска: дозаполняем известные поезда, найденные в тексте, если модель их упустила
+    if matched_trains:
+        fallback_status = trains[0]["status"] if trains else general_status
+        for num in matched_trains:
+            if num not in seen_train_nums and num in schedule_data:
+                trains.append(_build_schedule_train_entry(num, fallback_status, schedule_data))
+                seen_train_nums.add(num)
+
+    return {
+        "date_keys": date_keys,
+        "date_label": date_label,
+        "trains": trains,
+        "general_status": general_status,
+        "general_ru": general_ru,
+        "general_sr": general_sr,
+    }
+
+
+def _format_train_line(train: dict[str, str], lang: str) -> str:
+    num = train["number"]
+    t_str = train["time"]
+    route = train["route_ru"] if lang == "ru" else train["route_sr"]
+    note = train["note_ru"] if lang == "ru" else train["note_sr"]
+
+    parts = [f"- № {num}"]
+    if t_str:
+        parts.append(f"({t_str})")
+    if route:
+        parts.append(route)
+    if note:
+        parts.append(f"({note})")
+    return " ".join(parts)
+
+
+def format_messages(analysis: dict) -> tuple[str, str]:
+    # Детерминированно собираем сообщения для Telegram (ru) и Viber (sr) с группировкой по статусам
+    date_label = analysis["date_label"]
+    trains = analysis["trains"]
+
+    if trains:
+        grouped: dict[str, list[dict[str, str]]] = {st: [] for st in STATUS_ORDER}
+        for train in trains:
+            st = train["status"]
+            if st in grouped:
+                grouped[st].append(train)
+
+        ru_blocks = []
+        sr_blocks = []
+        for st in STATUS_ORDER:
+            items = grouped[st]
+            if not items:
+                continue
+            ru_header = f"{STATUS_HEADERS_RU[st]} ({date_label})"
+            sr_header = f"{STATUS_HEADERS_SR[st]} ({date_label})"
+            ru_lines = [_format_train_line(t, "ru") for t in items]
+            sr_lines = [_format_train_line(t, "sr") for t in items]
+            ru_blocks.append(ru_header + "\n" + "\n".join(ru_lines))
+            sr_blocks.append(sr_header + "\n" + "\n".join(sr_lines))
+
+        return "\n\n".join(ru_blocks), "\n\n".join(sr_blocks)
+
+    # Общая новость без конкретных номеров поездов
+    st = analysis["general_status"]
+    ru_header = f"{STATUS_HEADERS_RU.get(st, STATUS_HEADERS_RU['change'])} ({date_label})"
+    sr_header = f"{STATUS_HEADERS_SR.get(st, STATUS_HEADERS_SR['change'])} ({date_label})"
+    gen_ru = analysis.get("general_ru", "").strip()
+    gen_sr = analysis.get("general_sr", "").strip()
+
+    ru_text = f"{ru_header}\n{gen_ru}" if gen_ru else ru_header
+    sr_text = f"{sr_header}\n{gen_sr}" if gen_sr else sr_header
+    return ru_text, sr_text
+
+
 def send_to_telegram(text: str) -> bool:
     if not TG_CHAT_IDS:
         print("Telegram: список TG_CHAT_ID пуст, пропуск.")
-        return True
+        return False
     url = f"https://api.telegram.org/bot{TG_BOT_TOKEN}/sendMessage"
     any_sent = False
     for chat_id in TG_CHAT_IDS:
@@ -184,10 +584,10 @@ def send_to_telegram(text: str) -> bool:
     return any_sent
 
 
-def send_to_viber(text: str):
+def send_to_viber(text: str) -> bool:
     if not VIBER_TOKEN or not VIBER_USER_ID:
         print("Viber: не заданы VIBER_TOKEN или VIBER_USER_ID, пропуск.")
-        return
+        return False
 
     url = "https://chatapi.viber.com/pa/post"
     headers = {"X-Viber-Auth-Token": VIBER_TOKEN}
@@ -201,10 +601,12 @@ def send_to_viber(text: str):
         res_json = resp.json()
         if res_json.get("status") == 0:
             print("Viber: пост успешно опубликован в канал")
-        else:
-            print(f"Viber ошибка API: {res_json}")
+            return True
+        print(f"Viber ошибка API: {res_json}")
+        return False
     except Exception as e:
         print(f"Viber ошибка запроса: {e}")
+        return False
 
 
 def _load_status_file(filepath: str) -> dict:
@@ -252,179 +654,44 @@ def rotate_status_files(now: datetime | None = None):
             print(f"Ротация статусов: обновлён {filepath}")
 
 
-def _detect_status_file(first_line: str) -> str | None:
-    # Определяем целевой файл статусов по префиксу первой строки
-    line = first_line.strip()
-    if line.startswith("❌ ОТМЕНА"):
-        return STATUS_FILES["cancellations"]
-    if line.startswith("⏳ ОПОЗДАНИЕ"):
-        return STATUS_FILES["delays"]
-    if line.startswith("🚌 ЗАМЕНА"):
-        return STATUS_FILES["replacements"]
-    if line.startswith("⚠️ ИЗМЕНЕНИЕ") or line.startswith("⚠ ИЗМЕНЕНИЕ"):
-        return STATUS_FILES["changes"]
-    return None
+def update_train_statuses(analysis: dict, now: datetime | None = None):
+    # Записываем статусы поездов напрямую из структурированного JSON (поддерживаются смешанные новости)
+    trains = analysis.get("trains") or []
+    if not trains:
+        print("Номера поездов не найдены, пропуск записи статуса.")
+        return
 
-
-def _extract_event_dates(ru_text: str, now: datetime | None = None) -> list[str]:
-    # Извлекаем дату (ДД.ММ.ГГГГ) или диапазон дат (ДД.ММ.ГГГГ–ДД.ММ.ГГГГ) из скобок
-    today = (now or datetime.now(TIMEZONE)).date()
-    first_line = ru_text.strip().splitlines()[0] if ru_text.strip() else ""
-
-    # Сначала проверяем диапазон дат в скобках
-    range_match = re.search(
-        r"\(\s*(\d{1,2}\.\d{1,2}\.\d{4})\s*[–—-]\s*(\d{1,2}\.\d{1,2}\.\d{4})\s*\)",
-        first_line,
-    ) or re.search(
-        r"\(\s*(\d{1,2}\.\d{1,2}\.\d{4})\s*[–—-]\s*(\d{1,2}\.\d{1,2}\.\d{4})\s*\)",
-        ru_text,
-    )
-    if range_match:
+    current_dt = now or datetime.now(TIMEZONE)
+    cutoff_date = current_dt.date() - timedelta(days=1)
+    valid_dates = []
+    for date_key in analysis.get("date_keys", []):
         try:
-            start_d = datetime.strptime(range_match.group(1), "%d.%m.%Y").date()
-            end_d = datetime.strptime(range_match.group(2), "%d.%m.%Y").date()
-            if start_d > end_d:
-                start_d, end_d = end_d, start_d
-            # Ограничиваем диапазон 60 днями на случай опечатки в новости
-            span = min((end_d - start_d).days, 60)
-            return [(start_d + timedelta(days=i)).isoformat() for i in range(span + 1)]
+            parsed_date = datetime.strptime(date_key, "%Y-%m-%d").date()
+            if parsed_date >= cutoff_date:
+                valid_dates.append(date_key)
         except ValueError:
-            pass
-
-    # Иначе ищем одиночную дату в скобках
-    single_match = re.search(r"\(\s*(\d{1,2}\.\d{1,2}\.\d{4})\s*\)", first_line) or re.search(
-        r"\(\s*(\d{1,2}\.\d{1,2}\.\d{4})\s*\)", ru_text
-    )
-    if single_match:
-        try:
-            parsed = datetime.strptime(single_match.group(1), "%d.%m.%Y").date()
-            return [parsed.isoformat()]
-        except ValueError:
-            pass
-
-    return [today.isoformat()]
-
-
-def _strip_dates_and_years(text: str) -> str:
-    # Убираем даты (Д.М.ГГГГ) и упоминания года («2026 года», «на 2026», «2026. godine»), чтобы год не принимался за номер поезда
-    cleaned = re.sub(r"\b\d{1,2}\.\d{1,2}\.\d{4}\.?", "", text)
-    cleaned = re.sub(r"\b20\d{2}\.?\s*(?:г\.?|год\w*|god\w*)", "", cleaned, flags=re.IGNORECASE)
-    cleaned = re.sub(
-        r"\b(?:в|с|до|на|за|от|по|u|od|do|za)\s+20\d{2}\b", "", cleaned, flags=re.IGNORECASE
-    )
-    return cleaned
-
-
-def _extract_train_numbers_from_text(text: str) -> list[str]:
-    # Сначала извлекаем номера, явно помеченные знаком № или словом «поезд» / «воз»
-    clean_text = _strip_dates_and_years(text)
-    nums: list[str] = []
-    for grp in re.findall(r"№\s*(\d{3,5}(?:\s*[,и&/–—-]\s*\d{3,5})*)", clean_text):
-        nums.extend(re.findall(r"\d{3,5}", grp))
-    if not nums:
-        nums = re.findall(
-            r"(?:поезд\w*|br\.|broj\w*|voz\w*)\s*(\d{3,5})\b",
-            clean_text,
-            flags=re.IGNORECASE,
-        )
-    if not nums:
-        # В резервном поиске без явного маркера отсекаем календарные годы (2020–2039)
-        nums = [
-            n for n in re.findall(r"\b\d{4,5}\b", clean_text)
-            if not (2020 <= int(n) <= 2039)
-        ]
-    return nums
-
-
-def _extract_trains_and_descriptions(ru_text: str, raw_serbian_text: str) -> dict[str, str]:
-    # Извлекаем номера поездов и описание статуса из переведённого русского текста
-    lines = [line.strip() for line in ru_text.strip().splitlines() if line.strip()]
-    if not lines:
-        return {}
-
-    body_lines = lines[1:]
-    bullet_lines = [line for line in body_lines if line.startswith(("-", "•"))]
-    non_bullet_lines = [line for line in body_lines if not line.startswith(("-", "•"))]
-    base_description = non_bullet_lines[-1] if non_bullet_lines else ""
-
-    trains_map: dict[str, str] = {}
-
-    # Обрабатываем строки-списки поездов
-    for bline in bullet_lines:
-        nums = _extract_train_numbers_from_text(bline)
-
-        # Проверяем, есть ли в конце строки индивидуальное примечание в скобках (не время)
-        extra_note = ""
-        tail_match = re.search(r"\(([^()]+)\)\s*$", bline)
-        if tail_match:
-            candidate = tail_match.group(1).strip()
-            if not re.fullmatch(r"[\d:,\s–—-]+", candidate):
-                extra_note = candidate
-
-        if base_description and extra_note and extra_note.lower() not in base_description.lower():
-            desc = f"{base_description} ({extra_note})"
-        elif base_description:
-            desc = base_description
-        elif extra_note:
-            desc = extra_note
-        else:
-            # Если описания нет — сохраняем пустую строку, чтобы кнопочный бот показал чистый тег статуса
-            desc = ""
-
-        for num in nums:
-            trains_map[num] = desc
-
-    # Если поездов не нашлось в строках со списком — ищем по всему телу ru_text
-    if not trains_map:
-        nums = _extract_train_numbers_from_text("\n".join(body_lines))
-        desc = base_description or ""
-        for num in nums:
-            trains_map[num] = desc
-
-    # Резервный поиск номеров поездов в исходном сербском тексте, если в ru_text их не оказалось
-    if not trains_map and raw_serbian_text:
-        sr_no_dates = _strip_dates_and_years(raw_serbian_text)
-        nums = re.findall(r"(?:br\.|broj\w*|voz\w*)\s*(\d{3,5})\b", sr_no_dates, flags=re.IGNORECASE)
-        desc = base_description or ""
-        for num in nums:
-            trains_map[num] = desc
-
-    return trains_map
-
-
-def update_train_statuses(ru_text: str, raw_serbian_text: str):
-    # Сохраняем распарсенный статус поездов в соответствующий JSON-файл в data/status/
-    if not ru_text or not ru_text.strip():
-        return
-
-    first_line = ru_text.strip().splitlines()[0]
-    target_file = _detect_status_file(first_line)
-    if not target_file:
-        print(f"Статус не распознан для строки: {first_line}")
-        return
-
-    now = datetime.now(TIMEZONE)
-    cutoff_date = now.date() - timedelta(days=1)
-    date_keys = _extract_event_dates(ru_text, now=now)
-    trains_map = _extract_trains_and_descriptions(ru_text, raw_serbian_text)
-    if not trains_map:
-        print(f"Номера поездов не найдены, пропуск записи статуса ({target_file})")
-        return
-
-    data = _load_status_file(target_file)
-    written_dates = []
-    for date_key in date_keys:
-        parsed_date = datetime.strptime(date_key, "%Y-%m-%d").date()
-        if parsed_date < cutoff_date:
             continue
-        day_bucket = data.setdefault(date_key, {})
-        day_bucket.update(trains_map)
-        written_dates.append(date_key)
 
-    if written_dates:
+    if not valid_dates:
+        return
+
+    # Группируем поезда по целевому файлу статуса
+    per_status: dict[str, dict[str, str]] = {}
+    for train in trains:
+        st = train.get("status")
+        if st not in STATUS_FILES:
+            continue
+        per_status.setdefault(st, {})[train["number"]] = train.get("note_ru", "")
+
+    for st, trains_map in per_status.items():
+        target_file = STATUS_FILES[st]
+        data = _load_status_file(target_file)
+        for date_key in valid_dates:
+            day_bucket = data.setdefault(date_key, {})
+            day_bucket.update(trains_map)
         _save_status_file(target_file, data)
         print(
-            f"Статусы обновлены в {target_file}: даты {written_dates}, "
+            f"Статусы обновлены в {target_file}: даты {valid_dates}, "
             f"поезда {list(trains_map.keys())}"
         )
 
@@ -440,49 +707,53 @@ def main():
         print(f"Ночной режим (рабочие часы {START_HOUR}:00 - {END_HOUR}:00). Выход.")
         return
 
+    schedule_data = load_schedules()
+    print(f"Загружено поездов из локальных справочников: {len(schedule_data)}")
+
     seen = load_seen()
     news_list = get_latest_news()
     new_items = [item for item in news_list if item["id"] not in seen]
     print(f"Всего получено: {len(news_list)}, из них новых: {len(new_items)}")
 
     for item in new_items:
-        post_date = format_post_date(item.get("date", ""))
+        post_date_iso = format_post_date_iso(item.get("date", ""))
         try:
-            summaries = translate_and_shorten(item["text"], fallback_date=post_date)
+            analysis = analyze_news(item["text"], post_date_iso, schedule_data)
         except Exception as exc:
             # Не добавляем ID в seen_news.json, чтобы новость обработалась при следующем запуске
             print(f"Пропуск новости ID {item['id']} из-за сбоя Gemini API: {exc}")
             continue
 
-        ru_text = str(summaries.get("ru", "")).strip()
-        sr_text = str(summaries.get("sr", "")).strip()
+        update_train_statuses(analysis, now=now)
+        ru_text, sr_text = format_messages(analysis)
 
-        update_train_statuses(ru_text, item["text"])
+        tg_ok = False
+        if ru_text:
+            safe_ru = html.escape(ru_text)
+            safe_link = html.escape(str(item["link"]), quote=True)
+            tg_message = (
+                f"{safe_ru}\n\n"
+                f"<a href='{safe_link}'>Подробнее</a> | <a href='{SITE_URL}'>Расписание</a>"
+            )
+            tg_ok = send_to_telegram(tg_message)
 
-        safe_ru = html.escape(ru_text)
-        safe_link = html.escape(str(item["link"]), quote=True)
-        tg_message = (
-            f"{safe_ru}\n\n"
-            f"<a href='{safe_link}'>Подробнее</a> | <a href='{SITE_URL}'>Расписание</a>"
-        )
-        tg_ok = send_to_telegram(tg_message)
-
+        viber_ok = False
         if sr_text:
             viber_message = (
                 f"{sr_text}\n\n"
                 f"Detaljnije: https://www.srbvoz.rs/?p={item['id']}"
             )
-            send_to_viber(viber_message)
+            viber_ok = send_to_viber(viber_message)
         else:
             print(f"Viber: пустой сербский текст для ID {item['id']}, пропуск.")
 
-        if tg_ok:
+        if tg_ok or viber_ok:
             seen.add(item["id"])
             save_seen(seen)
             print(f"Обработано (ID {item['id']})")
         else:
             print(
-                f"Новость ID {item['id']} не отмечена как обработанная из-за сбоя отправки в Telegram"
+                f"Новость ID {item['id']} не отмечена как обработанная из-за сбоя доставки"
             )
         time.sleep(2)
 
