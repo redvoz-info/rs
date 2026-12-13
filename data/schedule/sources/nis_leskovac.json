@@ -1,0 +1,2136 @@
+{
+  "skipped": false,
+  "file": "Niš - Leskovac.pdf",
+  "slug": "nis_leskovac",
+  "pages": 1,
+  "layout": "normal",
+  "logical_tables": 2,
+  "parsed_at": "2026-12-13T22:49:47",
+  "typo_fixes": [],
+  "trains": [
+    {
+      "number": "3911",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Niš",
+          "arr": "04:00",
+          "dep": "04:00",
+          "time": "04:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Međurovo",
+          "arr": "04:10",
+          "dep": "04:10",
+          "time": "04:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Belotince",
+          "arr": "04:14",
+          "dep": "04:14",
+          "time": "04:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Čapljinac",
+          "arr": "04:16",
+          "dep": "04:16",
+          "time": "04:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Malošište",
+          "arr": "04:18",
+          "dep": "04:18",
+          "time": "04:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "04:21",
+          "dep": "04:22",
+          "time": "04:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Kočane",
+          "arr": "04:23",
+          "dep": "04:23",
+          "time": "04:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "04:26",
+          "dep": "04:26",
+          "time": "04:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "04:29",
+          "dep": "04:29",
+          "time": "04:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipovica",
+          "arr": "04:36",
+          "dep": "04:36",
+          "time": "04:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Pečenjevce",
+          "arr": "04:46",
+          "dep": "04:46",
+          "time": "04:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Živkovo",
+          "arr": "04:51",
+          "dep": "04:51",
+          "time": "04:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovac",
+          "arr": "05:01",
+          "dep": "05:01",
+          "time": "05:01",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "671",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Niš",
+          "arr": "06:00",
+          "dep": "06:00",
+          "time": "06:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "06:15",
+          "dep": "06:16",
+          "time": "06:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "06:19",
+          "dep": "06:19",
+          "time": "06:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "06:23",
+          "dep": "06:23",
+          "time": "06:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovac",
+          "arr": "06:53",
+          "dep": "06:53",
+          "time": "06:53",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "3913",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Niš",
+          "arr": "07:25",
+          "dep": "07:25",
+          "time": "07:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Međurovo",
+          "arr": "07:35",
+          "dep": "07:35",
+          "time": "07:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Belotince",
+          "arr": "07:39",
+          "dep": "07:39",
+          "time": "07:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Čapljinac",
+          "arr": "07:41",
+          "dep": "07:41",
+          "time": "07:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Malošište",
+          "arr": "07:43",
+          "dep": "07:43",
+          "time": "07:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "07:46",
+          "dep": "07:51",
+          "time": "07:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Kočane",
+          "arr": "07:53",
+          "dep": "07:53",
+          "time": "07:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "07:55",
+          "dep": "07:55",
+          "time": "07:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "07:58",
+          "dep": "07:58",
+          "time": "07:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipovica",
+          "arr": "08:05",
+          "dep": "08:05",
+          "time": "08:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Pečenjevce",
+          "arr": "08:15",
+          "dep": "08:15",
+          "time": "08:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Živkovo",
+          "arr": "08:20",
+          "dep": "08:20",
+          "time": "08:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovac",
+          "arr": "08:31",
+          "dep": "08:31",
+          "time": "08:31",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "673",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Niš",
+          "arr": "08:35",
+          "dep": "08:35",
+          "time": "08:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "08:50",
+          "dep": "08:51",
+          "time": "08:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "08:55",
+          "dep": "08:55",
+          "time": "08:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "08:59",
+          "dep": "08:59",
+          "time": "08:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovac",
+          "arr": "09:29",
+          "dep": "09:29",
+          "time": "09:29",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "3915",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Niš",
+          "arr": "10:18",
+          "dep": "10:18",
+          "time": "10:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Međurovo",
+          "arr": "10:27",
+          "dep": "10:27",
+          "time": "10:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Belotince",
+          "arr": "10:36",
+          "dep": "10:36",
+          "time": "10:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Čapljinac",
+          "arr": "10:38",
+          "dep": "10:38",
+          "time": "10:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Malošište",
+          "arr": "10:40",
+          "dep": "10:40",
+          "time": "10:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "10:43",
+          "dep": "10:44",
+          "time": "10:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Kočane",
+          "arr": "10:45",
+          "dep": "10:45",
+          "time": "10:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "10:48",
+          "dep": "10:48",
+          "time": "10:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "10:51",
+          "dep": "10:51",
+          "time": "10:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipovica",
+          "arr": "10:58",
+          "dep": "10:58",
+          "time": "10:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Pečenjevce",
+          "arr": "11:08",
+          "dep": "11:08",
+          "time": "11:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Živkovo",
+          "arr": "11:13",
+          "dep": "11:13",
+          "time": "11:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovac",
+          "arr": "11:23",
+          "dep": "11:23",
+          "time": "11:23",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "675",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Niš",
+          "arr": "12:35",
+          "dep": "12:35",
+          "time": "12:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "12:51",
+          "dep": "12:52",
+          "time": "12:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "12:56",
+          "dep": "12:56",
+          "time": "12:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "12:59",
+          "dep": "12:59",
+          "time": "12:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovac",
+          "arr": "13:29",
+          "dep": "13:29",
+          "time": "13:29",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "3917",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Niš",
+          "arr": "13:12",
+          "dep": "13:12",
+          "time": "13:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Međurovo",
+          "arr": "13:22",
+          "dep": "13:22",
+          "time": "13:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Belotince",
+          "arr": "13:25",
+          "dep": "13:25",
+          "time": "13:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Čapljinac",
+          "arr": "13:27",
+          "dep": "13:27",
+          "time": "13:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Malošište",
+          "arr": "13:29",
+          "dep": "13:29",
+          "time": "13:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "13:32",
+          "dep": "13:33",
+          "time": "13:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Kočane",
+          "arr": "13:35",
+          "dep": "13:35",
+          "time": "13:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "13:37",
+          "dep": "13:37",
+          "time": "13:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "13:40",
+          "dep": "13:40",
+          "time": "13:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipovica",
+          "arr": "13:46",
+          "dep": "13:46",
+          "time": "13:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Pečenjevce",
+          "arr": "14:00",
+          "dep": "14:00",
+          "time": "14:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Živkovo",
+          "arr": "14:05",
+          "dep": "14:05",
+          "time": "14:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovac",
+          "arr": "14:15",
+          "dep": "14:15",
+          "time": "14:15",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "677",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Niš",
+          "arr": "15:20",
+          "dep": "15:20",
+          "time": "15:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "15:35",
+          "dep": "15:36",
+          "time": "15:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "15:40",
+          "dep": "15:40",
+          "time": "15:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "15:43",
+          "dep": "15:43",
+          "time": "15:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovac",
+          "arr": "16:13",
+          "dep": "16:13",
+          "time": "16:13",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "3919",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Niš",
+          "arr": "16:12",
+          "dep": "16:12",
+          "time": "16:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Međurovo",
+          "arr": "16:21",
+          "dep": "16:21",
+          "time": "16:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Belotince",
+          "arr": "16:25",
+          "dep": "16:25",
+          "time": "16:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Čapljinac",
+          "arr": "16:27",
+          "dep": "16:27",
+          "time": "16:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Malošište",
+          "arr": "16:29",
+          "dep": "16:29",
+          "time": "16:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "16:32",
+          "dep": "16:33",
+          "time": "16:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Kočane",
+          "arr": "16:34",
+          "dep": "16:34",
+          "time": "16:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "16:37",
+          "dep": "16:37",
+          "time": "16:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "16:40",
+          "dep": "16:40",
+          "time": "16:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipovica",
+          "arr": "16:47",
+          "dep": "16:47",
+          "time": "16:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Pečenjevce",
+          "arr": "17:01",
+          "dep": "17:01",
+          "time": "17:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Živkovo",
+          "arr": "17:06",
+          "dep": "17:06",
+          "time": "17:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovac",
+          "arr": "17:16",
+          "dep": "17:16",
+          "time": "17:16",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "3921",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Niš",
+          "arr": "19:02",
+          "dep": "19:02",
+          "time": "19:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Međurovo",
+          "arr": "19:11",
+          "dep": "19:11",
+          "time": "19:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Belotince",
+          "arr": "19:14",
+          "dep": "19:14",
+          "time": "19:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Čapljinac",
+          "arr": "19:16",
+          "dep": "19:16",
+          "time": "19:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Malošište",
+          "arr": "19:18",
+          "dep": "19:18",
+          "time": "19:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "19:21",
+          "dep": "19:22",
+          "time": "19:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Kočane",
+          "arr": "19:23",
+          "dep": "19:23",
+          "time": "19:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "19:26",
+          "dep": "19:26",
+          "time": "19:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "19:29",
+          "dep": "19:29",
+          "time": "19:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipovica",
+          "arr": "19:35",
+          "dep": "19:35",
+          "time": "19:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Pečenjevce",
+          "arr": "19:46",
+          "dep": "19:46",
+          "time": "19:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Živkovo",
+          "arr": "19:51",
+          "dep": "19:51",
+          "time": "19:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovac",
+          "arr": "20:01",
+          "dep": "20:01",
+          "time": "20:01",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "679",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Niš",
+          "arr": "19:55",
+          "dep": "19:55",
+          "time": "19:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "20:11",
+          "dep": "20:12",
+          "time": "20:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "20:16",
+          "dep": "20:16",
+          "time": "20:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "20:19",
+          "dep": "20:19",
+          "time": "20:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovac",
+          "arr": "20:49",
+          "dep": "20:49",
+          "time": "20:49",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "3910",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Leskovac",
+          "arr": "05:32",
+          "dep": "05:32",
+          "time": "05:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Živkovo",
+          "arr": "05:42",
+          "dep": "05:42",
+          "time": "05:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Pečenjevce",
+          "arr": "05:48",
+          "dep": "05:48",
+          "time": "05:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipovica",
+          "arr": "05:58",
+          "dep": "05:58",
+          "time": "05:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "06:05",
+          "dep": "06:05",
+          "time": "06:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "06:08",
+          "dep": "06:08",
+          "time": "06:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Kočane",
+          "arr": "06:10",
+          "dep": "06:10",
+          "time": "06:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "06:12",
+          "dep": "06:17",
+          "time": "06:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Malošište",
+          "arr": "06:20",
+          "dep": "06:20",
+          "time": "06:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Čapljinac",
+          "arr": "06:22",
+          "dep": "06:22",
+          "time": "06:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Belotince",
+          "arr": "06:24",
+          "dep": "06:24",
+          "time": "06:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Međurovo",
+          "arr": "06:28",
+          "dep": "06:28",
+          "time": "06:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Niš",
+          "arr": "06:37",
+          "dep": "06:37",
+          "time": "06:37",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "670",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Leskovac",
+          "arr": "07:10",
+          "dep": "07:10",
+          "time": "07:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "07:40",
+          "dep": "07:40",
+          "time": "07:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "07:44",
+          "dep": "07:44",
+          "time": "07:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "07:49",
+          "dep": "07:50",
+          "time": "07:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Niš",
+          "arr": "08:05",
+          "dep": "08:05",
+          "time": "08:05",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "3912",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Leskovac",
+          "arr": "08:55",
+          "dep": "08:55",
+          "time": "08:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Živkovo",
+          "arr": "09:05",
+          "dep": "09:05",
+          "time": "09:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Pečenjevce",
+          "arr": "09:15",
+          "dep": "09:15",
+          "time": "09:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipovica",
+          "arr": "09:25",
+          "dep": "09:25",
+          "time": "09:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "09:32",
+          "dep": "09:32",
+          "time": "09:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "09:35",
+          "dep": "09:35",
+          "time": "09:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Kočane",
+          "arr": "09:37",
+          "dep": "09:37",
+          "time": "09:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "09:39",
+          "dep": "09:40",
+          "time": "09:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Malošište",
+          "arr": "09:42",
+          "dep": "09:42",
+          "time": "09:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Čapljinac",
+          "arr": "09:44",
+          "dep": "09:44",
+          "time": "09:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Belotince",
+          "arr": "09:47",
+          "dep": "09:47",
+          "time": "09:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Međurovo",
+          "arr": "09:51",
+          "dep": "09:51",
+          "time": "09:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Niš",
+          "arr": "10:01",
+          "dep": "10:01",
+          "time": "10:01",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "672",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Leskovac",
+          "arr": "09:45",
+          "dep": "09:45",
+          "time": "09:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "10:15",
+          "dep": "10:15",
+          "time": "10:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "10:19",
+          "dep": "10:19",
+          "time": "10:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "10:22",
+          "dep": "10:23",
+          "time": "10:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Niš",
+          "arr": "10:40",
+          "dep": "10:40",
+          "time": "10:40",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "3914",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Leskovac",
+          "arr": "11:50",
+          "dep": "11:50",
+          "time": "11:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Živkovo",
+          "arr": "12:00",
+          "dep": "12:00",
+          "time": "12:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Pečenjevce",
+          "arr": "12:06",
+          "dep": "12:06",
+          "time": "12:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipovica",
+          "arr": "12:15",
+          "dep": "12:15",
+          "time": "12:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "12:22",
+          "dep": "12:22",
+          "time": "12:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "12:25",
+          "dep": "12:25",
+          "time": "12:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Kočane",
+          "arr": "12:27",
+          "dep": "12:27",
+          "time": "12:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "12:29",
+          "dep": "12:30",
+          "time": "12:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Malošište",
+          "arr": "12:33",
+          "dep": "12:33",
+          "time": "12:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Čapljinac",
+          "arr": "12:35",
+          "dep": "12:35",
+          "time": "12:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Belotince",
+          "arr": "12:37",
+          "dep": "12:37",
+          "time": "12:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Međurovo",
+          "arr": "12:40",
+          "dep": "12:40",
+          "time": "12:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Niš",
+          "arr": "12:56",
+          "dep": "12:56",
+          "time": "12:56",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "674",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Leskovac",
+          "arr": "13:45",
+          "dep": "13:45",
+          "time": "13:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "14:15",
+          "dep": "14:15",
+          "time": "14:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "14:19",
+          "dep": "14:19",
+          "time": "14:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "14:22",
+          "dep": "14:23",
+          "time": "14:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Niš",
+          "arr": "14:40",
+          "dep": "14:40",
+          "time": "14:40",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "3916",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Leskovac",
+          "arr": "14:36",
+          "dep": "14:36",
+          "time": "14:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Živkovo",
+          "arr": "14:46",
+          "dep": "14:46",
+          "time": "14:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Pečenjevce",
+          "arr": "14:51",
+          "dep": "14:51",
+          "time": "14:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipovica",
+          "arr": "15:01",
+          "dep": "15:01",
+          "time": "15:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "15:07",
+          "dep": "15:07",
+          "time": "15:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "15:10",
+          "dep": "15:10",
+          "time": "15:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Kočane",
+          "arr": "15:12",
+          "dep": "15:12",
+          "time": "15:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "15:14",
+          "dep": "15:15",
+          "time": "15:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Malošište",
+          "arr": "15:17",
+          "dep": "15:17",
+          "time": "15:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Čapljinac",
+          "arr": "15:19",
+          "dep": "15:19",
+          "time": "15:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Belotince",
+          "arr": "15:22",
+          "dep": "15:22",
+          "time": "15:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Međurovo",
+          "arr": "15:25",
+          "dep": "15:25",
+          "time": "15:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Niš",
+          "arr": "15:39",
+          "dep": "15:39",
+          "time": "15:39",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "676",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Leskovac",
+          "arr": "16:45",
+          "dep": "16:45",
+          "time": "16:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "17:15",
+          "dep": "17:15",
+          "time": "17:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "17:19",
+          "dep": "17:19",
+          "time": "17:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "17:22",
+          "dep": "17:23",
+          "time": "17:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Niš",
+          "arr": "17:40",
+          "dep": "17:40",
+          "time": "17:40",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "3918",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Leskovac",
+          "arr": "17:40",
+          "dep": "17:40",
+          "time": "17:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Živkovo",
+          "arr": "17:50",
+          "dep": "17:50",
+          "time": "17:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Pečenjevce",
+          "arr": "17:56",
+          "dep": "17:56",
+          "time": "17:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipovica",
+          "arr": "18:06",
+          "dep": "18:06",
+          "time": "18:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "18:13",
+          "dep": "18:13",
+          "time": "18:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "18:16",
+          "dep": "18:16",
+          "time": "18:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Kočane",
+          "arr": "18:18",
+          "dep": "18:18",
+          "time": "18:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "18:20",
+          "dep": "18:21",
+          "time": "18:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Malošište",
+          "arr": "18:23",
+          "dep": "18:23",
+          "time": "18:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Čapljinac",
+          "arr": "18:25",
+          "dep": "18:25",
+          "time": "18:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Belotince",
+          "arr": "18:28",
+          "dep": "18:28",
+          "time": "18:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Međurovo",
+          "arr": "18:32",
+          "dep": "18:32",
+          "time": "18:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Niš",
+          "arr": "18:43",
+          "dep": "18:43",
+          "time": "18:43",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "3920",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Leskovac",
+          "arr": "20:16",
+          "dep": "20:16",
+          "time": "20:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Živkovo",
+          "arr": "20:26",
+          "dep": "20:26",
+          "time": "20:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Pečenjevce",
+          "arr": "20:36",
+          "dep": "20:36",
+          "time": "20:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipovica",
+          "arr": "20:46",
+          "dep": "20:46",
+          "time": "20:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "20:53",
+          "dep": "20:53",
+          "time": "20:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "20:56",
+          "dep": "20:56",
+          "time": "20:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Kočane",
+          "arr": "20:58",
+          "dep": "20:58",
+          "time": "20:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "21:00",
+          "dep": "21:01",
+          "time": "21:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Malošište",
+          "arr": "21:03",
+          "dep": "21:03",
+          "time": "21:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Čapljinac",
+          "arr": "21:05",
+          "dep": "21:05",
+          "time": "21:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Belotince",
+          "arr": "21:08",
+          "dep": "21:08",
+          "time": "21:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Međurovo",
+          "arr": "21:12",
+          "dep": "21:12",
+          "time": "21:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Niš",
+          "arr": "21:21",
+          "dep": "21:21",
+          "time": "21:21",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "678",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Leskovac",
+          "arr": "21:30",
+          "dep": "21:30",
+          "time": "21:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Brestovac",
+          "arr": "22:00",
+          "dep": "22:00",
+          "time": "22:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Pukovac",
+          "arr": "22:04",
+          "dep": "22:04",
+          "time": "22:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Doljevac",
+          "arr": "22:07",
+          "dep": "22:08",
+          "time": "22:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Niš",
+          "arr": "22:25",
+          "dep": "22:25",
+          "time": "22:25",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    }
+  ]
+}

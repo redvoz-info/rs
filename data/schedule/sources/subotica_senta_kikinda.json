@@ -1,0 +1,1452 @@
+{
+  "skipped": false,
+  "file": "Subotica - Senta - Kikinda.pdf",
+  "slug": "subotica_senta_kikinda",
+  "pages": 1,
+  "layout": "butterfly",
+  "logical_tables": 1,
+  "parsed_at": "2026-12-13T22:49:48",
+  "typo_fixes": [],
+  "trains": [
+    {
+      "number": "4511",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Subotica",
+          "arr": "04:45",
+          "dep": "04:45",
+          "time": "04:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Gabrić",
+          "arr": "05:00",
+          "dep": "05:00",
+          "time": "05:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Orom",
+          "arr": "05:05",
+          "dep": "05:05",
+          "time": "05:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Doline",
+          "arr": "05:10",
+          "dep": "05:10",
+          "time": "05:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogaraš",
+          "arr": "05:15",
+          "dep": "05:15",
+          "time": "05:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornji Breg",
+          "arr": "05:23",
+          "dep": "05:23",
+          "time": "05:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Senta",
+          "arr": "05:30",
+          "dep": "05:30",
+          "time": "05:30",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2511",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Subotica",
+          "arr": "06:50",
+          "dep": "06:50",
+          "time": "06:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Gabrić",
+          "arr": "07:04",
+          "dep": "07:04",
+          "time": "07:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Orom",
+          "arr": "07:09",
+          "dep": "07:09",
+          "time": "07:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Doline",
+          "arr": "07:14",
+          "dep": "07:14",
+          "time": "07:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogaraš",
+          "arr": "07:19",
+          "dep": "07:19",
+          "time": "07:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornji Breg",
+          "arr": "07:27",
+          "dep": "07:27",
+          "time": "07:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Senta",
+          "arr": "07:34",
+          "dep": "07:49",
+          "time": "07:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Čoka",
+          "arr": "08:07",
+          "dep": "08:07",
+          "time": "08:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Ostojićevo",
+          "arr": "08:16",
+          "dep": "08:16",
+          "time": "08:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Padej",
+          "arr": "08:26",
+          "dep": "08:26",
+          "time": "08:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Bočar",
+          "arr": "08:42",
+          "dep": "08:42",
+          "time": "08:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "08:49",
+          "dep": "09:05",
+          "time": "08:49",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "4501",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Subotica",
+          "arr": "09:05",
+          "dep": "09:05",
+          "time": "09:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Gabrić",
+          "arr": "09:19",
+          "dep": "09:19",
+          "time": "09:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Orom",
+          "arr": "09:24",
+          "dep": "09:24",
+          "time": "09:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Doline",
+          "arr": "09:29",
+          "dep": "09:29",
+          "time": "09:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogaraš",
+          "arr": "09:34",
+          "dep": "09:34",
+          "time": "09:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornji Breg",
+          "arr": "09:42",
+          "dep": "09:42",
+          "time": "09:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Senta",
+          "arr": "09:49",
+          "dep": "10:04",
+          "time": "10:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Čoka",
+          "arr": "10:22",
+          "dep": "10:22",
+          "time": "10:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Ostojićevo",
+          "arr": "10:31",
+          "dep": "10:31",
+          "time": "10:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Padej",
+          "arr": "10:41",
+          "dep": "10:41",
+          "time": "10:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Bočar",
+          "arr": "10:57",
+          "dep": "10:57",
+          "time": "10:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "11:04",
+          "dep": "11:19",
+          "time": "11:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Kikinda",
+          "arr": "11:40",
+          "dep": "11:40",
+          "time": "11:40",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "4503",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Subotica",
+          "arr": "12:45",
+          "dep": "12:45",
+          "time": "12:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Gabrić",
+          "arr": "12:59",
+          "dep": "12:59",
+          "time": "12:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Orom",
+          "arr": "13:04",
+          "dep": "13:04",
+          "time": "13:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Doline",
+          "arr": "13:09",
+          "dep": "13:09",
+          "time": "13:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogaraš",
+          "arr": "13:14",
+          "dep": "13:14",
+          "time": "13:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornji Breg",
+          "arr": "13:22",
+          "dep": "13:22",
+          "time": "13:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Senta",
+          "arr": "13:29",
+          "dep": "13:44",
+          "time": "13:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Čoka",
+          "arr": "14:02",
+          "dep": "14:02",
+          "time": "14:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Ostojićevo",
+          "arr": "14:11",
+          "dep": "14:11",
+          "time": "14:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Padej",
+          "arr": "14:21",
+          "dep": "14:21",
+          "time": "14:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Bočar",
+          "arr": "14:37",
+          "dep": "14:37",
+          "time": "14:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "14:44",
+          "dep": "14:59",
+          "time": "14:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Kikinda",
+          "arr": "15:20",
+          "dep": "15:20",
+          "time": "15:20",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2520",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "15:46",
+          "dep": "15:47",
+          "time": "15:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Kikinda",
+          "arr": "16:09",
+          "dep": "16:09",
+          "time": "16:09",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "4513",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "workdays",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća subotom, nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Subotica",
+          "arr": "15:30",
+          "dep": "15:30",
+          "time": "15:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Gabrić",
+          "arr": "15:44",
+          "dep": "15:44",
+          "time": "15:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Orom",
+          "arr": "15:49",
+          "dep": "15:49",
+          "time": "15:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Doline",
+          "arr": "15:54",
+          "dep": "15:54",
+          "time": "15:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogaraš",
+          "arr": "15:59",
+          "dep": "15:59",
+          "time": "15:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornji Breg",
+          "arr": "16:07",
+          "dep": "16:07",
+          "time": "16:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Senta",
+          "arr": "16:14",
+          "dep": "16:14",
+          "time": "16:14",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "4505",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Subotica",
+          "arr": "19:00",
+          "dep": "19:00",
+          "time": "19:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Gabrić",
+          "arr": "19:14",
+          "dep": "19:14",
+          "time": "19:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Orom",
+          "arr": "19:19",
+          "dep": "19:19",
+          "time": "19:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Doline",
+          "arr": "19:24",
+          "dep": "19:24",
+          "time": "19:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogaraš",
+          "arr": "19:29",
+          "dep": "19:29",
+          "time": "19:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornji Breg",
+          "arr": "19:37",
+          "dep": "19:37",
+          "time": "19:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Senta",
+          "arr": "19:44",
+          "dep": "20:00",
+          "time": "20:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Čoka",
+          "arr": "20:18",
+          "dep": "20:18",
+          "time": "20:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Ostojićevo",
+          "arr": "20:27",
+          "dep": "20:27",
+          "time": "20:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Padej",
+          "arr": "20:37",
+          "dep": "20:37",
+          "time": "20:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Bočar",
+          "arr": "20:53",
+          "dep": "20:53",
+          "time": "20:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "21:00",
+          "dep": "21:15",
+          "time": "21:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Kikinda",
+          "arr": "21:36",
+          "dep": "21:36",
+          "time": "21:36",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2521",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Kikinda",
+          "arr": "05:00",
+          "dep": "05:00",
+          "time": "05:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "05:21",
+          "dep": "05:22",
+          "time": "05:21",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "4510",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Senta",
+          "arr": "05:50",
+          "dep": "05:50",
+          "time": "05:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornji Breg",
+          "arr": "05:58",
+          "dep": "05:58",
+          "time": "05:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogaraš",
+          "arr": "06:05",
+          "dep": "06:05",
+          "time": "06:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Doline",
+          "arr": "06:11",
+          "dep": "06:11",
+          "time": "06:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Orom",
+          "arr": "06:16",
+          "dep": "06:16",
+          "time": "06:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Gabrić",
+          "arr": "06:20",
+          "dep": "06:20",
+          "time": "06:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Subotica",
+          "arr": "06:34",
+          "dep": "06:34",
+          "time": "06:34",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "2510",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "08:57",
+          "dep": "08:58",
+          "time": "08:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Bočar",
+          "arr": "09:05",
+          "dep": "09:05",
+          "time": "09:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Padej",
+          "arr": "09:22",
+          "dep": "09:22",
+          "time": "09:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Ostojićevo",
+          "arr": "09:31",
+          "dep": "09:31",
+          "time": "09:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Čoka",
+          "arr": "09:40",
+          "dep": "09:40",
+          "time": "09:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Senta",
+          "arr": "09:58",
+          "dep": "10:13",
+          "time": "10:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornji Breg",
+          "arr": "10:21",
+          "dep": "10:21",
+          "time": "10:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogaraš",
+          "arr": "10:28",
+          "dep": "10:28",
+          "time": "10:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Doline",
+          "arr": "10:34",
+          "dep": "10:34",
+          "time": "10:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Orom",
+          "arr": "10:39",
+          "dep": "10:39",
+          "time": "10:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Gabrić",
+          "arr": "10:44",
+          "dep": "10:44",
+          "time": "10:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Subotica",
+          "arr": "10:58",
+          "dep": "10:58",
+          "time": "10:58",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "2523",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Kikinda",
+          "arr": "12:05",
+          "dep": "12:05",
+          "time": "12:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "12:26",
+          "dep": "12:27",
+          "time": "12:26",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "2512",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "12:17",
+          "dep": "12:35",
+          "time": "12:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Bočar",
+          "arr": "12:42",
+          "dep": "12:42",
+          "time": "12:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Padej",
+          "arr": "12:59",
+          "dep": "12:59",
+          "time": "12:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Ostojićevo",
+          "arr": "13:08",
+          "dep": "13:08",
+          "time": "13:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Čoka",
+          "arr": "13:17",
+          "dep": "13:17",
+          "time": "13:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Senta",
+          "arr": "13:35",
+          "dep": "13:50",
+          "time": "13:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornji Breg",
+          "arr": "13:58",
+          "dep": "13:58",
+          "time": "13:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogaraš",
+          "arr": "14:05",
+          "dep": "14:05",
+          "time": "14:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Doline",
+          "arr": "14:11",
+          "dep": "14:11",
+          "time": "14:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Orom",
+          "arr": "14:16",
+          "dep": "14:16",
+          "time": "14:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Gabrić",
+          "arr": "14:21",
+          "dep": "14:21",
+          "time": "14:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Subotica",
+          "arr": "14:35",
+          "dep": "14:35",
+          "time": "14:35",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "4512",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "workdays",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća subotom, nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Senta",
+          "arr": "16:45",
+          "dep": "16:45",
+          "time": "16:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornji Breg",
+          "arr": "16:53",
+          "dep": "16:53",
+          "time": "16:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogaraš",
+          "arr": "17:00",
+          "dep": "17:00",
+          "time": "17:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Doline",
+          "arr": "17:06",
+          "dep": "17:06",
+          "time": "17:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Orom",
+          "arr": "17:11",
+          "dep": "17:11",
+          "time": "17:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Gabrić",
+          "arr": "17:15",
+          "dep": "17:15",
+          "time": "17:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Subotica",
+          "arr": "17:30",
+          "dep": "17:30",
+          "time": "17:30",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "2525",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Kikinda",
+          "arr": "16:28",
+          "dep": "16:28",
+          "time": "16:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "16:49",
+          "dep": "16:50",
+          "time": "16:49",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "4500",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Kikinda",
+          "arr": "18:00",
+          "dep": "18:00",
+          "time": "18:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "18:21",
+          "dep": "18:36",
+          "time": "18:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Bočar",
+          "arr": "18:44",
+          "dep": "18:44",
+          "time": "18:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Padej",
+          "arr": "19:01",
+          "dep": "19:01",
+          "time": "19:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Ostojićevo",
+          "arr": "19:12",
+          "dep": "19:12",
+          "time": "19:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Čoka",
+          "arr": "19:20",
+          "dep": "19:20",
+          "time": "19:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Senta",
+          "arr": "19:37",
+          "dep": "19:54",
+          "time": "19:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornji Breg",
+          "arr": "20:03",
+          "dep": "20:03",
+          "time": "20:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogaraš",
+          "arr": "20:10",
+          "dep": "20:10",
+          "time": "20:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Doline",
+          "arr": "20:16",
+          "dep": "20:16",
+          "time": "20:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Orom",
+          "arr": "20:21",
+          "dep": "20:21",
+          "time": "20:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Gabrić",
+          "arr": "20:25",
+          "dep": "20:25",
+          "time": "20:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Subotica",
+          "arr": "20:39",
+          "dep": "20:39",
+          "time": "20:39",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "2514",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": true,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća subotom i dan pre državnog praznika"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "20:52",
+          "dep": "21:08",
+          "time": "21:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Bočar",
+          "arr": "21:15",
+          "dep": "21:15",
+          "time": "21:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Padej",
+          "arr": "21:32",
+          "dep": "21:32",
+          "time": "21:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Ostojićevo",
+          "arr": "21:41",
+          "dep": "21:41",
+          "time": "21:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Čoka",
+          "arr": "21:50",
+          "dep": "21:50",
+          "time": "21:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Senta",
+          "arr": "22:07",
+          "dep": "22:22",
+          "time": "22:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornji Breg",
+          "arr": "22:31",
+          "dep": "22:31",
+          "time": "22:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogaraš",
+          "arr": "22:38",
+          "dep": "22:38",
+          "time": "22:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Doline",
+          "arr": "22:44",
+          "dep": "22:44",
+          "time": "22:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Orom",
+          "arr": "22:48",
+          "dep": "22:48",
+          "time": "22:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Gabrić",
+          "arr": "22:53",
+          "dep": "22:53",
+          "time": "22:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Subotica",
+          "arr": "23:07",
+          "dep": "23:07",
+          "time": "23:07",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    }
+  ]
+}

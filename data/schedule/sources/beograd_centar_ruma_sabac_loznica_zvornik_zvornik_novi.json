@@ -1,0 +1,862 @@
+{
+  "skipped": false,
+  "file": "Beograd centar - Ruma - Šabac - Loznica - Zvornik - Zvornik Novi.pdf",
+  "slug": "beograd_centar_ruma_sabac_loznica_zvornik_zvornik_novi",
+  "pages": 1,
+  "layout": "butterfly",
+  "logical_tables": 1,
+  "parsed_at": "2026-12-13T22:49:47",
+  "typo_fixes": [],
+  "trains": [
+    {
+      "number": "5231",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Ruma",
+          "arr": "05:40",
+          "dep": "05:40",
+          "time": "05:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Buđanovci",
+          "arr": "05:53",
+          "dep": "05:53",
+          "time": "05:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikinci",
+          "arr": "05:59",
+          "dep": "05:59",
+          "time": "05:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Platičevo",
+          "arr": "06:06",
+          "dep": "06:06",
+          "time": "06:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Klenak",
+          "arr": "06:14",
+          "dep": "06:14",
+          "time": "06:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Šabac",
+          "arr": "06:21",
+          "dep": "06:21",
+          "time": "06:21",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "621",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "09:50",
+          "dep": "09:50",
+          "time": "09:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "09:57",
+          "dep": "09:57",
+          "time": "09:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "10:17",
+          "dep": "10:17",
+          "time": "10:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "10:43",
+          "dep": "10:58",
+          "time": "10:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Buđanovci",
+          "arr": "11:13",
+          "dep": "11:13",
+          "time": "11:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikinci",
+          "arr": "11:20",
+          "dep": "11:20",
+          "time": "11:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Platičevo",
+          "arr": "11:26",
+          "dep": "11:26",
+          "time": "11:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Klenak",
+          "arr": "11:35",
+          "dep": "11:35",
+          "time": "11:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Majur",
+          "arr": "11:46",
+          "dep": "11:46",
+          "time": "11:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Prnjavor Mačvanski",
+          "arr": "12:17",
+          "dep": "12:17",
+          "time": "12:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Lešnica",
+          "arr": "12:27",
+          "dep": "12:27",
+          "time": "12:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Loznica",
+          "arr": "12:47",
+          "dep": "12:47",
+          "time": "12:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Koviljača",
+          "arr": "12:56",
+          "dep": "12:56",
+          "time": "12:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Brasina",
+          "arr": "13:17",
+          "dep": "13:17",
+          "time": "13:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Donja Borina",
+          "arr": "13:22",
+          "dep": "13:22",
+          "time": "13:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Zvornik",
+          "arr": "13:33",
+          "dep": "13:33",
+          "time": "13:33",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "5235",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Ruma",
+          "arr": "17:00",
+          "dep": "17:00",
+          "time": "17:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Buđanovci",
+          "arr": "17:13",
+          "dep": "17:13",
+          "time": "17:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikinci",
+          "arr": "17:19",
+          "dep": "17:19",
+          "time": "17:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Platičevo",
+          "arr": "17:26",
+          "dep": "17:26",
+          "time": "17:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Klenak",
+          "arr": "17:34",
+          "dep": "17:34",
+          "time": "17:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Šabac",
+          "arr": "17:41",
+          "dep": "17:41",
+          "time": "17:41",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "421",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "18:16",
+          "dep": "18:16",
+          "time": "18:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "18:22",
+          "dep": "18:22",
+          "time": "18:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "18:42",
+          "dep": "18:42",
+          "time": "18:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "19:06",
+          "dep": "19:16",
+          "time": "19:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Buđanovci",
+          "arr": "19:31",
+          "dep": "19:31",
+          "time": "19:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikinci",
+          "arr": "19:37",
+          "dep": "19:37",
+          "time": "19:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Platičevo",
+          "arr": "19:43",
+          "dep": "19:43",
+          "time": "19:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Klenak",
+          "arr": "19:52",
+          "dep": "19:52",
+          "time": "19:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Majur",
+          "arr": "20:01",
+          "dep": "20:01",
+          "time": "20:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Prnjavor Mačvanski",
+          "arr": "20:31",
+          "dep": "20:31",
+          "time": "20:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Lešnica",
+          "arr": "20:40",
+          "dep": "20:40",
+          "time": "20:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Loznica",
+          "arr": "20:59",
+          "dep": "20:59",
+          "time": "20:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Koviljača",
+          "arr": "21:07",
+          "dep": "21:07",
+          "time": "21:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Brasina",
+          "arr": "21:57",
+          "dep": "21:57",
+          "time": "21:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Zvornik Novi",
+          "arr": "22:06",
+          "dep": "22:06",
+          "time": "22:06",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "420",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zvornik Novi",
+          "arr": "04:44",
+          "dep": "04:44",
+          "time": "04:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Brasina",
+          "arr": "05:07",
+          "dep": "05:07",
+          "time": "05:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Koviljača",
+          "arr": "05:28",
+          "dep": "05:28",
+          "time": "05:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Loznica",
+          "arr": "05:37",
+          "dep": "05:37",
+          "time": "05:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Lešnica",
+          "arr": "05:55",
+          "dep": "05:55",
+          "time": "05:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Prnjavor Mačvanski",
+          "arr": "06:04",
+          "dep": "06:04",
+          "time": "06:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Majur",
+          "arr": "06:34",
+          "dep": "06:34",
+          "time": "06:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Klenak",
+          "arr": "06:43",
+          "dep": "06:43",
+          "time": "06:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Platičevo",
+          "arr": "06:51",
+          "dep": "06:51",
+          "time": "06:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikinci",
+          "arr": "06:57",
+          "dep": "06:57",
+          "time": "06:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Buđanovci",
+          "arr": "07:04",
+          "dep": "07:04",
+          "time": "07:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "07:16",
+          "dep": "07:31",
+          "time": "07:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "07:59",
+          "dep": "07:59",
+          "time": "07:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "08:18",
+          "dep": "08:18",
+          "time": "08:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "08:25",
+          "dep": "08:25",
+          "time": "08:25",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "5230",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Šabac",
+          "arr": "08:15",
+          "dep": "08:15",
+          "time": "08:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Klenak",
+          "arr": "08:23",
+          "dep": "08:23",
+          "time": "08:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Platičevo",
+          "arr": "08:31",
+          "dep": "08:31",
+          "time": "08:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikinci",
+          "arr": "08:37",
+          "dep": "08:37",
+          "time": "08:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Buđanovci",
+          "arr": "08:44",
+          "dep": "08:44",
+          "time": "08:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "08:56",
+          "dep": "08:56",
+          "time": "08:56",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "620",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zvornik",
+          "arr": "13:49",
+          "dep": "13:49",
+          "time": "13:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Donja Borina",
+          "arr": "14:00",
+          "dep": "14:00",
+          "time": "14:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Brasina",
+          "arr": "14:05",
+          "dep": "14:05",
+          "time": "14:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Koviljača",
+          "arr": "14:26",
+          "dep": "14:26",
+          "time": "14:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Loznica",
+          "arr": "14:35",
+          "dep": "14:35",
+          "time": "14:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Lešnica",
+          "arr": "14:53",
+          "dep": "14:53",
+          "time": "14:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Prnjavor Mačvanski",
+          "arr": "15:02",
+          "dep": "15:02",
+          "time": "15:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Majur",
+          "arr": "15:32",
+          "dep": "15:32",
+          "time": "15:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Klenak",
+          "arr": "15:41",
+          "dep": "15:41",
+          "time": "15:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Platičevo",
+          "arr": "15:49",
+          "dep": "15:49",
+          "time": "15:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikinci",
+          "arr": "15:55",
+          "dep": "15:55",
+          "time": "15:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Buđanovci",
+          "arr": "16:02",
+          "dep": "16:02",
+          "time": "16:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "16:14",
+          "dep": "16:37",
+          "time": "16:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "17:09",
+          "dep": "17:09",
+          "time": "17:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "17:30",
+          "dep": "17:30",
+          "time": "17:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "17:37",
+          "dep": "17:37",
+          "time": "17:37",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "5234",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Šabac",
+          "arr": "21:28",
+          "dep": "21:28",
+          "time": "21:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Klenak",
+          "arr": "21:36",
+          "dep": "21:36",
+          "time": "21:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Platičevo",
+          "arr": "21:44",
+          "dep": "21:44",
+          "time": "21:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikinci",
+          "arr": "21:50",
+          "dep": "21:50",
+          "time": "21:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Buđanovci",
+          "arr": "21:57",
+          "dep": "21:57",
+          "time": "21:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "22:09",
+          "dep": "22:09",
+          "time": "22:09",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    }
+  ]
+}

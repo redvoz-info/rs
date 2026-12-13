@@ -1,0 +1,2514 @@
+{
+  "skipped": false,
+  "file": "Beograd centar - Zemun - Ruma - Sremska Mitrovica - Šid.pdf",
+  "slug": "beograd_centar_zemun_ruma_sremska_mitrovica_sid",
+  "pages": 2,
+  "layout": "normal",
+  "logical_tables": 2,
+  "parsed_at": "2026-12-13T22:49:47",
+  "typo_fixes": [],
+  "trains": [
+    {
+      "number": "3210",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Ruma",
+          "arr": "03:37",
+          "dep": "03:37",
+          "time": "03:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "04:13",
+          "dep": "04:13",
+          "time": "04:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "04:24",
+          "dep": "04:24",
+          "time": "04:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "04:46",
+          "dep": "04:46",
+          "time": "04:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Šid",
+          "arr": "05:00",
+          "dep": "05:00",
+          "time": "05:00",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "720",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "06:48",
+          "dep": "06:48",
+          "time": "06:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "06:54",
+          "dep": "06:54",
+          "time": "06:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemun",
+          "arr": "06:56",
+          "dep": "06:56",
+          "time": "06:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Batajnica",
+          "arr": "07:03",
+          "dep": "07:03",
+          "time": "07:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Nova Pazova",
+          "arr": "07:08",
+          "dep": "07:08",
+          "time": "07:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "07:13",
+          "dep": "07:13",
+          "time": "07:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "07:28",
+          "dep": "07:28",
+          "time": "07:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "07:37",
+          "dep": "07:38",
+          "time": "07:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "08:15",
+          "dep": "08:15",
+          "time": "08:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "08:27",
+          "dep": "08:27",
+          "time": "08:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "08:38",
+          "dep": "08:38",
+          "time": "08:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Šid",
+          "arr": "08:50",
+          "dep": "08:50",
+          "time": "08:50",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "821",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Putinci",
+          "arr": "08:05",
+          "dep": "08:05",
+          "time": "08:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "08:13",
+          "dep": "08:14",
+          "time": "08:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "08:50",
+          "dep": "08:50",
+          "time": "08:50",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2200",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zemun",
+          "arr": "08:17",
+          "dep": "08:17",
+          "time": "08:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemunsko polje",
+          "arr": "08:20",
+          "dep": "08:20",
+          "time": "08:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Batajnica",
+          "arr": "08:25",
+          "dep": "08:25",
+          "time": "08:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Nova Pazova",
+          "arr": "08:29",
+          "dep": "08:29",
+          "time": "08:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "08:35",
+          "dep": "08:35",
+          "time": "08:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Golubinci",
+          "arr": "08:44",
+          "dep": "08:44",
+          "time": "08:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "08:51",
+          "dep": "08:51",
+          "time": "08:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevci",
+          "arr": "08:56",
+          "dep": "08:56",
+          "time": "08:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "09:01",
+          "dep": "09:03",
+          "time": "09:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "09:46",
+          "dep": "09:46",
+          "time": "09:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "09:58",
+          "dep": "09:58",
+          "time": "09:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "10:10",
+          "dep": "10:10",
+          "time": "10:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Šid",
+          "arr": "10:21",
+          "dep": "10:21",
+          "time": "10:21",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "621",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "09:50",
+          "dep": "09:50",
+          "time": "09:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "09:57",
+          "dep": "09:57",
+          "time": "09:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "10:17",
+          "dep": "10:17",
+          "time": "10:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "10:43",
+          "dep": "10:58",
+          "time": "10:43",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "823",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Putinci",
+          "arr": "12:00",
+          "dep": "12:00",
+          "time": "12:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "12:08",
+          "dep": "12:09",
+          "time": "12:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "12:45",
+          "dep": "12:45",
+          "time": "12:45",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "722",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "12:05",
+          "dep": "12:05",
+          "time": "12:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "12:10",
+          "dep": "12:10",
+          "time": "12:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemun",
+          "arr": "12:13",
+          "dep": "12:13",
+          "time": "12:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Batajnica",
+          "arr": "12:19",
+          "dep": "12:19",
+          "time": "12:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Nova Pazova",
+          "arr": "12:24",
+          "dep": "12:24",
+          "time": "12:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "12:29",
+          "dep": "12:29",
+          "time": "12:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "12:44",
+          "dep": "12:44",
+          "time": "12:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "12:51",
+          "dep": "12:52",
+          "time": "12:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "13:29",
+          "dep": "13:29",
+          "time": "13:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "13:41",
+          "dep": "13:41",
+          "time": "13:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "13:52",
+          "dep": "13:52",
+          "time": "13:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Šid",
+          "arr": "14:04",
+          "dep": "14:04",
+          "time": "14:04",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2202",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zemun",
+          "arr": "14:16",
+          "dep": "14:16",
+          "time": "14:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemunsko polje",
+          "arr": "14:19",
+          "dep": "14:19",
+          "time": "14:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Batajnica",
+          "arr": "14:25",
+          "dep": "14:25",
+          "time": "14:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Nova Pazova",
+          "arr": "14:29",
+          "dep": "14:29",
+          "time": "14:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "14:34",
+          "dep": "14:34",
+          "time": "14:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Golubinci",
+          "arr": "14:44",
+          "dep": "14:44",
+          "time": "14:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "14:50",
+          "dep": "14:50",
+          "time": "14:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevci",
+          "arr": "14:55",
+          "dep": "14:55",
+          "time": "14:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "14:59",
+          "dep": "15:00",
+          "time": "15:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "15:36",
+          "dep": "15:36",
+          "time": "15:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "15:48",
+          "dep": "15:48",
+          "time": "15:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "16:00",
+          "dep": "16:00",
+          "time": "16:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Šid",
+          "arr": "16:11",
+          "dep": "16:11",
+          "time": "16:11",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "825",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Putinci",
+          "arr": "16:25",
+          "dep": "16:25",
+          "time": "16:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "16:33",
+          "dep": "16:34",
+          "time": "16:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "17:10",
+          "dep": "17:10",
+          "time": "17:10",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "724",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "16:46",
+          "dep": "16:46",
+          "time": "16:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "16:53",
+          "dep": "16:53",
+          "time": "16:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemun",
+          "arr": "16:56",
+          "dep": "16:56",
+          "time": "16:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Batajnica",
+          "arr": "17:03",
+          "dep": "17:03",
+          "time": "17:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Nova Pazova",
+          "arr": "17:08",
+          "dep": "17:08",
+          "time": "17:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "17:13",
+          "dep": "17:13",
+          "time": "17:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "17:28",
+          "dep": "17:28",
+          "time": "17:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "17:35",
+          "dep": "17:36",
+          "time": "17:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "18:14",
+          "dep": "18:14",
+          "time": "18:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "18:28",
+          "dep": "18:28",
+          "time": "18:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "18:42",
+          "dep": "18:42",
+          "time": "18:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Šid",
+          "arr": "18:54",
+          "dep": "18:54",
+          "time": "18:54",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "421",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "18:16",
+          "dep": "18:16",
+          "time": "18:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "18:22",
+          "dep": "18:22",
+          "time": "18:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "18:42",
+          "dep": "18:42",
+          "time": "18:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "19:06",
+          "dep": "19:16",
+          "time": "19:06",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "827",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Putinci",
+          "arr": "19:50",
+          "dep": "19:50",
+          "time": "19:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "19:58",
+          "dep": "19:59",
+          "time": "19:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "20:36",
+          "dep": "20:36",
+          "time": "20:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "20:47",
+          "dep": "20:47",
+          "time": "20:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "20:57",
+          "dep": "20:57",
+          "time": "20:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Šid",
+          "arr": "21:08",
+          "dep": "21:08",
+          "time": "21:08",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2204",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zemun",
+          "arr": "20:10",
+          "dep": "20:10",
+          "time": "20:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemunsko polje",
+          "arr": "20:14",
+          "dep": "20:14",
+          "time": "20:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Batajnica",
+          "arr": "20:19",
+          "dep": "20:19",
+          "time": "20:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Nova Pazova",
+          "arr": "20:23",
+          "dep": "20:23",
+          "time": "20:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "20:29",
+          "dep": "20:29",
+          "time": "20:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Golubinci",
+          "arr": "20:38",
+          "dep": "20:38",
+          "time": "20:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "20:44",
+          "dep": "20:44",
+          "time": "20:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevci",
+          "arr": "20:48",
+          "dep": "20:48",
+          "time": "20:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "20:52",
+          "dep": "20:53",
+          "time": "20:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "21:30",
+          "dep": "21:30",
+          "time": "21:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "21:42",
+          "dep": "21:42",
+          "time": "21:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "21:53",
+          "dep": "21:53",
+          "time": "21:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Šid",
+          "arr": "22:05",
+          "dep": "22:05",
+          "time": "22:05",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "726",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "21:32",
+          "dep": "21:32",
+          "time": "21:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "21:38",
+          "dep": "21:38",
+          "time": "21:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemun",
+          "arr": "21:41",
+          "dep": "21:41",
+          "time": "21:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Batajnica",
+          "arr": "21:49",
+          "dep": "21:49",
+          "time": "21:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Nova Pazova",
+          "arr": "21:54",
+          "dep": "21:54",
+          "time": "21:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "21:59",
+          "dep": "21:59",
+          "time": "21:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "22:14",
+          "dep": "22:14",
+          "time": "22:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "22:22",
+          "dep": "22:23",
+          "time": "22:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "23:02",
+          "dep": "23:02",
+          "time": "23:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "23:15",
+          "dep": "23:15",
+          "time": "23:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "23:27",
+          "dep": "23:27",
+          "time": "23:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Šid",
+          "arr": "23:39",
+          "dep": "23:39",
+          "time": "23:39",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "721",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Šid",
+          "arr": "04:30",
+          "dep": "04:30",
+          "time": "04:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "04:43",
+          "dep": "04:43",
+          "time": "04:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "04:55",
+          "dep": "04:55",
+          "time": "04:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "05:07",
+          "dep": "05:07",
+          "time": "05:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "05:24",
+          "dep": "05:25",
+          "time": "05:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "05:36",
+          "dep": "05:36",
+          "time": "05:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "05:54",
+          "dep": "05:54",
+          "time": "05:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Nova Pazova",
+          "arr": "06:00",
+          "dep": "06:00",
+          "time": "06:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Batajnica",
+          "arr": "06:05",
+          "dep": "06:05",
+          "time": "06:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemun",
+          "arr": "06:12",
+          "dep": "06:12",
+          "time": "06:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "06:15",
+          "dep": "06:15",
+          "time": "06:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "06:22",
+          "dep": "06:22",
+          "time": "06:22",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "820",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Šid",
+          "arr": "05:10",
+          "dep": "05:10",
+          "time": "05:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "05:22",
+          "dep": "05:22",
+          "time": "05:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "05:34",
+          "dep": "05:34",
+          "time": "05:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "05:46",
+          "dep": "05:46",
+          "time": "05:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "06:03",
+          "dep": "06:04",
+          "time": "06:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "06:15",
+          "dep": "06:15",
+          "time": "06:15",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2201",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Šid",
+          "arr": "06:04",
+          "dep": "06:04",
+          "time": "06:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "06:15",
+          "dep": "06:15",
+          "time": "06:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "06:26",
+          "dep": "06:26",
+          "time": "06:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "06:39",
+          "dep": "06:39",
+          "time": "06:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "06:55",
+          "dep": "06:56",
+          "time": "06:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevci",
+          "arr": "07:02",
+          "dep": "07:02",
+          "time": "07:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "07:09",
+          "dep": "07:09",
+          "time": "07:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Golubinci",
+          "arr": "07:17",
+          "dep": "07:17",
+          "time": "07:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "07:26",
+          "dep": "07:26",
+          "time": "07:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Nova Pazova",
+          "arr": "07:31",
+          "dep": "07:31",
+          "time": "07:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Batajnica",
+          "arr": "07:35",
+          "dep": "07:35",
+          "time": "07:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemunsko polje",
+          "arr": "07:41",
+          "dep": "07:41",
+          "time": "07:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemun",
+          "arr": "07:43",
+          "dep": "07:43",
+          "time": "07:43",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "420",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Ruma",
+          "arr": "07:16",
+          "dep": "07:31",
+          "time": "07:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "07:59",
+          "dep": "07:59",
+          "time": "07:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "08:18",
+          "dep": "08:18",
+          "time": "08:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "08:25",
+          "dep": "08:25",
+          "time": "08:25",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "822",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "09:05",
+          "dep": "09:05",
+          "time": "09:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "09:24",
+          "dep": "09:25",
+          "time": "09:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "09:36",
+          "dep": "09:36",
+          "time": "09:36",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "723",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Šid",
+          "arr": "09:05",
+          "dep": "09:05",
+          "time": "09:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "09:18",
+          "dep": "09:18",
+          "time": "09:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "09:30",
+          "dep": "09:30",
+          "time": "09:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "09:44",
+          "dep": "09:44",
+          "time": "09:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "10:04",
+          "dep": "10:05",
+          "time": "10:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "10:17",
+          "dep": "10:17",
+          "time": "10:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "10:34",
+          "dep": "10:34",
+          "time": "10:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Nova Pazova",
+          "arr": "10:41",
+          "dep": "10:41",
+          "time": "10:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Batajnica",
+          "arr": "10:46",
+          "dep": "10:46",
+          "time": "10:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemun",
+          "arr": "10:54",
+          "dep": "10:54",
+          "time": "10:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "10:58",
+          "dep": "10:58",
+          "time": "10:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "11:05",
+          "dep": "11:05",
+          "time": "11:05",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2203",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Šid",
+          "arr": "11:48",
+          "dep": "11:48",
+          "time": "11:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "11:59",
+          "dep": "11:59",
+          "time": "11:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "12:10",
+          "dep": "12:10",
+          "time": "12:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "12:23",
+          "dep": "12:23",
+          "time": "12:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "12:39",
+          "dep": "12:40",
+          "time": "12:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevci",
+          "arr": "12:46",
+          "dep": "12:46",
+          "time": "12:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "12:53",
+          "dep": "12:53",
+          "time": "12:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Golubinci",
+          "arr": "13:01",
+          "dep": "13:01",
+          "time": "13:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "13:10",
+          "dep": "13:10",
+          "time": "13:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Nova Pazova",
+          "arr": "13:16",
+          "dep": "13:16",
+          "time": "13:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Batajnica",
+          "arr": "13:20",
+          "dep": "13:20",
+          "time": "13:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemunsko polje",
+          "arr": "13:26",
+          "dep": "13:26",
+          "time": "13:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemun",
+          "arr": "13:28",
+          "dep": "13:28",
+          "time": "13:28",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "824",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "14:24",
+          "dep": "14:24",
+          "time": "14:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "14:40",
+          "dep": "14:41",
+          "time": "14:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "14:52",
+          "dep": "14:52",
+          "time": "14:52",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "725",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Šid",
+          "arr": "14:28",
+          "dep": "14:28",
+          "time": "14:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "14:41",
+          "dep": "14:41",
+          "time": "14:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "14:52",
+          "dep": "14:52",
+          "time": "14:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "15:05",
+          "dep": "15:05",
+          "time": "15:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "15:22",
+          "dep": "15:26",
+          "time": "15:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "15:38",
+          "dep": "15:38",
+          "time": "15:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "15:56",
+          "dep": "15:56",
+          "time": "15:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Nova Pazova",
+          "arr": "16:02",
+          "dep": "16:02",
+          "time": "16:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Batajnica",
+          "arr": "16:07",
+          "dep": "16:07",
+          "time": "16:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemun",
+          "arr": "16:14",
+          "dep": "16:14",
+          "time": "16:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "16:18",
+          "dep": "16:18",
+          "time": "16:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "16:24",
+          "dep": "16:24",
+          "time": "16:24",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "620",
+      "type": "IR",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Ruma",
+          "arr": "16:14",
+          "dep": "16:37",
+          "time": "16:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "17:09",
+          "dep": "17:09",
+          "time": "17:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "17:30",
+          "dep": "17:30",
+          "time": "17:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "17:37",
+          "dep": "17:37",
+          "time": "17:37",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "826",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "17:30",
+          "dep": "17:30",
+          "time": "17:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "17:46",
+          "dep": "17:47",
+          "time": "17:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "17:58",
+          "dep": "17:58",
+          "time": "17:58",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2205",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Šid",
+          "arr": "17:05",
+          "dep": "17:05",
+          "time": "17:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "17:16",
+          "dep": "17:16",
+          "time": "17:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "17:28",
+          "dep": "17:28",
+          "time": "17:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "17:43",
+          "dep": "17:43",
+          "time": "17:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "18:02",
+          "dep": "18:03",
+          "time": "18:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevci",
+          "arr": "18:09",
+          "dep": "18:09",
+          "time": "18:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "18:16",
+          "dep": "18:16",
+          "time": "18:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Golubinci",
+          "arr": "18:24",
+          "dep": "18:24",
+          "time": "18:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "18:34",
+          "dep": "18:34",
+          "time": "18:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Nova Pazova",
+          "arr": "18:40",
+          "dep": "18:40",
+          "time": "18:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Batajnica",
+          "arr": "18:45",
+          "dep": "18:45",
+          "time": "18:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemunsko polje",
+          "arr": "18:50",
+          "dep": "18:50",
+          "time": "18:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemun",
+          "arr": "18:52",
+          "dep": "18:52",
+          "time": "18:52",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "727",
+      "type": "REx",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Šid",
+          "arr": "19:10",
+          "dep": "19:10",
+          "time": "19:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "19:24",
+          "dep": "19:24",
+          "time": "19:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "19:36",
+          "dep": "19:36",
+          "time": "19:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "19:49",
+          "dep": "19:49",
+          "time": "19:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "20:06",
+          "dep": "20:08",
+          "time": "20:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Putinci",
+          "arr": "20:20",
+          "dep": "20:20",
+          "time": "20:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Stara Pazova",
+          "arr": "20:37",
+          "dep": "20:37",
+          "time": "20:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Nova Pazova",
+          "arr": "20:43",
+          "dep": "20:43",
+          "time": "20:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Batajnica",
+          "arr": "20:47",
+          "dep": "20:47",
+          "time": "20:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Zemunsko polje",
+          "arr": "20:55",
+          "dep": "20:55",
+          "time": "20:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Tošin bunar",
+          "arr": "20:59",
+          "dep": "20:59",
+          "time": "20:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "21:07",
+          "dep": "21:07",
+          "time": "21:07",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "3209",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Šid",
+          "arr": "22:20",
+          "dep": "22:20",
+          "time": "22:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukujevci-Erdevik",
+          "arr": "22:30",
+          "dep": "22:30",
+          "time": "22:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Martinci",
+          "arr": "22:43",
+          "dep": "22:43",
+          "time": "22:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Sremska Mitrovica",
+          "arr": "22:57",
+          "dep": "22:57",
+          "time": "22:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Ruma",
+          "arr": "23:14",
+          "dep": "23:14",
+          "time": "23:14",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    }
+  ]
+}

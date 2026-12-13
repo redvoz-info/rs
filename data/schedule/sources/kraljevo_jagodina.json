@@ -1,0 +1,2156 @@
+{
+  "skipped": false,
+  "file": "Kraljevo - Jagodina.pdf",
+  "slug": "kraljevo_jagodina",
+  "pages": 2,
+  "layout": "butterfly",
+  "logical_tables": 2,
+  "parsed_at": "2026-12-13T22:49:47",
+  "typo_fixes": [],
+  "trains": [
+    {
+      "number": "4811",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Kraljevo",
+          "arr": "05:00",
+          "dep": "05:00",
+          "time": "05:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Sirča",
+          "arr": "05:05",
+          "dep": "05:05",
+          "time": "05:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratina",
+          "arr": "05:12",
+          "dep": "05:12",
+          "time": "05:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Vrba",
+          "arr": "05:18",
+          "dep": "05:18",
+          "time": "05:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Vraneši",
+          "arr": "05:23",
+          "dep": "05:23",
+          "time": "05:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Podunavci",
+          "arr": "05:28",
+          "dep": "05:28",
+          "time": "05:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Tominac",
+          "arr": "05:32",
+          "dep": "05:32",
+          "time": "05:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipova",
+          "arr": "05:37",
+          "dep": "05:37",
+          "time": "05:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Vrnjačka Banja",
+          "arr": "05:45",
+          "dep": "05:45",
+          "time": "05:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Trstenik",
+          "arr": "05:58",
+          "dep": "05:58",
+          "time": "05:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Počekovina",
+          "arr": "06:11",
+          "dep": "06:11",
+          "time": "06:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Stopanja",
+          "arr": "06:25",
+          "dep": "06:25",
+          "time": "06:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Koševi",
+          "arr": "06:40",
+          "dep": "06:40",
+          "time": "06:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Čitluk",
+          "arr": "06:47",
+          "dep": "06:47",
+          "time": "06:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Kruševac",
+          "arr": "07:00",
+          "dep": "07:01",
+          "time": "07:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Dedina",
+          "arr": "07:08",
+          "dep": "07:08",
+          "time": "07:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Mrzenica",
+          "arr": "07:20",
+          "dep": "07:20",
+          "time": "07:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Grad Stalać",
+          "arr": "07:25",
+          "dep": "07:25",
+          "time": "07:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Stalać",
+          "arr": "07:29",
+          "dep": "07:31",
+          "time": "07:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Lučina",
+          "arr": "07:39",
+          "dep": "07:39",
+          "time": "07:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Ćićevac",
+          "arr": "07:44",
+          "dep": "07:44",
+          "time": "07:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Drenovac",
+          "arr": "07:53",
+          "dep": "07:53",
+          "time": "07:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Sikirica-Ratari",
+          "arr": "07:58",
+          "dep": "07:58",
+          "time": "07:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Paraćin",
+          "arr": "08:11",
+          "dep": "08:11",
+          "time": "08:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Ćuprija",
+          "arr": "08:20",
+          "dep": "08:20",
+          "time": "08:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Gilje stajalište",
+          "arr": "08:26",
+          "dep": "08:26",
+          "time": "08:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Jagodina",
+          "arr": "08:32",
+          "dep": "08:32",
+          "time": "08:32",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "4813",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Kraljevo",
+          "arr": "15:20",
+          "dep": "15:20",
+          "time": "15:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Sirča",
+          "arr": "15:25",
+          "dep": "15:25",
+          "time": "15:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratina",
+          "arr": "15:32",
+          "dep": "15:32",
+          "time": "15:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Vrba",
+          "arr": "15:38",
+          "dep": "15:38",
+          "time": "15:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Vraneši",
+          "arr": "15:43",
+          "dep": "15:43",
+          "time": "15:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Podunavci",
+          "arr": "15:48",
+          "dep": "15:48",
+          "time": "15:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Tominac",
+          "arr": "15:52",
+          "dep": "15:52",
+          "time": "15:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipova",
+          "arr": "15:57",
+          "dep": "15:57",
+          "time": "15:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Vrnjačka Banja",
+          "arr": "16:05",
+          "dep": "16:05",
+          "time": "16:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Trstenik",
+          "arr": "16:18",
+          "dep": "16:18",
+          "time": "16:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Počekovina",
+          "arr": "16:31",
+          "dep": "16:31",
+          "time": "16:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Stopanja",
+          "arr": "16:45",
+          "dep": "16:45",
+          "time": "16:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Koševi",
+          "arr": "17:00",
+          "dep": "17:00",
+          "time": "17:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Čitluk",
+          "arr": "17:07",
+          "dep": "17:07",
+          "time": "17:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Kruševac",
+          "arr": "17:20",
+          "dep": "17:21",
+          "time": "17:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Dedina",
+          "arr": "17:28",
+          "dep": "17:28",
+          "time": "17:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Mrzenica",
+          "arr": "17:40",
+          "dep": "17:40",
+          "time": "17:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Grad Stalać",
+          "arr": "17:45",
+          "dep": "17:45",
+          "time": "17:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Stalać",
+          "arr": "17:49",
+          "dep": "17:51",
+          "time": "17:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Lučina",
+          "arr": "17:59",
+          "dep": "17:59",
+          "time": "17:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Ćićevac",
+          "arr": "18:04",
+          "dep": "18:04",
+          "time": "18:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Drenovac",
+          "arr": "18:13",
+          "dep": "18:13",
+          "time": "18:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Sikirica-Ratari",
+          "arr": "18:18",
+          "dep": "18:18",
+          "time": "18:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Paraćin",
+          "arr": "18:31",
+          "dep": "18:31",
+          "time": "18:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Ćuprija",
+          "arr": "18:40",
+          "dep": "18:40",
+          "time": "18:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Gilje stajalište",
+          "arr": "18:46",
+          "dep": "18:46",
+          "time": "18:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Jagodina",
+          "arr": "18:52",
+          "dep": "18:52",
+          "time": "18:52",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "4810",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Jagodina",
+          "arr": "08:53",
+          "dep": "08:53",
+          "time": "08:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Gilje stajalište",
+          "arr": "09:01",
+          "dep": "09:01",
+          "time": "09:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Ćuprija",
+          "arr": "09:09",
+          "dep": "09:09",
+          "time": "09:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Paraćin",
+          "arr": "09:17",
+          "dep": "09:17",
+          "time": "09:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Sikirica-Ratari",
+          "arr": "09:38",
+          "dep": "09:38",
+          "time": "09:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Drenovac",
+          "arr": "09:45",
+          "dep": "09:45",
+          "time": "09:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Ćićevac",
+          "arr": "09:58",
+          "dep": "09:58",
+          "time": "09:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Lučina",
+          "arr": "10:02",
+          "dep": "10:02",
+          "time": "10:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Stalać",
+          "arr": "10:06",
+          "dep": "10:08",
+          "time": "10:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Grad Stalać",
+          "arr": "10:13",
+          "dep": "10:13",
+          "time": "10:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Mrzenica",
+          "arr": "10:17",
+          "dep": "10:17",
+          "time": "10:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Dedina",
+          "arr": "10:29",
+          "dep": "10:29",
+          "time": "10:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Kruševac",
+          "arr": "10:36",
+          "dep": "10:37",
+          "time": "10:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Čitluk",
+          "arr": "10:51",
+          "dep": "10:51",
+          "time": "10:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Koševi",
+          "arr": "10:58",
+          "dep": "10:58",
+          "time": "10:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Stopanja",
+          "arr": "11:13",
+          "dep": "11:13",
+          "time": "11:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Počekovina",
+          "arr": "11:27",
+          "dep": "11:27",
+          "time": "11:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Trstenik",
+          "arr": "11:40",
+          "dep": "11:40",
+          "time": "11:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Vrnjačka Banja",
+          "arr": "11:53",
+          "dep": "11:53",
+          "time": "11:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipova",
+          "arr": "12:00",
+          "dep": "12:00",
+          "time": "12:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Tominac",
+          "arr": "12:05",
+          "dep": "12:05",
+          "time": "12:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Podunavci",
+          "arr": "12:10",
+          "dep": "12:10",
+          "time": "12:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Vraneši",
+          "arr": "12:15",
+          "dep": "12:15",
+          "time": "12:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Vrba",
+          "arr": "12:20",
+          "dep": "12:20",
+          "time": "12:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratina",
+          "arr": "12:27",
+          "dep": "12:27",
+          "time": "12:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Sirča",
+          "arr": "12:33",
+          "dep": "12:33",
+          "time": "12:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevo",
+          "arr": "12:37",
+          "dep": "12:37",
+          "time": "12:37",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "4812",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Jagodina",
+          "arr": "19:13",
+          "dep": "19:13",
+          "time": "19:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Gilje stajalište",
+          "arr": "19:21",
+          "dep": "19:21",
+          "time": "19:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Ćuprija",
+          "arr": "19:29",
+          "dep": "19:29",
+          "time": "19:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Paraćin",
+          "arr": "19:37",
+          "dep": "19:37",
+          "time": "19:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Sikirica-Ratari",
+          "arr": "19:58",
+          "dep": "19:58",
+          "time": "19:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Drenovac",
+          "arr": "20:05",
+          "dep": "20:05",
+          "time": "20:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Ćićevac",
+          "arr": "20:18",
+          "dep": "20:18",
+          "time": "20:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Lučina",
+          "arr": "20:22",
+          "dep": "20:22",
+          "time": "20:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Stalać",
+          "arr": "20:26",
+          "dep": "20:28",
+          "time": "20:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Grad Stalać",
+          "arr": "20:33",
+          "dep": "20:33",
+          "time": "20:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Mrzenica",
+          "arr": "20:37",
+          "dep": "20:37",
+          "time": "20:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Dedina",
+          "arr": "20:49",
+          "dep": "20:49",
+          "time": "20:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Kruševac",
+          "arr": "20:56",
+          "dep": "20:57",
+          "time": "20:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Čitluk",
+          "arr": "21:11",
+          "dep": "21:11",
+          "time": "21:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Koševi",
+          "arr": "21:18",
+          "dep": "21:18",
+          "time": "21:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Stopanja",
+          "arr": "21:33",
+          "dep": "21:33",
+          "time": "21:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Počekovina",
+          "arr": "21:47",
+          "dep": "21:47",
+          "time": "21:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Trstenik",
+          "arr": "22:00",
+          "dep": "22:00",
+          "time": "22:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Vrnjačka Banja",
+          "arr": "22:13",
+          "dep": "22:13",
+          "time": "22:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Lipova",
+          "arr": "22:20",
+          "dep": "22:20",
+          "time": "22:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Tominac",
+          "arr": "22:25",
+          "dep": "22:25",
+          "time": "22:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Podunavci",
+          "arr": "22:30",
+          "dep": "22:30",
+          "time": "22:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Vraneši",
+          "arr": "22:35",
+          "dep": "22:35",
+          "time": "22:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Vrba",
+          "arr": "22:40",
+          "dep": "22:40",
+          "time": "22:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratina",
+          "arr": "22:47",
+          "dep": "22:47",
+          "time": "22:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Sirča",
+          "arr": "22:53",
+          "dep": "22:53",
+          "time": "22:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevo",
+          "arr": "22:57",
+          "dep": "22:57",
+          "time": "22:57",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "4831",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Požega",
+          "arr": "08:10",
+          "dep": "08:10",
+          "time": "08:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Boračko",
+          "arr": "08:14",
+          "dep": "08:14",
+          "time": "08:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Gugalj",
+          "arr": "08:19",
+          "dep": "08:19",
+          "time": "08:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Dragačevo",
+          "arr": "08:21",
+          "dep": "08:21",
+          "time": "08:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Jelen Do",
+          "arr": "08:24",
+          "dep": "08:24",
+          "time": "08:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Ovčar Banja",
+          "arr": "08:31",
+          "dep": "08:31",
+          "time": "08:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Prijevor",
+          "arr": "08:38",
+          "dep": "08:38",
+          "time": "08:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Trbušani",
+          "arr": "08:42",
+          "dep": "08:42",
+          "time": "08:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Čačak",
+          "arr": "08:46",
+          "dep": "08:47",
+          "time": "08:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Baluga",
+          "arr": "08:54",
+          "dep": "08:54",
+          "time": "08:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Zablaće",
+          "arr": "08:58",
+          "dep": "08:58",
+          "time": "08:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukići",
+          "arr": "09:01",
+          "dep": "09:01",
+          "time": "09:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Mršinci",
+          "arr": "09:05",
+          "dep": "09:05",
+          "time": "09:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Goričani",
+          "arr": "09:09",
+          "dep": "09:09",
+          "time": "09:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Samaila",
+          "arr": "09:14",
+          "dep": "09:14",
+          "time": "09:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Mrsać",
+          "arr": "09:18",
+          "dep": "09:18",
+          "time": "09:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Adrani",
+          "arr": "09:22",
+          "dep": "09:22",
+          "time": "09:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevo",
+          "arr": "09:31",
+          "dep": "09:31",
+          "time": "09:31",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "4833",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Požega",
+          "arr": "13:15",
+          "dep": "13:15",
+          "time": "13:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Boračko",
+          "arr": "13:19",
+          "dep": "13:19",
+          "time": "13:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Gugalj",
+          "arr": "13:24",
+          "dep": "13:24",
+          "time": "13:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Dragačevo",
+          "arr": "13:26",
+          "dep": "13:26",
+          "time": "13:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Jelen Do",
+          "arr": "13:29",
+          "dep": "13:29",
+          "time": "13:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Ovčar Banja",
+          "arr": "13:36",
+          "dep": "13:36",
+          "time": "13:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Prijevor",
+          "arr": "13:43",
+          "dep": "13:43",
+          "time": "13:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Trbušani",
+          "arr": "13:47",
+          "dep": "13:47",
+          "time": "13:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Čačak",
+          "arr": "13:51",
+          "dep": "13:52",
+          "time": "13:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Baluga",
+          "arr": "13:59",
+          "dep": "13:59",
+          "time": "13:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Zablaće",
+          "arr": "14:03",
+          "dep": "14:03",
+          "time": "14:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukići",
+          "arr": "14:06",
+          "dep": "14:06",
+          "time": "14:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Mršinci",
+          "arr": "14:10",
+          "dep": "14:10",
+          "time": "14:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Goričani",
+          "arr": "14:14",
+          "dep": "14:14",
+          "time": "14:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Samaila",
+          "arr": "14:19",
+          "dep": "14:19",
+          "time": "14:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Mrsać",
+          "arr": "14:23",
+          "dep": "14:23",
+          "time": "14:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Adrani",
+          "arr": "14:27",
+          "dep": "14:27",
+          "time": "14:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevo",
+          "arr": "14:36",
+          "dep": "14:36",
+          "time": "14:36",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "4835",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Požega",
+          "arr": "17:45",
+          "dep": "17:45",
+          "time": "17:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Boračko",
+          "arr": "17:49",
+          "dep": "17:49",
+          "time": "17:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Gugalj",
+          "arr": "17:54",
+          "dep": "17:54",
+          "time": "17:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Dragačevo",
+          "arr": "17:56",
+          "dep": "17:56",
+          "time": "17:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Jelen Do",
+          "arr": "17:59",
+          "dep": "17:59",
+          "time": "17:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Ovčar Banja",
+          "arr": "18:06",
+          "dep": "18:06",
+          "time": "18:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Prijevor",
+          "arr": "18:13",
+          "dep": "18:13",
+          "time": "18:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Trbušani",
+          "arr": "18:17",
+          "dep": "18:17",
+          "time": "18:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Čačak",
+          "arr": "18:21",
+          "dep": "18:22",
+          "time": "18:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Baluga",
+          "arr": "18:29",
+          "dep": "18:29",
+          "time": "18:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Zablaće",
+          "arr": "18:33",
+          "dep": "18:33",
+          "time": "18:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukići",
+          "arr": "18:36",
+          "dep": "18:36",
+          "time": "18:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Mršinci",
+          "arr": "18:40",
+          "dep": "18:40",
+          "time": "18:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Goričani",
+          "arr": "18:44",
+          "dep": "18:44",
+          "time": "18:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Samaila",
+          "arr": "18:49",
+          "dep": "18:49",
+          "time": "18:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Mrsać",
+          "arr": "18:53",
+          "dep": "18:53",
+          "time": "18:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Adrani",
+          "arr": "18:57",
+          "dep": "18:57",
+          "time": "18:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevo",
+          "arr": "19:06",
+          "dep": "19:06",
+          "time": "19:06",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "4837",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Požega",
+          "arr": "21:15",
+          "dep": "21:15",
+          "time": "21:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Boračko",
+          "arr": "21:19",
+          "dep": "21:19",
+          "time": "21:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Gugalj",
+          "arr": "21:24",
+          "dep": "21:24",
+          "time": "21:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Dragačevo",
+          "arr": "21:26",
+          "dep": "21:26",
+          "time": "21:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Jelen Do",
+          "arr": "21:29",
+          "dep": "21:29",
+          "time": "21:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Ovčar Banja",
+          "arr": "21:36",
+          "dep": "21:36",
+          "time": "21:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Prijevor",
+          "arr": "21:43",
+          "dep": "21:43",
+          "time": "21:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Trbušani",
+          "arr": "21:47",
+          "dep": "21:47",
+          "time": "21:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Čačak",
+          "arr": "21:51",
+          "dep": "21:52",
+          "time": "21:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Baluga",
+          "arr": "21:59",
+          "dep": "21:59",
+          "time": "21:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Zablaće",
+          "arr": "22:03",
+          "dep": "22:03",
+          "time": "22:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukići",
+          "arr": "22:06",
+          "dep": "22:06",
+          "time": "22:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Mršinci",
+          "arr": "22:10",
+          "dep": "22:10",
+          "time": "22:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Goričani",
+          "arr": "22:14",
+          "dep": "22:14",
+          "time": "22:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Samaila",
+          "arr": "22:19",
+          "dep": "22:19",
+          "time": "22:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Mrsać",
+          "arr": "22:23",
+          "dep": "22:23",
+          "time": "22:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Adrani",
+          "arr": "22:27",
+          "dep": "22:27",
+          "time": "22:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevo",
+          "arr": "22:36",
+          "dep": "22:36",
+          "time": "22:36",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "4830",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Kraljevo",
+          "arr": "06:00",
+          "dep": "06:00",
+          "time": "06:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Adrani",
+          "arr": "06:09",
+          "dep": "06:09",
+          "time": "06:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Mrsać",
+          "arr": "06:13",
+          "dep": "06:13",
+          "time": "06:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Samaila",
+          "arr": "06:18",
+          "dep": "06:18",
+          "time": "06:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Goričani",
+          "arr": "06:23",
+          "dep": "06:23",
+          "time": "06:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Mršinci",
+          "arr": "06:27",
+          "dep": "06:27",
+          "time": "06:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukići",
+          "arr": "06:31",
+          "dep": "06:31",
+          "time": "06:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Zablaće",
+          "arr": "06:34",
+          "dep": "06:34",
+          "time": "06:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Baluga",
+          "arr": "06:38",
+          "dep": "06:38",
+          "time": "06:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Čačak",
+          "arr": "06:44",
+          "dep": "06:45",
+          "time": "06:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Trbušani",
+          "arr": "06:50",
+          "dep": "06:50",
+          "time": "06:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Prijevor",
+          "arr": "06:54",
+          "dep": "06:54",
+          "time": "06:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Ovčar Banja",
+          "arr": "07:01",
+          "dep": "07:01",
+          "time": "07:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Jelen Do",
+          "arr": "07:08",
+          "dep": "07:08",
+          "time": "07:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Dragačevo",
+          "arr": "07:11",
+          "dep": "07:11",
+          "time": "07:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Gugalj",
+          "arr": "07:13",
+          "dep": "07:13",
+          "time": "07:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Boračko",
+          "arr": "07:18",
+          "dep": "07:18",
+          "time": "07:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Požega",
+          "arr": "07:22",
+          "dep": "07:22",
+          "time": "07:22",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "up"
+    },
+    {
+      "number": "4832",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Kraljevo",
+          "arr": "10:00",
+          "dep": "10:00",
+          "time": "10:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Adrani",
+          "arr": "10:09",
+          "dep": "10:09",
+          "time": "10:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Mrsać",
+          "arr": "10:13",
+          "dep": "10:13",
+          "time": "10:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Samaila",
+          "arr": "10:18",
+          "dep": "10:18",
+          "time": "10:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Goričani",
+          "arr": "10:23",
+          "dep": "10:23",
+          "time": "10:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Mršinci",
+          "arr": "10:27",
+          "dep": "10:27",
+          "time": "10:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukići",
+          "arr": "10:31",
+          "dep": "10:31",
+          "time": "10:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Zablaće",
+          "arr": "10:34",
+          "dep": "10:34",
+          "time": "10:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Baluga",
+          "arr": "10:38",
+          "dep": "10:38",
+          "time": "10:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Čačak",
+          "arr": "10:44",
+          "dep": "10:45",
+          "time": "10:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Trbušani",
+          "arr": "10:50",
+          "dep": "10:50",
+          "time": "10:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Prijevor",
+          "arr": "10:54",
+          "dep": "10:54",
+          "time": "10:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Ovčar Banja",
+          "arr": "11:01",
+          "dep": "11:01",
+          "time": "11:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Jelen Do",
+          "arr": "11:08",
+          "dep": "11:08",
+          "time": "11:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Dragačevo",
+          "arr": "11:11",
+          "dep": "11:11",
+          "time": "11:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Gugalj",
+          "arr": "11:13",
+          "dep": "11:13",
+          "time": "11:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Boračko",
+          "arr": "11:18",
+          "dep": "11:18",
+          "time": "11:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Požega",
+          "arr": "11:22",
+          "dep": "11:22",
+          "time": "11:22",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "up"
+    },
+    {
+      "number": "4834",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Kraljevo",
+          "arr": "15:10",
+          "dep": "15:10",
+          "time": "15:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Adrani",
+          "arr": "15:19",
+          "dep": "15:19",
+          "time": "15:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Mrsać",
+          "arr": "15:23",
+          "dep": "15:23",
+          "time": "15:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Samaila",
+          "arr": "15:28",
+          "dep": "15:28",
+          "time": "15:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Goričani",
+          "arr": "15:33",
+          "dep": "15:33",
+          "time": "15:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Mršinci",
+          "arr": "15:37",
+          "dep": "15:37",
+          "time": "15:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukići",
+          "arr": "15:41",
+          "dep": "15:41",
+          "time": "15:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Zablaće",
+          "arr": "15:44",
+          "dep": "15:44",
+          "time": "15:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Baluga",
+          "arr": "15:48",
+          "dep": "15:48",
+          "time": "15:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Čačak",
+          "arr": "15:54",
+          "dep": "15:55",
+          "time": "15:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Trbušani",
+          "arr": "16:00",
+          "dep": "16:00",
+          "time": "16:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Prijevor",
+          "arr": "16:04",
+          "dep": "16:04",
+          "time": "16:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Ovčar Banja",
+          "arr": "16:11",
+          "dep": "16:11",
+          "time": "16:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Jelen Do",
+          "arr": "16:18",
+          "dep": "16:18",
+          "time": "16:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Dragačevo",
+          "arr": "16:21",
+          "dep": "16:21",
+          "time": "16:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Gugalj",
+          "arr": "16:23",
+          "dep": "16:23",
+          "time": "16:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Boračko",
+          "arr": "16:28",
+          "dep": "16:28",
+          "time": "16:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Požega",
+          "arr": "16:32",
+          "dep": "16:32",
+          "time": "16:32",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "up"
+    },
+    {
+      "number": "4836",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Kraljevo",
+          "arr": "19:28",
+          "dep": "19:28",
+          "time": "19:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Adrani",
+          "arr": "19:37",
+          "dep": "19:37",
+          "time": "19:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Mrsać",
+          "arr": "19:41",
+          "dep": "19:41",
+          "time": "19:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Samaila",
+          "arr": "19:46",
+          "dep": "19:46",
+          "time": "19:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Goričani",
+          "arr": "19:51",
+          "dep": "19:51",
+          "time": "19:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Mršinci",
+          "arr": "19:55",
+          "dep": "19:55",
+          "time": "19:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Kukići",
+          "arr": "19:59",
+          "dep": "19:59",
+          "time": "19:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Zablaće",
+          "arr": "20:02",
+          "dep": "20:02",
+          "time": "20:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Baluga",
+          "arr": "20:06",
+          "dep": "20:06",
+          "time": "20:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Čačak",
+          "arr": "20:12",
+          "dep": "20:13",
+          "time": "20:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Trbušani",
+          "arr": "20:18",
+          "dep": "20:18",
+          "time": "20:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Prijevor",
+          "arr": "20:22",
+          "dep": "20:22",
+          "time": "20:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Ovčar Banja",
+          "arr": "20:29",
+          "dep": "20:29",
+          "time": "20:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Jelen Do",
+          "arr": "20:36",
+          "dep": "20:36",
+          "time": "20:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Dragačevo",
+          "arr": "20:39",
+          "dep": "20:39",
+          "time": "20:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Gugalj",
+          "arr": "20:41",
+          "dep": "20:41",
+          "time": "20:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Boračko",
+          "arr": "20:46",
+          "dep": "20:46",
+          "time": "20:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Požega",
+          "arr": "20:50",
+          "dep": "20:50",
+          "time": "20:50",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "up"
+    }
+  ]
+}

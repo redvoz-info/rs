@@ -1,0 +1,2486 @@
+{
+  "skipped": false,
+  "file": "Zemun - Beograd centar - Pančevo glavna stanica - Pančevo Vojlovica.pdf",
+  "slug": "zemun_beograd_centar_pancevo_glavna_stanica_pancevo_vojlovica",
+  "pages": 2,
+  "layout": "normal",
+  "logical_tables": 2,
+  "parsed_at": "2026-12-13T22:49:48",
+  "typo_fixes": [],
+  "trains": [
+    {
+      "number": "6001",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zemun",
+          "arr": "04:15",
+          "dep": "04:15",
+          "time": "04:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Beograd",
+          "arr": "04:20",
+          "dep": "04:20",
+          "time": "04:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "04:25",
+          "dep": "04:26",
+          "time": "04:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "04:28",
+          "dep": "04:28",
+          "time": "04:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "04:47",
+          "dep": "04:47",
+          "time": "04:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "04:53",
+          "dep": "04:53",
+          "time": "04:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "04:55",
+          "dep": "04:55",
+          "time": "04:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "04:57",
+          "dep": "04:57",
+          "time": "04:57",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "6003",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zemun",
+          "arr": "04:50",
+          "dep": "04:50",
+          "time": "04:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Beograd",
+          "arr": "04:55",
+          "dep": "04:55",
+          "time": "04:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "05:00",
+          "dep": "05:01",
+          "time": "05:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "05:03",
+          "dep": "05:03",
+          "time": "05:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "05:32",
+          "dep": "05:32",
+          "time": "05:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "05:37",
+          "dep": "05:37",
+          "time": "05:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "05:39",
+          "dep": "05:39",
+          "time": "05:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "05:41",
+          "dep": "05:41",
+          "time": "05:41",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "6005",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "06:25",
+          "dep": "06:25",
+          "time": "06:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "06:27",
+          "dep": "06:27",
+          "time": "06:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "06:48",
+          "dep": "06:48",
+          "time": "06:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "06:53",
+          "dep": "06:53",
+          "time": "06:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "06:55",
+          "dep": "06:55",
+          "time": "06:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "06:57",
+          "dep": "06:57",
+          "time": "06:57",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2601",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "07:03",
+          "dep": "07:03",
+          "time": "07:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "07:05",
+          "dep": "07:05",
+          "time": "07:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "07:09",
+          "dep": "07:09",
+          "time": "07:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "07:13",
+          "dep": "07:13",
+          "time": "07:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "07:31",
+          "dep": "07:31",
+          "time": "07:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "07:36",
+          "dep": "07:36",
+          "time": "07:36",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2500",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Ovča",
+          "arr": "07:36",
+          "dep": "07:36",
+          "time": "07:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "07:46",
+          "dep": "07:46",
+          "time": "07:46",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "6007",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "08:05",
+          "dep": "08:05",
+          "time": "08:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "08:07",
+          "dep": "08:07",
+          "time": "08:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "08:26",
+          "dep": "08:26",
+          "time": "08:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "08:31",
+          "dep": "08:31",
+          "time": "08:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "08:33",
+          "dep": "08:33",
+          "time": "08:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "08:36",
+          "dep": "08:36",
+          "time": "08:36",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2603",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "10:02",
+          "dep": "10:02",
+          "time": "10:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "10:04",
+          "dep": "10:04",
+          "time": "10:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "10:07",
+          "dep": "10:07",
+          "time": "10:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "10:11",
+          "dep": "10:11",
+          "time": "10:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "10:34",
+          "dep": "10:34",
+          "time": "10:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "10:39",
+          "dep": "10:39",
+          "time": "10:39",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "6009",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "10:55",
+          "dep": "10:55",
+          "time": "10:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "10:57",
+          "dep": "10:57",
+          "time": "10:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "11:16",
+          "dep": "11:16",
+          "time": "11:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "11:21",
+          "dep": "11:21",
+          "time": "11:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "11:23",
+          "dep": "11:23",
+          "time": "11:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "11:26",
+          "dep": "11:26",
+          "time": "11:26",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2605",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "11:30",
+          "dep": "11:30",
+          "time": "11:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "11:32",
+          "dep": "11:32",
+          "time": "11:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "11:35",
+          "dep": "11:35",
+          "time": "11:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "11:38",
+          "dep": "11:38",
+          "time": "11:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "11:54",
+          "dep": "11:54",
+          "time": "11:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "12:00",
+          "dep": "12:00",
+          "time": "12:00",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "6011",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "13:25",
+          "dep": "13:25",
+          "time": "13:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "13:27",
+          "dep": "13:27",
+          "time": "13:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "13:46",
+          "dep": "13:46",
+          "time": "13:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "13:52",
+          "dep": "13:52",
+          "time": "13:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "13:53",
+          "dep": "13:53",
+          "time": "13:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "13:56",
+          "dep": "13:56",
+          "time": "13:56",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2607",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "15:15",
+          "dep": "15:15",
+          "time": "15:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "15:17",
+          "dep": "15:17",
+          "time": "15:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "15:21",
+          "dep": "15:21",
+          "time": "15:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "15:25",
+          "dep": "15:25",
+          "time": "15:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "15:44",
+          "dep": "15:44",
+          "time": "15:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "15:50",
+          "dep": "15:50",
+          "time": "15:50",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "6013",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "15:25",
+          "dep": "15:25",
+          "time": "15:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "15:27",
+          "dep": "15:27",
+          "time": "15:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "15:54",
+          "dep": "15:54",
+          "time": "15:54",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "6015",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "16:00",
+          "dep": "16:00",
+          "time": "16:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "16:02",
+          "dep": "16:02",
+          "time": "16:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "16:21",
+          "dep": "16:21",
+          "time": "16:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "16:26",
+          "dep": "16:26",
+          "time": "16:26",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2502",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Ovča",
+          "arr": "16:34",
+          "dep": "16:34",
+          "time": "16:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "16:44",
+          "dep": "16:44",
+          "time": "16:44",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2609",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "16:30",
+          "dep": "16:30",
+          "time": "16:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "16:32",
+          "dep": "16:32",
+          "time": "16:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "16:35",
+          "dep": "16:35",
+          "time": "16:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "16:38",
+          "dep": "16:38",
+          "time": "16:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "16:54",
+          "dep": "16:54",
+          "time": "16:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "16:59",
+          "dep": "16:59",
+          "time": "16:59",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "6017",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "18:10",
+          "dep": "18:10",
+          "time": "18:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "18:12",
+          "dep": "18:12",
+          "time": "18:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "18:31",
+          "dep": "18:31",
+          "time": "18:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "18:36",
+          "dep": "18:36",
+          "time": "18:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "18:38",
+          "dep": "18:38",
+          "time": "18:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "18:41",
+          "dep": "18:41",
+          "time": "18:41",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "6019",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "20:05",
+          "dep": "20:05",
+          "time": "20:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "20:07",
+          "dep": "20:07",
+          "time": "20:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "20:26",
+          "dep": "20:26",
+          "time": "20:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "20:31",
+          "dep": "20:31",
+          "time": "20:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "20:33",
+          "dep": "20:33",
+          "time": "20:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "20:36",
+          "dep": "20:36",
+          "time": "20:36",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2611",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "21:05",
+          "dep": "21:05",
+          "time": "21:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "21:07",
+          "dep": "21:07",
+          "time": "21:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "21:10",
+          "dep": "21:10",
+          "time": "21:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "21:13",
+          "dep": "21:13",
+          "time": "21:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "21:31",
+          "dep": "21:31",
+          "time": "21:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "21:36",
+          "dep": "21:36",
+          "time": "21:36",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "6000",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "05:20",
+          "dep": "05:20",
+          "time": "05:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "05:22",
+          "dep": "05:22",
+          "time": "05:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "05:25",
+          "dep": "05:25",
+          "time": "05:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "05:29",
+          "dep": "05:29",
+          "time": "05:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "05:51",
+          "dep": "05:51",
+          "time": "05:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "05:53",
+          "dep": "05:53",
+          "time": "05:53",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2600",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo varoš",
+          "arr": "05:52",
+          "dep": "05:52",
+          "time": "05:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "06:01",
+          "dep": "06:01",
+          "time": "06:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "06:20",
+          "dep": "06:20",
+          "time": "06:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "06:23",
+          "dep": "06:23",
+          "time": "06:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "06:27",
+          "dep": "06:27",
+          "time": "06:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "06:29",
+          "dep": "06:29",
+          "time": "06:29",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2501",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "06:38",
+          "dep": "06:38",
+          "time": "06:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Ovča",
+          "arr": "06:46",
+          "dep": "06:46",
+          "time": "06:46",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "6002",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "06:12",
+          "dep": "06:12",
+          "time": "06:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "06:14",
+          "dep": "06:14",
+          "time": "06:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "06:17",
+          "dep": "06:17",
+          "time": "06:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "06:22",
+          "dep": "06:22",
+          "time": "06:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "06:45",
+          "dep": "06:45",
+          "time": "06:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "06:47",
+          "dep": "06:47",
+          "time": "06:47",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2602",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo varoš",
+          "arr": "07:15",
+          "dep": "07:15",
+          "time": "07:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "07:20",
+          "dep": "07:20",
+          "time": "07:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "07:39",
+          "dep": "07:39",
+          "time": "07:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "07:42",
+          "dep": "07:42",
+          "time": "07:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "07:46",
+          "dep": "07:46",
+          "time": "07:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "07:48",
+          "dep": "07:48",
+          "time": "07:48",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "6004",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "07:48",
+          "dep": "07:48",
+          "time": "07:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "07:50",
+          "dep": "07:50",
+          "time": "07:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "07:53",
+          "dep": "07:53",
+          "time": "07:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "07:57",
+          "dep": "07:57",
+          "time": "07:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "08:21",
+          "dep": "08:21",
+          "time": "08:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "08:23",
+          "dep": "08:23",
+          "time": "08:23",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "6006",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "09:45",
+          "dep": "09:45",
+          "time": "09:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "09:47",
+          "dep": "09:47",
+          "time": "09:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "09:50",
+          "dep": "09:50",
+          "time": "09:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "09:54",
+          "dep": "09:54",
+          "time": "09:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "10:18",
+          "dep": "10:18",
+          "time": "10:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "10:20",
+          "dep": "10:20",
+          "time": "10:20",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2604",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo varoš",
+          "arr": "10:29",
+          "dep": "10:29",
+          "time": "10:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "10:35",
+          "dep": "10:35",
+          "time": "10:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "10:55",
+          "dep": "10:55",
+          "time": "10:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "10:59",
+          "dep": "10:59",
+          "time": "10:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "11:04",
+          "dep": "11:04",
+          "time": "11:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "11:06",
+          "dep": "11:06",
+          "time": "11:06",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "6008",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "12:32",
+          "dep": "12:32",
+          "time": "12:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "12:34",
+          "dep": "12:34",
+          "time": "12:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "12:37",
+          "dep": "12:37",
+          "time": "12:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "12:41",
+          "dep": "12:41",
+          "time": "12:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "13:03",
+          "dep": "13:03",
+          "time": "13:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "13:06",
+          "dep": "13:06",
+          "time": "13:06",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2606",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo varoš",
+          "arr": "13:15",
+          "dep": "13:15",
+          "time": "13:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "13:21",
+          "dep": "13:21",
+          "time": "13:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "13:41",
+          "dep": "13:41",
+          "time": "13:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "13:45",
+          "dep": "13:45",
+          "time": "13:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "13:49",
+          "dep": "13:49",
+          "time": "13:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "13:51",
+          "dep": "13:51",
+          "time": "13:51",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "6010",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "14:18",
+          "dep": "14:18",
+          "time": "14:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "14:20",
+          "dep": "14:20",
+          "time": "14:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "14:23",
+          "dep": "14:23",
+          "time": "14:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "14:27",
+          "dep": "14:27",
+          "time": "14:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "14:51",
+          "dep": "14:51",
+          "time": "14:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "14:53",
+          "dep": "14:53",
+          "time": "14:53",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2608",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo varoš",
+          "arr": "15:29",
+          "dep": "15:29",
+          "time": "15:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "15:35",
+          "dep": "15:35",
+          "time": "15:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "15:55",
+          "dep": "15:55",
+          "time": "15:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "15:59",
+          "dep": "15:59",
+          "time": "15:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "16:03",
+          "dep": "16:03",
+          "time": "16:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "16:05",
+          "dep": "16:05",
+          "time": "16:05",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2503",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "16:00",
+          "dep": "16:00",
+          "time": "16:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Ovča",
+          "arr": "16:08",
+          "dep": "16:08",
+          "time": "16:08",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "6012",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "16:56",
+          "dep": "16:56",
+          "time": "16:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "17:18",
+          "dep": "17:18",
+          "time": "17:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "17:21",
+          "dep": "17:21",
+          "time": "17:21",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "6014",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo varoš",
+          "arr": "17:30",
+          "dep": "17:30",
+          "time": "17:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "17:34",
+          "dep": "17:34",
+          "time": "17:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "17:58",
+          "dep": "17:58",
+          "time": "17:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "18:00",
+          "dep": "18:00",
+          "time": "18:00",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "6016",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "19:15",
+          "dep": "19:15",
+          "time": "19:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "19:17",
+          "dep": "19:17",
+          "time": "19:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "19:20",
+          "dep": "19:20",
+          "time": "19:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "19:24",
+          "dep": "19:24",
+          "time": "19:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "19:48",
+          "dep": "19:48",
+          "time": "19:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "19:50",
+          "dep": "19:50",
+          "time": "19:50",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2610",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo varoš",
+          "arr": "19:52",
+          "dep": "19:52",
+          "time": "19:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "20:00",
+          "dep": "20:00",
+          "time": "20:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "20:19",
+          "dep": "20:19",
+          "time": "20:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "20:24",
+          "dep": "20:24",
+          "time": "20:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "20:28",
+          "dep": "20:28",
+          "time": "20:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "20:30",
+          "dep": "20:30",
+          "time": "20:30",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "6018",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "1",
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Pančevo Vojlovica",
+          "arr": "20:55",
+          "dep": "20:55",
+          "time": "20:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo Strelište",
+          "arr": "20:57",
+          "dep": "20:57",
+          "time": "20:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "21:00",
+          "dep": "21:00",
+          "time": "21:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo gl. st.",
+          "arr": "21:04",
+          "dep": "21:04",
+          "time": "21:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "21:28",
+          "dep": "21:28",
+          "time": "21:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "21:30",
+          "dep": "21:30",
+          "time": "21:30",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    }
+  ]
+}

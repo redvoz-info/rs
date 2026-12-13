@@ -8,3 +8,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 *.pdf
+data/schedule/pdfs_2026_2027/
+data/schedule/_staging/
+data/schedule/_backups/

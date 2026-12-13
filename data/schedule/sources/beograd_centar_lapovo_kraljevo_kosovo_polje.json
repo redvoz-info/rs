@@ -1,0 +1,1280 @@
+{
+  "skipped": false,
+  "file": "Београд  Центар  - Лапово - Краљево - Косово поље.pdf",
+  "slug": "beograd_centar_lapovo_kraljevo_kosovo_polje",
+  "pages": 1,
+  "layout": "butterfly",
+  "logical_tables": 1,
+  "parsed_at": "2026-12-13T22:49:48",
+  "typo_fixes": [],
+  "trains": [
+    {
+      "number": "3831",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "vozovi privremeno saobraćaju do stanice Rudnica"
+      ],
+      "stops": [
+        {
+          "station": "Kraljevo",
+          "arr": "06:50",
+          "dep": "06:50",
+          "time": "06:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Mataruška Banja",
+          "arr": "07:07",
+          "dep": "07:07",
+          "time": "07:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Progorelica",
+          "arr": "07:16",
+          "dep": "07:16",
+          "time": "07:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogutovačka Banja",
+          "arr": "07:21",
+          "dep": "07:21",
+          "time": "07:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Polumir",
+          "arr": "07:44",
+          "dep": "07:44",
+          "time": "07:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Pusto Polje",
+          "arr": "07:53",
+          "dep": "07:53",
+          "time": "07:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Ušće",
+          "arr": "07:59",
+          "dep": "07:59",
+          "time": "07:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Lozno",
+          "arr": "08:08",
+          "dep": "08:08",
+          "time": "08:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Jošanička Banja",
+          "arr": "08:14",
+          "dep": "08:14",
+          "time": "08:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Piskanja",
+          "arr": "08:19",
+          "dep": "08:19",
+          "time": "08:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Brvenik",
+          "arr": "08:26",
+          "dep": "08:26",
+          "time": "08:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Rvati",
+          "arr": "08:34",
+          "dep": "08:34",
+          "time": "08:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Raška",
+          "arr": "08:40",
+          "dep": "08:40",
+          "time": "08:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Kaznovići",
+          "arr": "08:48",
+          "dep": "08:48",
+          "time": "08:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Rudnica",
+          "arr": "08:55",
+          "dep": "08:55",
+          "time": "08:55",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "3811",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "vozovi privremeno saobraćaju do stanice Rudnica"
+      ],
+      "stops": [
+        {
+          "station": "Lapovo",
+          "arr": "06:30",
+          "dep": "06:30",
+          "time": "06:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Batočina",
+          "arr": "06:38",
+          "dep": "06:38",
+          "time": "06:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Gradac",
+          "arr": "06:44",
+          "dep": "06:44",
+          "time": "06:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Badnjevac",
+          "arr": "06:49",
+          "dep": "06:49",
+          "time": "06:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Resnik kragujevački",
+          "arr": "06:53",
+          "dep": "06:53",
+          "time": "06:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Milatovac",
+          "arr": "06:57",
+          "dep": "06:57",
+          "time": "06:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Jovanovac",
+          "arr": "07:01",
+          "dep": "07:01",
+          "time": "07:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Kragujevac",
+          "arr": "07:09",
+          "dep": "07:09",
+          "time": "07:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Zavod",
+          "arr": "07:13",
+          "dep": "07:13",
+          "time": "07:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Grošnica",
+          "arr": "07:17",
+          "dep": "07:17",
+          "time": "07:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Dragobraća",
+          "arr": "07:26",
+          "dep": "07:26",
+          "time": "07:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Knić",
+          "arr": "07:41",
+          "dep": "07:41",
+          "time": "07:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Gruža",
+          "arr": "07:51",
+          "dep": "07:51",
+          "time": "07:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Guberevac",
+          "arr": "08:04",
+          "dep": "08:04",
+          "time": "08:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Tomića Brdo",
+          "arr": "08:15",
+          "dep": "08:15",
+          "time": "08:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Vitkovac",
+          "arr": "08:18",
+          "dep": "08:18",
+          "time": "08:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Milavčići",
+          "arr": "08:27",
+          "dep": "08:27",
+          "time": "08:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Vitanovac",
+          "arr": "08:35",
+          "dep": "08:35",
+          "time": "08:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Šumarice",
+          "arr": "08:47",
+          "dep": "08:47",
+          "time": "08:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Sirča",
+          "arr": "08:53",
+          "dep": "08:53",
+          "time": "08:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevo",
+          "arr": "08:58",
+          "dep": "08:58",
+          "time": "08:58",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "3833",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "vozovi privremeno saobraćaju do stanice Rudnica"
+      ],
+      "stops": [
+        {
+          "station": "Kraljevo",
+          "arr": "14:55",
+          "dep": "14:55",
+          "time": "14:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Mataruška Banja",
+          "arr": "15:12",
+          "dep": "15:12",
+          "time": "15:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Progorelica",
+          "arr": "15:18",
+          "dep": "15:18",
+          "time": "15:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogutovačka Banja",
+          "arr": "15:24",
+          "dep": "15:24",
+          "time": "15:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Polumir",
+          "arr": "15:47",
+          "dep": "15:47",
+          "time": "15:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Pusto Polje",
+          "arr": "15:55",
+          "dep": "15:55",
+          "time": "15:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Ušće",
+          "arr": "16:01",
+          "dep": "16:01",
+          "time": "16:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Lozno",
+          "arr": "16:10",
+          "dep": "16:10",
+          "time": "16:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Jošanička Banja",
+          "arr": "16:16",
+          "dep": "16:16",
+          "time": "16:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Piskanja",
+          "arr": "16:21",
+          "dep": "16:21",
+          "time": "16:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Brvenik",
+          "arr": "16:28",
+          "dep": "16:28",
+          "time": "16:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Rvati",
+          "arr": "16:36",
+          "dep": "16:36",
+          "time": "16:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Raška",
+          "arr": "16:42",
+          "dep": "16:42",
+          "time": "16:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Kaznovići",
+          "arr": "16:50",
+          "dep": "16:50",
+          "time": "16:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Rudnica",
+          "arr": "16:57",
+          "dep": "16:57",
+          "time": "16:57",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "3813",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "workdays",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća subotom, nedeljom i državnim praznikom"
+      },
+      "notes": [
+        "vozovi privremeno saobraćaju do stanice Rudnica"
+      ],
+      "stops": [
+        {
+          "station": "Lapovo",
+          "arr": "16:30",
+          "dep": "16:30",
+          "time": "16:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Batočina",
+          "arr": "16:38",
+          "dep": "16:38",
+          "time": "16:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Gradac",
+          "arr": "16:44",
+          "dep": "16:44",
+          "time": "16:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Badnjevac",
+          "arr": "16:49",
+          "dep": "16:49",
+          "time": "16:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Resnik kragujevački",
+          "arr": "16:53",
+          "dep": "16:53",
+          "time": "16:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Milatovac",
+          "arr": "16:57",
+          "dep": "16:57",
+          "time": "16:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Jovanovac",
+          "arr": "17:01",
+          "dep": "17:01",
+          "time": "17:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Kragujevac",
+          "arr": "17:09",
+          "dep": "17:09",
+          "time": "17:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Zavod",
+          "arr": "17:13",
+          "dep": "17:13",
+          "time": "17:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Grošnica",
+          "arr": "17:17",
+          "dep": "17:17",
+          "time": "17:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Dragobraća",
+          "arr": "17:26",
+          "dep": "17:26",
+          "time": "17:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Knić",
+          "arr": "17:41",
+          "dep": "17:41",
+          "time": "17:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Gruža",
+          "arr": "17:51",
+          "dep": "17:51",
+          "time": "17:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Guberevac",
+          "arr": "18:04",
+          "dep": "18:04",
+          "time": "18:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Tomića Brdo",
+          "arr": "18:15",
+          "dep": "18:15",
+          "time": "18:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Vitkovac",
+          "arr": "18:18",
+          "dep": "18:18",
+          "time": "18:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Milavčići",
+          "arr": "18:27",
+          "dep": "18:27",
+          "time": "18:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Vitanovac",
+          "arr": "18:35",
+          "dep": "18:35",
+          "time": "18:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Šumarice",
+          "arr": "18:47",
+          "dep": "18:47",
+          "time": "18:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Sirča",
+          "arr": "18:53",
+          "dep": "18:53",
+          "time": "18:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevo",
+          "arr": "18:58",
+          "dep": "18:58",
+          "time": "18:58",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "3810",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "vozovi privremeno saobraćaju do stanice Rudnica"
+      ],
+      "stops": [
+        {
+          "station": "Kraljevo",
+          "arr": "11:25",
+          "dep": "11:25",
+          "time": "11:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Sirča",
+          "arr": "11:30",
+          "dep": "11:30",
+          "time": "11:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Šumarice",
+          "arr": "11:37",
+          "dep": "11:37",
+          "time": "11:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Vitanovac",
+          "arr": "11:49",
+          "dep": "11:49",
+          "time": "11:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Milavčići",
+          "arr": "11:57",
+          "dep": "11:57",
+          "time": "11:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Vitkovac",
+          "arr": "12:05",
+          "dep": "12:05",
+          "time": "12:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Tomića Brdo",
+          "arr": "12:09",
+          "dep": "12:09",
+          "time": "12:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Guberevac",
+          "arr": "12:19",
+          "dep": "12:19",
+          "time": "12:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Gruža",
+          "arr": "12:32",
+          "dep": "12:32",
+          "time": "12:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Knić",
+          "arr": "12:43",
+          "dep": "12:43",
+          "time": "12:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Dragobraća",
+          "arr": "12:58",
+          "dep": "12:58",
+          "time": "12:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Grošnica",
+          "arr": "13:06",
+          "dep": "13:06",
+          "time": "13:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Zavod",
+          "arr": "13:10",
+          "dep": "13:10",
+          "time": "13:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Kragujevac",
+          "arr": "13:15",
+          "dep": "13:15",
+          "time": "13:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Jovanovac",
+          "arr": "13:22",
+          "dep": "13:22",
+          "time": "13:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Milatovac",
+          "arr": "13:27",
+          "dep": "13:27",
+          "time": "13:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Resnik kragujevački",
+          "arr": "13:30",
+          "dep": "13:30",
+          "time": "13:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Badnjevac",
+          "arr": "13:34",
+          "dep": "13:34",
+          "time": "13:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Gradac",
+          "arr": "13:39",
+          "dep": "13:39",
+          "time": "13:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Batočina",
+          "arr": "13:45",
+          "dep": "13:45",
+          "time": "13:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Lapovo",
+          "arr": "13:53",
+          "dep": "13:53",
+          "time": "13:53",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "3830",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "vozovi privremeno saobraćaju do stanice Rudnica"
+      ],
+      "stops": [
+        {
+          "station": "Rudnica",
+          "arr": "12:40",
+          "dep": "12:40",
+          "time": "12:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Kaznovići",
+          "arr": "12:47",
+          "dep": "12:47",
+          "time": "12:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Raška",
+          "arr": "12:55",
+          "dep": "12:55",
+          "time": "12:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Rvati",
+          "arr": "13:02",
+          "dep": "13:02",
+          "time": "13:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Brvenik",
+          "arr": "13:10",
+          "dep": "13:10",
+          "time": "13:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Piskanja",
+          "arr": "13:18",
+          "dep": "13:18",
+          "time": "13:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Jošanička Banja",
+          "arr": "13:22",
+          "dep": "13:22",
+          "time": "13:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Lozno",
+          "arr": "13:27",
+          "dep": "13:27",
+          "time": "13:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Ušće",
+          "arr": "13:36",
+          "dep": "13:36",
+          "time": "13:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Pusto Polje",
+          "arr": "13:42",
+          "dep": "13:42",
+          "time": "13:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Polumir",
+          "arr": "13:51",
+          "dep": "13:51",
+          "time": "13:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogutovačka Banja",
+          "arr": "14:15",
+          "dep": "14:15",
+          "time": "14:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Progorelica",
+          "arr": "14:20",
+          "dep": "14:20",
+          "time": "14:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Mataruška Banja",
+          "arr": "14:29",
+          "dep": "14:29",
+          "time": "14:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevo",
+          "arr": "14:42",
+          "dep": "14:42",
+          "time": "14:42",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "3840",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "vozovi privremeno saobraćaju do stanice Rudnica"
+      ],
+      "stops": [
+        {
+          "station": "Rudnica",
+          "arr": "17:10",
+          "dep": "17:10",
+          "time": "17:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Kaznovići",
+          "arr": "17:16",
+          "dep": "17:16",
+          "time": "17:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Raška",
+          "arr": "17:25",
+          "dep": "17:25",
+          "time": "17:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Rvati",
+          "arr": "17:31",
+          "dep": "17:31",
+          "time": "17:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Brvenik",
+          "arr": "17:39",
+          "dep": "17:39",
+          "time": "17:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Piskanja",
+          "arr": "17:46",
+          "dep": "17:46",
+          "time": "17:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Jošanička Banja",
+          "arr": "17:51",
+          "dep": "17:51",
+          "time": "17:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Lozno",
+          "arr": "17:57",
+          "dep": "17:57",
+          "time": "17:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Ušće",
+          "arr": "18:06",
+          "dep": "18:06",
+          "time": "18:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Pusto Polje",
+          "arr": "18:12",
+          "dep": "18:12",
+          "time": "18:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Polumir",
+          "arr": "18:20",
+          "dep": "18:20",
+          "time": "18:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogutovačka Banja",
+          "arr": "18:43",
+          "dep": "18:43",
+          "time": "18:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Progorelica",
+          "arr": "18:49",
+          "dep": "18:49",
+          "time": "18:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Mataruška Banja",
+          "arr": "18:58",
+          "dep": "18:58",
+          "time": "18:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Kraljevo",
+          "arr": "19:11",
+          "dep": "19:11",
+          "time": "19:11",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "3812",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "workdays",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća subotom, nedeljom i državnim praznikom"
+      },
+      "notes": [
+        "vozovi privremeno saobraćaju do stanice Rudnica"
+      ],
+      "stops": [
+        {
+          "station": "Kraljevo",
+          "arr": "19:35",
+          "dep": "19:35",
+          "time": "19:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Sirča",
+          "arr": "19:40",
+          "dep": "19:40",
+          "time": "19:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Šumarice",
+          "arr": "19:47",
+          "dep": "19:47",
+          "time": "19:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Vitanovac",
+          "arr": "19:59",
+          "dep": "19:59",
+          "time": "19:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Milavčići",
+          "arr": "20:07",
+          "dep": "20:07",
+          "time": "20:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Vitkovac",
+          "arr": "20:15",
+          "dep": "20:15",
+          "time": "20:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Tomića Brdo",
+          "arr": "20:19",
+          "dep": "20:19",
+          "time": "20:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Guberevac",
+          "arr": "20:29",
+          "dep": "20:29",
+          "time": "20:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Gruža",
+          "arr": "20:42",
+          "dep": "20:42",
+          "time": "20:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Knić",
+          "arr": "20:53",
+          "dep": "20:53",
+          "time": "20:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Dragobraća",
+          "arr": "21:08",
+          "dep": "21:08",
+          "time": "21:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Grošnica",
+          "arr": "21:16",
+          "dep": "21:16",
+          "time": "21:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Zavod",
+          "arr": "21:20",
+          "dep": "21:20",
+          "time": "21:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Kragujevac",
+          "arr": "21:25",
+          "dep": "21:25",
+          "time": "21:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Jovanovac",
+          "arr": "21:32",
+          "dep": "21:32",
+          "time": "21:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Milatovac",
+          "arr": "21:37",
+          "dep": "21:37",
+          "time": "21:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Resnik kragujevački",
+          "arr": "21:40",
+          "dep": "21:40",
+          "time": "21:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Badnjevac",
+          "arr": "21:44",
+          "dep": "21:44",
+          "time": "21:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Gradac",
+          "arr": "21:49",
+          "dep": "21:49",
+          "time": "21:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Batočina",
+          "arr": "21:55",
+          "dep": "21:55",
+          "time": "21:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Lapovo",
+          "arr": "22:03",
+          "dep": "22:03",
+          "time": "22:03",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    }
+  ]
+}

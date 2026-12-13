@@ -1,0 +1,2044 @@
+{
+  "skipped": false,
+  "file": "Novi Sad - Bogojevo - Sombor - Subotica.pdf",
+  "slug": "novi_sad_bogojevo_sombor_subotica",
+  "pages": 2,
+  "layout": "normal",
+  "logical_tables": 2,
+  "parsed_at": "2026-12-13T22:49:47",
+  "typo_fixes": [],
+  "trains": [
+    {
+      "number": "6430",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Sombor",
+          "arr": "05:00",
+          "dep": "05:00",
+          "time": "05:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Svetozar Miletić",
+          "arr": "05:15",
+          "dep": "05:15",
+          "time": "05:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Aleksa Šantić",
+          "arr": "05:34",
+          "dep": "05:34",
+          "time": "05:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Bajmok",
+          "arr": "05:46",
+          "dep": "05:46",
+          "time": "05:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Tavankut",
+          "arr": "06:01",
+          "dep": "06:01",
+          "time": "06:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Ljutovo",
+          "arr": "06:07",
+          "dep": "06:07",
+          "time": "06:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Šebešić",
+          "arr": "06:16",
+          "dep": "06:16",
+          "time": "06:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Subotica predgrađe",
+          "arr": "06:24",
+          "dep": "06:24",
+          "time": "06:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Subotica",
+          "arr": "06:29",
+          "dep": "06:29",
+          "time": "06:29",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "25420",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "polazak autobusa iz stanice Novi Sad (svi vozovi saobraćaju od stanice Novi Sad Ranžirna; na relaciji Novi Sad-Novi Sad Ranžirna obezbeđen je autobuski prevoz)"
+      ],
+      "stops": [
+        {
+          "station": "Novi Sad (Ranžirna)",
+          "arr": "07:15",
+          "dep": "07:15",
+          "time": "07:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Futog",
+          "arr": "07:28",
+          "dep": "07:28",
+          "time": "07:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Petrovac-Gložan",
+          "arr": "07:42",
+          "dep": "07:42",
+          "time": "07:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Bački Maglić",
+          "arr": "07:47",
+          "dep": "07:47",
+          "time": "07:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Gajdobra",
+          "arr": "07:54",
+          "dep": "07:54",
+          "time": "07:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Parage",
+          "arr": "08:01",
+          "dep": "08:01",
+          "time": "08:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratkovo",
+          "arr": "08:07",
+          "dep": "08:07",
+          "time": "08:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci",
+          "arr": "08:16",
+          "dep": "08:16",
+          "time": "08:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci Kalvarija",
+          "arr": "08:20",
+          "dep": "08:20",
+          "time": "08:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Karavukovo",
+          "arr": "08:26",
+          "dep": "08:26",
+          "time": "08:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo selo",
+          "arr": "08:35",
+          "dep": "08:35",
+          "time": "08:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo",
+          "arr": "08:39",
+          "dep": "08:59",
+          "time": "08:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Sonta",
+          "arr": "09:09",
+          "dep": "09:09",
+          "time": "09:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Prigrevica",
+          "arr": "09:22",
+          "dep": "09:22",
+          "time": "09:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Bukovački salaši",
+          "arr": "09:34",
+          "dep": "09:34",
+          "time": "09:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Sombor",
+          "arr": "09:45",
+          "dep": "09:45",
+          "time": "09:45",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "25422",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "polazak autobusa iz stanice Novi Sad (svi vozovi saobraćaju od stanice Novi Sad Ranžirna; na relaciji Novi Sad-Novi Sad Ranžirna obezbeđen je autobuski prevoz)"
+      ],
+      "stops": [
+        {
+          "station": "Novi Sad (Ranžirna)",
+          "arr": "12:06",
+          "dep": "12:06",
+          "time": "12:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Futog",
+          "arr": "12:19",
+          "dep": "12:19",
+          "time": "12:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Petrovac-Gložan",
+          "arr": "12:33",
+          "dep": "12:33",
+          "time": "12:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Bački Maglić",
+          "arr": "12:38",
+          "dep": "12:38",
+          "time": "12:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Gajdobra",
+          "arr": "12:45",
+          "dep": "12:45",
+          "time": "12:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Parage",
+          "arr": "12:52",
+          "dep": "12:52",
+          "time": "12:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratkovo",
+          "arr": "12:58",
+          "dep": "12:58",
+          "time": "12:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci",
+          "arr": "13:07",
+          "dep": "13:07",
+          "time": "13:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci Kalvarija",
+          "arr": "13:11",
+          "dep": "13:11",
+          "time": "13:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Karavukovo",
+          "arr": "13:17",
+          "dep": "13:17",
+          "time": "13:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo selo",
+          "arr": "13:26",
+          "dep": "13:26",
+          "time": "13:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo",
+          "arr": "13:31",
+          "dep": "13:46",
+          "time": "13:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Sonta",
+          "arr": "13:56",
+          "dep": "13:56",
+          "time": "13:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Prigrevica",
+          "arr": "14:09",
+          "dep": "14:09",
+          "time": "14:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Bukovački salaši",
+          "arr": "14:21",
+          "dep": "14:21",
+          "time": "14:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Sombor",
+          "arr": "14:32",
+          "dep": "14:32",
+          "time": "14:32",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "25424",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "polazak autobusa iz stanice Novi Sad (svi vozovi saobraćaju od stanice Novi Sad Ranžirna; na relaciji Novi Sad-Novi Sad Ranžirna obezbeđen je autobuski prevoz)"
+      ],
+      "stops": [
+        {
+          "station": "Novi Sad (Ranžirna)",
+          "arr": "14:10",
+          "dep": "14:10",
+          "time": "14:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Futog",
+          "arr": "14:23",
+          "dep": "14:23",
+          "time": "14:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Petrovac-Gložan",
+          "arr": "14:42",
+          "dep": "14:42",
+          "time": "14:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Bački Maglić",
+          "arr": "14:47",
+          "dep": "14:47",
+          "time": "14:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Gajdobra",
+          "arr": "14:53",
+          "dep": "14:53",
+          "time": "14:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Parage",
+          "arr": "15:00",
+          "dep": "15:00",
+          "time": "15:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratkovo",
+          "arr": "15:05",
+          "dep": "15:05",
+          "time": "15:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci",
+          "arr": "15:14",
+          "dep": "15:14",
+          "time": "15:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci Kalvarija",
+          "arr": "15:19",
+          "dep": "15:19",
+          "time": "15:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Karavukovo",
+          "arr": "15:25",
+          "dep": "15:25",
+          "time": "15:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo selo",
+          "arr": "15:33",
+          "dep": "15:33",
+          "time": "15:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo",
+          "arr": "15:38",
+          "dep": "15:53",
+          "time": "15:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Sonta",
+          "arr": "16:03",
+          "dep": "16:03",
+          "time": "16:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Prigrevica",
+          "arr": "16:16",
+          "dep": "16:16",
+          "time": "16:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Bukovački salaši",
+          "arr": "16:27",
+          "dep": "16:27",
+          "time": "16:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Sombor",
+          "arr": "16:38",
+          "dep": "16:38",
+          "time": "16:38",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "6432",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Sombor",
+          "arr": "17:20",
+          "dep": "17:20",
+          "time": "17:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Svetozar Miletić",
+          "arr": "17:35",
+          "dep": "17:35",
+          "time": "17:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Aleksa Šantić",
+          "arr": "17:54",
+          "dep": "17:54",
+          "time": "17:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Bajmok",
+          "arr": "18:06",
+          "dep": "18:06",
+          "time": "18:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Tavankut",
+          "arr": "18:20",
+          "dep": "18:20",
+          "time": "18:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Ljutovo",
+          "arr": "18:26",
+          "dep": "18:26",
+          "time": "18:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Šebešić",
+          "arr": "18:34",
+          "dep": "18:34",
+          "time": "18:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Subotica predgrađe",
+          "arr": "18:42",
+          "dep": "18:42",
+          "time": "18:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Subotica",
+          "arr": "18:47",
+          "dep": "18:47",
+          "time": "18:47",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "25440",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "polazak autobusa iz stanice Novi Sad (svi vozovi saobraćaju od stanice Novi Sad Ranžirna; na relaciji Novi Sad-Novi Sad Ranžirna obezbeđen je autobuski prevoz)"
+      ],
+      "stops": [
+        {
+          "station": "Novi Sad (Ranžirna)",
+          "arr": "16:25",
+          "dep": "16:25",
+          "time": "16:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Futog",
+          "arr": "16:37",
+          "dep": "16:37",
+          "time": "16:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Petrovac-Gložan",
+          "arr": "16:59",
+          "dep": "16:59",
+          "time": "16:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Bački Maglić",
+          "arr": "17:05",
+          "dep": "17:05",
+          "time": "17:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Gajdobra",
+          "arr": "17:11",
+          "dep": "17:11",
+          "time": "17:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Parage",
+          "arr": "17:18",
+          "dep": "17:18",
+          "time": "17:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratkovo",
+          "arr": "17:24",
+          "dep": "17:24",
+          "time": "17:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci",
+          "arr": "17:33",
+          "dep": "17:33",
+          "time": "17:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci Kalvarija",
+          "arr": "17:38",
+          "dep": "17:38",
+          "time": "17:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Karavukovo",
+          "arr": "17:43",
+          "dep": "17:43",
+          "time": "17:43",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "25426",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "polazak autobusa iz stanice Novi Sad (svi vozovi saobraćaju od stanice Novi Sad Ranžirna; na relaciji Novi Sad-Novi Sad Ranžirna obezbeđen je autobuski prevoz)"
+      ],
+      "stops": [
+        {
+          "station": "Novi Sad (Ranžirna)",
+          "arr": "19:20",
+          "dep": "19:20",
+          "time": "19:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Futog",
+          "arr": "19:33",
+          "dep": "19:33",
+          "time": "19:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Petrovac-Gložan",
+          "arr": "19:47",
+          "dep": "19:47",
+          "time": "19:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Bački Maglić",
+          "arr": "19:53",
+          "dep": "19:53",
+          "time": "19:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Gajdobra",
+          "arr": "19:58",
+          "dep": "19:58",
+          "time": "19:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Parage",
+          "arr": "20:05",
+          "dep": "20:05",
+          "time": "20:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratkovo",
+          "arr": "20:11",
+          "dep": "20:11",
+          "time": "20:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci",
+          "arr": "20:20",
+          "dep": "20:20",
+          "time": "20:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci Kalvarija",
+          "arr": "20:24",
+          "dep": "20:24",
+          "time": "20:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Karavukovo",
+          "arr": "20:31",
+          "dep": "20:31",
+          "time": "20:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo selo",
+          "arr": "20:39",
+          "dep": "20:39",
+          "time": "20:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo",
+          "arr": "20:44",
+          "dep": "20:59",
+          "time": "20:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Sonta",
+          "arr": "21:09",
+          "dep": "21:09",
+          "time": "21:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Prigrevica",
+          "arr": "21:21",
+          "dep": "21:21",
+          "time": "21:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Bukovački salaši",
+          "arr": "21:33",
+          "dep": "21:33",
+          "time": "21:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Sombor",
+          "arr": "21:44",
+          "dep": "21:44",
+          "time": "21:44",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "25428",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "polazak autobusa iz stanice Novi Sad (svi vozovi saobraćaju od stanice Novi Sad Ranžirna; na relaciji Novi Sad-Novi Sad Ranžirna obezbeđen je autobuski prevoz)"
+      ],
+      "stops": [
+        {
+          "station": "Novi Sad (Ranžirna)",
+          "arr": "21:26",
+          "dep": "21:26",
+          "time": "21:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Futog",
+          "arr": "21:38",
+          "dep": "21:38",
+          "time": "21:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Petrovac-Gložan",
+          "arr": "21:52",
+          "dep": "21:52",
+          "time": "21:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Bački Maglić",
+          "arr": "21:58",
+          "dep": "21:58",
+          "time": "21:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Gajdobra",
+          "arr": "22:03",
+          "dep": "22:03",
+          "time": "22:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Parage",
+          "arr": "22:10",
+          "dep": "22:10",
+          "time": "22:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratkovo",
+          "arr": "22:16",
+          "dep": "22:16",
+          "time": "22:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci",
+          "arr": "22:25",
+          "dep": "22:25",
+          "time": "22:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci Kalvarija",
+          "arr": "22:29",
+          "dep": "22:29",
+          "time": "22:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Karavukovo",
+          "arr": "22:36",
+          "dep": "22:36",
+          "time": "22:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo selo",
+          "arr": "22:44",
+          "dep": "22:44",
+          "time": "22:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo",
+          "arr": "22:49",
+          "dep": "23:04",
+          "time": "23:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Sonta",
+          "arr": "23:15",
+          "dep": "23:15",
+          "time": "23:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Prigrevica",
+          "arr": "23:27",
+          "dep": "23:27",
+          "time": "23:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Bukovački salaši",
+          "arr": "23:39",
+          "dep": "23:39",
+          "time": "23:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Sombor",
+          "arr": "23:50",
+          "dep": "23:50",
+          "time": "23:50",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "25421",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "polazak autobusa iz stanice Novi Sad Ranžirna (svi vozovi saobraćaju do stanice Novi Sad Ranžirna; na relaciji Novi Sad Ranžirna-Novi Sad obezbeđen je autobuski prevoz)"
+      ],
+      "stops": [
+        {
+          "station": "Sombor",
+          "arr": "04:10",
+          "dep": "04:10",
+          "time": "04:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Bukovački salaši",
+          "arr": "04:22",
+          "dep": "04:22",
+          "time": "04:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Prigrevica",
+          "arr": "04:33",
+          "dep": "04:33",
+          "time": "04:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Sonta",
+          "arr": "04:46",
+          "dep": "04:46",
+          "time": "04:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo",
+          "arr": "04:55",
+          "dep": "05:10",
+          "time": "05:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo selo",
+          "arr": "05:17",
+          "dep": "05:17",
+          "time": "05:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Karavukovo",
+          "arr": "05:25",
+          "dep": "05:25",
+          "time": "05:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci kalvarija",
+          "arr": "05:31",
+          "dep": "05:31",
+          "time": "05:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci",
+          "arr": "05:36",
+          "dep": "05:36",
+          "time": "05:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratkovo",
+          "arr": "05:44",
+          "dep": "05:44",
+          "time": "05:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Parage",
+          "arr": "05:50",
+          "dep": "05:50",
+          "time": "05:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Gajdobra",
+          "arr": "05:58",
+          "dep": "05:58",
+          "time": "05:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Bački Maglić",
+          "arr": "06:04",
+          "dep": "06:04",
+          "time": "06:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Petrovac-Gložan",
+          "arr": "06:10",
+          "dep": "06:10",
+          "time": "06:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Futog",
+          "arr": "06:23",
+          "dep": "06:23",
+          "time": "06:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Sad (Ranžirna)",
+          "arr": "06:36",
+          "dep": "06:36",
+          "time": "06:36",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "25423",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "polazak autobusa iz stanice Novi Sad Ranžirna (svi vozovi saobraćaju do stanice Novi Sad Ranžirna; na relaciji Novi Sad Ranžirna-Novi Sad obezbeđen je autobuski prevoz)"
+      ],
+      "stops": [
+        {
+          "station": "Sombor",
+          "arr": "08:10",
+          "dep": "08:10",
+          "time": "08:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Bukovački salaši",
+          "arr": "08:22",
+          "dep": "08:22",
+          "time": "08:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Prigrevica",
+          "arr": "08:33",
+          "dep": "08:33",
+          "time": "08:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Sonta",
+          "arr": "08:46",
+          "dep": "08:46",
+          "time": "08:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo",
+          "arr": "08:55",
+          "dep": "09:10",
+          "time": "09:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo selo",
+          "arr": "09:17",
+          "dep": "09:17",
+          "time": "09:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Karavukovo",
+          "arr": "09:25",
+          "dep": "09:25",
+          "time": "09:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci kalvarija",
+          "arr": "09:31",
+          "dep": "09:31",
+          "time": "09:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci",
+          "arr": "09:36",
+          "dep": "09:36",
+          "time": "09:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratkovo",
+          "arr": "09:44",
+          "dep": "09:44",
+          "time": "09:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Parage",
+          "arr": "09:50",
+          "dep": "09:50",
+          "time": "09:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Gajdobra",
+          "arr": "09:58",
+          "dep": "09:58",
+          "time": "09:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Bački Maglić",
+          "arr": "10:04",
+          "dep": "10:04",
+          "time": "10:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Petrovac-Gložan",
+          "arr": "10:10",
+          "dep": "10:10",
+          "time": "10:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Futog",
+          "arr": "10:23",
+          "dep": "10:23",
+          "time": "10:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Sad (Ranžirna)",
+          "arr": "10:36",
+          "dep": "10:36",
+          "time": "10:36",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "6431",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Subotica",
+          "arr": "07:20",
+          "dep": "07:20",
+          "time": "07:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Subotica predgrađe",
+          "arr": "07:25",
+          "dep": "07:25",
+          "time": "07:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Šebešić",
+          "arr": "07:32",
+          "dep": "07:32",
+          "time": "07:32",
+          "day_offset": 0
+        },
+        {
+          "station": "LJutovo",
+          "arr": "07:41",
+          "dep": "07:41",
+          "time": "07:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Tavankut",
+          "arr": "07:46",
+          "dep": "07:46",
+          "time": "07:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Bajmok",
+          "arr": "08:01",
+          "dep": "08:01",
+          "time": "08:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Aleksa Šantić",
+          "arr": "08:13",
+          "dep": "08:13",
+          "time": "08:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Svetozar Miletić",
+          "arr": "08:32",
+          "dep": "08:32",
+          "time": "08:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Sombor",
+          "arr": "08:46",
+          "dep": "08:46",
+          "time": "08:46",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "25425",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "polazak autobusa iz stanice Novi Sad Ranžirna (svi vozovi saobraćaju do stanice Novi Sad Ranžirna; na relaciji Novi Sad Ranžirna-Novi Sad obezbeđen je autobuski prevoz)"
+      ],
+      "stops": [
+        {
+          "station": "Sombor",
+          "arr": "10:30",
+          "dep": "10:30",
+          "time": "10:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Bukovački salaši",
+          "arr": "10:42",
+          "dep": "10:42",
+          "time": "10:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Prigrevica",
+          "arr": "10:53",
+          "dep": "10:53",
+          "time": "10:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Sonta",
+          "arr": "11:06",
+          "dep": "11:06",
+          "time": "11:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo",
+          "arr": "11:15",
+          "dep": "11:30",
+          "time": "11:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo selo",
+          "arr": "11:37",
+          "dep": "11:37",
+          "time": "11:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Karavukovo",
+          "arr": "11:45",
+          "dep": "11:45",
+          "time": "11:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci kalvarija",
+          "arr": "11:51",
+          "dep": "11:51",
+          "time": "11:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci",
+          "arr": "11:56",
+          "dep": "11:56",
+          "time": "11:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratkovo",
+          "arr": "12:04",
+          "dep": "12:04",
+          "time": "12:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Parage",
+          "arr": "12:10",
+          "dep": "12:10",
+          "time": "12:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Gajdobra",
+          "arr": "12:18",
+          "dep": "12:18",
+          "time": "12:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Bački Maglić",
+          "arr": "12:24",
+          "dep": "12:24",
+          "time": "12:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Petrovac-Gložan",
+          "arr": "12:35",
+          "dep": "12:35",
+          "time": "12:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Futog",
+          "arr": "12:48",
+          "dep": "12:48",
+          "time": "12:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Sad (Ranžirna)",
+          "arr": "13:01",
+          "dep": "13:01",
+          "time": "13:01",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "25427",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "polazak autobusa iz stanice Novi Sad Ranžirna (svi vozovi saobraćaju do stanice Novi Sad Ranžirna; na relaciji Novi Sad Ranžirna-Novi Sad obezbeđen je autobuski prevoz)"
+      ],
+      "stops": [
+        {
+          "station": "Sombor",
+          "arr": "12:35",
+          "dep": "12:35",
+          "time": "12:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Bukovački salaši",
+          "arr": "12:47",
+          "dep": "12:47",
+          "time": "12:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Prigrevica",
+          "arr": "12:58",
+          "dep": "12:58",
+          "time": "12:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Sonta",
+          "arr": "13:11",
+          "dep": "13:11",
+          "time": "13:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo",
+          "arr": "13:20",
+          "dep": "13:40",
+          "time": "13:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo selo",
+          "arr": "13:47",
+          "dep": "13:47",
+          "time": "13:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Karavukovo",
+          "arr": "13:55",
+          "dep": "13:55",
+          "time": "13:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci kalvarija",
+          "arr": "14:01",
+          "dep": "14:01",
+          "time": "14:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci",
+          "arr": "14:06",
+          "dep": "14:06",
+          "time": "14:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratkovo",
+          "arr": "14:15",
+          "dep": "14:15",
+          "time": "14:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Parage",
+          "arr": "14:20",
+          "dep": "14:20",
+          "time": "14:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Gajdobra",
+          "arr": "14:28",
+          "dep": "14:28",
+          "time": "14:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Bački Maglić",
+          "arr": "14:34",
+          "dep": "14:34",
+          "time": "14:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Petrovac-Gložan",
+          "arr": "14:40",
+          "dep": "14:40",
+          "time": "14:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Futog",
+          "arr": "14:55",
+          "dep": "14:55",
+          "time": "14:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Sad (Ranžirna)",
+          "arr": "15:07",
+          "dep": "15:07",
+          "time": "15:07",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "25429",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "polazak autobusa iz stanice Novi Sad Ranžirna (svi vozovi saobraćaju do stanice Novi Sad Ranžirna; na relaciji Novi Sad Ranžirna-Novi Sad obezbeđen je autobuski prevoz)"
+      ],
+      "stops": [
+        {
+          "station": "Sombor",
+          "arr": "14:57",
+          "dep": "14:57",
+          "time": "14:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Bukovački salaši",
+          "arr": "15:09",
+          "dep": "15:09",
+          "time": "15:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Prigrevica",
+          "arr": "15:20",
+          "dep": "15:20",
+          "time": "15:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Sonta",
+          "arr": "15:33",
+          "dep": "15:33",
+          "time": "15:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo",
+          "arr": "15:42",
+          "dep": "15:57",
+          "time": "15:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Bogojevo selo",
+          "arr": "16:04",
+          "dep": "16:04",
+          "time": "16:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Karavukovo",
+          "arr": "16:12",
+          "dep": "16:12",
+          "time": "16:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci kalvarija",
+          "arr": "16:18",
+          "dep": "16:18",
+          "time": "16:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci",
+          "arr": "16:23",
+          "dep": "16:23",
+          "time": "16:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratkovo",
+          "arr": "16:31",
+          "dep": "16:31",
+          "time": "16:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Parage",
+          "arr": "16:37",
+          "dep": "16:37",
+          "time": "16:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Gajdobra",
+          "arr": "16:45",
+          "dep": "16:45",
+          "time": "16:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Bački Maglić",
+          "arr": "16:51",
+          "dep": "16:51",
+          "time": "16:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Petrovac-Gložan",
+          "arr": "16:57",
+          "dep": "16:57",
+          "time": "16:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Futog",
+          "arr": "17:10",
+          "dep": "17:10",
+          "time": "17:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Sad (Ranžirna)",
+          "arr": "17:23",
+          "dep": "17:23",
+          "time": "17:23",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "25441",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [
+        "polazak autobusa iz stanice Novi Sad Ranžirna (svi vozovi saobraćaju do stanice Novi Sad Ranžirna; na relaciji Novi Sad Ranžirna-Novi Sad obezbeđen je autobuski prevoz)"
+      ],
+      "stops": [
+        {
+          "station": "Karavukovo",
+          "arr": "17:55",
+          "dep": "17:55",
+          "time": "17:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci kalvarija",
+          "arr": "18:01",
+          "dep": "18:01",
+          "time": "18:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Odžaci",
+          "arr": "18:06",
+          "dep": "18:06",
+          "time": "18:06",
+          "day_offset": 0
+        },
+        {
+          "station": "Ratkovo",
+          "arr": "18:14",
+          "dep": "18:14",
+          "time": "18:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Parage",
+          "arr": "18:20",
+          "dep": "18:20",
+          "time": "18:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Gajdobra",
+          "arr": "18:27",
+          "dep": "18:27",
+          "time": "18:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Bački Maglić",
+          "arr": "18:34",
+          "dep": "18:34",
+          "time": "18:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Petrovac-Gložan",
+          "arr": "18:39",
+          "dep": "18:39",
+          "time": "18:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Futog",
+          "arr": "18:53",
+          "dep": "18:53",
+          "time": "18:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Sad (Ranžirna)",
+          "arr": "19:06",
+          "dep": "19:06",
+          "time": "19:06",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "6433",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Subotica",
+          "arr": "19:20",
+          "dep": "19:20",
+          "time": "19:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Subotica predgrađe",
+          "arr": "19:25",
+          "dep": "19:25",
+          "time": "19:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Šebešić",
+          "arr": "19:32",
+          "dep": "19:32",
+          "time": "19:32",
+          "day_offset": 0
+        },
+        {
+          "station": "LJutovo",
+          "arr": "19:41",
+          "dep": "19:41",
+          "time": "19:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Tavankut",
+          "arr": "19:46",
+          "dep": "19:46",
+          "time": "19:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Bajmok",
+          "arr": "20:01",
+          "dep": "20:01",
+          "time": "20:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Aleksa Šantić",
+          "arr": "20:13",
+          "dep": "20:13",
+          "time": "20:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Svetozar Miletić",
+          "arr": "20:32",
+          "dep": "20:32",
+          "time": "20:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Sombor",
+          "arr": "20:46",
+          "dep": "20:46",
+          "time": "20:46",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    }
+  ]
+}

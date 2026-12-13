@@ -1,0 +1,1318 @@
+{
+  "skipped": false,
+  "file": "Ovča - Pančevo glavna stanica - Zrenjanin - Kikinda.pdf",
+  "slug": "ovca_pancevo_glavna_stanica_zrenjanin_kikinda",
+  "pages": 2,
+  "layout": "normal",
+  "logical_tables": 2,
+  "parsed_at": "2026-12-13T22:49:47",
+  "typo_fixes": [],
+  "trains": [
+    {
+      "number": "2510",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zrenjanin",
+          "arr": "07:30",
+          "dep": "07:30",
+          "time": "07:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Elemir",
+          "arr": "07:50",
+          "dep": "07:50",
+          "time": "07:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Melenci",
+          "arr": "08:09",
+          "dep": "08:09",
+          "time": "08:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Kumane",
+          "arr": "08:24",
+          "dep": "08:24",
+          "time": "08:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Bečej",
+          "arr": "08:35",
+          "dep": "08:35",
+          "time": "08:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo polje",
+          "arr": "08:51",
+          "dep": "08:51",
+          "time": "08:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "08:57",
+          "dep": "08:58",
+          "time": "08:57",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2500",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Ovča",
+          "arr": "07:36",
+          "dep": "07:36",
+          "time": "07:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna st.",
+          "arr": "07:46",
+          "dep": "07:46",
+          "time": "07:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Kačarevo",
+          "arr": "08:03",
+          "dep": "08:03",
+          "time": "08:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Crepaja",
+          "arr": "08:12",
+          "dep": "08:12",
+          "time": "08:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Debeljača",
+          "arr": "08:21",
+          "dep": "08:21",
+          "time": "08:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Kovačica",
+          "arr": "08:30",
+          "dep": "08:30",
+          "time": "08:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Uzdin",
+          "arr": "08:43",
+          "dep": "08:43",
+          "time": "08:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Tomaševac",
+          "arr": "08:51",
+          "dep": "08:51",
+          "time": "08:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Orlovat stajalište",
+          "arr": "08:56",
+          "dep": "08:56",
+          "time": "08:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Lukićevo",
+          "arr": "09:09",
+          "dep": "09:09",
+          "time": "09:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Zrenjanin fabrika",
+          "arr": "09:22",
+          "dep": "09:22",
+          "time": "09:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Zrenjanin",
+          "arr": "09:33",
+          "dep": "09:33",
+          "time": "09:33",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "4501",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "11:04",
+          "dep": "11:19",
+          "time": "11:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Kikinda",
+          "arr": "11:40",
+          "dep": "11:40",
+          "time": "11:40",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2512",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zrenjanin",
+          "arr": "10:50",
+          "dep": "10:50",
+          "time": "10:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Elemir",
+          "arr": "11:10",
+          "dep": "11:10",
+          "time": "11:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Melenci",
+          "arr": "11:29",
+          "dep": "11:29",
+          "time": "11:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Kumane",
+          "arr": "11:44",
+          "dep": "11:44",
+          "time": "11:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Bečej",
+          "arr": "11:55",
+          "dep": "11:55",
+          "time": "11:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo polje",
+          "arr": "12:11",
+          "dep": "12:11",
+          "time": "12:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "12:17",
+          "dep": "12:35",
+          "time": "12:17",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "4503",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "14:44",
+          "dep": "14:59",
+          "time": "14:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Kikinda",
+          "arr": "15:20",
+          "dep": "15:20",
+          "time": "15:20",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2520",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zrenjanin",
+          "arr": "14:20",
+          "dep": "14:20",
+          "time": "14:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Elemir",
+          "arr": "14:40",
+          "dep": "14:40",
+          "time": "14:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Melenci",
+          "arr": "14:58",
+          "dep": "14:58",
+          "time": "14:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Kumane",
+          "arr": "15:14",
+          "dep": "15:14",
+          "time": "15:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Bečej",
+          "arr": "15:25",
+          "dep": "15:25",
+          "time": "15:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo polje",
+          "arr": "15:41",
+          "dep": "15:41",
+          "time": "15:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "15:46",
+          "dep": "15:47",
+          "time": "15:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Kikinda",
+          "arr": "16:09",
+          "dep": "16:09",
+          "time": "16:09",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2502",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Ovča",
+          "arr": "16:34",
+          "dep": "16:34",
+          "time": "16:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna st.",
+          "arr": "16:44",
+          "dep": "16:44",
+          "time": "16:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Kačarevo",
+          "arr": "17:01",
+          "dep": "17:01",
+          "time": "17:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Crepaja",
+          "arr": "17:10",
+          "dep": "17:10",
+          "time": "17:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Debeljača",
+          "arr": "17:19",
+          "dep": "17:19",
+          "time": "17:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Kovačica",
+          "arr": "17:28",
+          "dep": "17:28",
+          "time": "17:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Uzdin",
+          "arr": "17:42",
+          "dep": "17:42",
+          "time": "17:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Tomaševac",
+          "arr": "17:49",
+          "dep": "17:49",
+          "time": "17:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Orlovat stajalište",
+          "arr": "17:54",
+          "dep": "17:54",
+          "time": "17:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Lukićevo",
+          "arr": "18:07",
+          "dep": "18:07",
+          "time": "18:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Zrenjanin fabrika",
+          "arr": "18:20",
+          "dep": "18:20",
+          "time": "18:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Zrenjanin",
+          "arr": "18:31",
+          "dep": "18:31",
+          "time": "18:31",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "4505",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "21:00",
+          "dep": "21:15",
+          "time": "21:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Kikinda",
+          "arr": "21:36",
+          "dep": "21:36",
+          "time": "21:36",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2514",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": true,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća subotom i dan pre državnog praznika"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zrenjanin",
+          "arr": "19:25",
+          "dep": "19:25",
+          "time": "19:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Elemir",
+          "arr": "19:45",
+          "dep": "19:45",
+          "time": "19:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Melenci",
+          "arr": "20:04",
+          "dep": "20:04",
+          "time": "20:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Kumane",
+          "arr": "20:19",
+          "dep": "20:19",
+          "time": "20:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Bečej",
+          "arr": "20:30",
+          "dep": "20:30",
+          "time": "20:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo polje",
+          "arr": "20:46",
+          "dep": "20:46",
+          "time": "20:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "20:52",
+          "dep": "21:08",
+          "time": "20:52",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2501",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zrenjanin",
+          "arr": "04:50",
+          "dep": "04:50",
+          "time": "04:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Zrenjanin fabrika",
+          "arr": "05:02",
+          "dep": "05:02",
+          "time": "05:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Lukićevo",
+          "arr": "05:16",
+          "dep": "05:16",
+          "time": "05:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Orlovat stajalište",
+          "arr": "05:27",
+          "dep": "05:27",
+          "time": "05:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Tomaševac",
+          "arr": "05:32",
+          "dep": "05:32",
+          "time": "05:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Uzdin",
+          "arr": "05:40",
+          "dep": "05:40",
+          "time": "05:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Kovačica",
+          "arr": "05:55",
+          "dep": "05:55",
+          "time": "05:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Debeljača",
+          "arr": "06:03",
+          "dep": "06:03",
+          "time": "06:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Crepaja",
+          "arr": "06:11",
+          "dep": "06:11",
+          "time": "06:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Kačarevo",
+          "arr": "06:21",
+          "dep": "06:21",
+          "time": "06:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna st.",
+          "arr": "06:38",
+          "dep": "06:38",
+          "time": "06:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Ovča",
+          "arr": "06:46",
+          "dep": "06:46",
+          "time": "06:46",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2521",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Kikinda",
+          "arr": "05:00",
+          "dep": "05:00",
+          "time": "05:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "05:21",
+          "dep": "05:22",
+          "time": "05:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo polje",
+          "arr": "05:28",
+          "dep": "05:28",
+          "time": "05:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Bečej",
+          "arr": "05:44",
+          "dep": "05:44",
+          "time": "05:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Kumane",
+          "arr": "05:55",
+          "dep": "05:55",
+          "time": "05:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Melenci",
+          "arr": "06:10",
+          "dep": "06:10",
+          "time": "06:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Elemir",
+          "arr": "06:29",
+          "dep": "06:29",
+          "time": "06:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Zrenjanin",
+          "arr": "06:49",
+          "dep": "06:49",
+          "time": "06:49",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2511",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "exclude_holidays": true,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": "ne saobraća nedeljom i državnim praznikom"
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "08:49",
+          "dep": "09:05",
+          "time": "09:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo polje",
+          "arr": "09:11",
+          "dep": "09:11",
+          "time": "09:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Bečej",
+          "arr": "09:27",
+          "dep": "09:27",
+          "time": "09:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Kumane",
+          "arr": "09:38",
+          "dep": "09:38",
+          "time": "09:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Melenci",
+          "arr": "09:54",
+          "dep": "09:54",
+          "time": "09:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Elemir",
+          "arr": "10:12",
+          "dep": "10:12",
+          "time": "10:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Zrenjanin",
+          "arr": "10:32",
+          "dep": "10:32",
+          "time": "10:32",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2523",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Kikinda",
+          "arr": "12:05",
+          "dep": "12:05",
+          "time": "12:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "12:26",
+          "dep": "12:27",
+          "time": "12:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo polje",
+          "arr": "12:33",
+          "dep": "12:33",
+          "time": "12:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Bečej",
+          "arr": "12:49",
+          "dep": "12:49",
+          "time": "12:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Kumane",
+          "arr": "13:00",
+          "dep": "13:00",
+          "time": "13:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Melenci",
+          "arr": "13:15",
+          "dep": "13:15",
+          "time": "13:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Elemir",
+          "arr": "13:34",
+          "dep": "13:34",
+          "time": "13:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Zrenjanin",
+          "arr": "13:54",
+          "dep": "13:54",
+          "time": "13:54",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2503",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zrenjanin",
+          "arr": "14:12",
+          "dep": "14:12",
+          "time": "14:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Zrenjanin fabrika",
+          "arr": "14:24",
+          "dep": "14:24",
+          "time": "14:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Lukićevo",
+          "arr": "14:37",
+          "dep": "14:37",
+          "time": "14:37",
+          "day_offset": 0
+        },
+        {
+          "station": "Orlovat stajalište",
+          "arr": "14:50",
+          "dep": "14:50",
+          "time": "14:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Tomaševac",
+          "arr": "14:55",
+          "dep": "14:55",
+          "time": "14:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Uzdin",
+          "arr": "15:02",
+          "dep": "15:02",
+          "time": "15:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Kovačica",
+          "arr": "15:16",
+          "dep": "15:16",
+          "time": "15:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Debeljača",
+          "arr": "15:25",
+          "dep": "15:25",
+          "time": "15:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Crepaja",
+          "arr": "15:34",
+          "dep": "15:34",
+          "time": "15:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Kačarevo",
+          "arr": "15:43",
+          "dep": "15:43",
+          "time": "15:43",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna st.",
+          "arr": "16:00",
+          "dep": "16:00",
+          "time": "16:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Ovča",
+          "arr": "16:08",
+          "dep": "16:08",
+          "time": "16:08",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "2525",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Kikinda",
+          "arr": "16:28",
+          "dep": "16:28",
+          "time": "16:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "16:49",
+          "dep": "16:50",
+          "time": "16:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo polje",
+          "arr": "16:56",
+          "dep": "16:56",
+          "time": "16:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Novi Bečej",
+          "arr": "17:12",
+          "dep": "17:12",
+          "time": "17:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Kumane",
+          "arr": "17:23",
+          "dep": "17:23",
+          "time": "17:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Melenci",
+          "arr": "17:39",
+          "dep": "17:39",
+          "time": "17:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Elemir",
+          "arr": "17:57",
+          "dep": "17:57",
+          "time": "17:57",
+          "day_offset": 0
+        },
+        {
+          "station": "Zrenjanin",
+          "arr": "18:17",
+          "dep": "18:17",
+          "time": "18:17",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    },
+    {
+      "number": "4500",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Kikinda",
+          "arr": "18:00",
+          "dep": "18:00",
+          "time": "18:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Miloševo",
+          "arr": "18:21",
+          "dep": "18:36",
+          "time": "18:21",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 2,
+      "direction": "down"
+    }
+  ]
+}

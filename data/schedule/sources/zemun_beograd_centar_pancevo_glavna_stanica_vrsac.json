@@ -1,0 +1,1560 @@
+{
+  "skipped": false,
+  "file": "Zemun - Beograd centar - Pančevo glavna stanica - Vršac.pdf",
+  "slug": "zemun_beograd_centar_pancevo_glavna_stanica_vrsac",
+  "pages": 1,
+  "layout": "butterfly",
+  "logical_tables": 1,
+  "parsed_at": "2026-12-13T22:49:48",
+  "typo_fixes": [],
+  "trains": [
+    {
+      "number": "2601",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "07:03",
+          "dep": "07:03",
+          "time": "07:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "07:05",
+          "dep": "07:05",
+          "time": "07:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "07:09",
+          "dep": "07:09",
+          "time": "07:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "07:13",
+          "dep": "07:13",
+          "time": "07:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna stanica",
+          "arr": "07:31",
+          "dep": "07:31",
+          "time": "07:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "07:36",
+          "dep": "07:36",
+          "time": "07:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Novo selo",
+          "arr": "07:52",
+          "dep": "07:52",
+          "time": "07:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Vladimirovac",
+          "arr": "08:03",
+          "dep": "08:03",
+          "time": "08:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Alibunar",
+          "arr": "08:12",
+          "dep": "08:12",
+          "time": "08:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatski Karlovac",
+          "arr": "08:20",
+          "dep": "08:20",
+          "time": "08:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikolinci",
+          "arr": "08:25",
+          "dep": "08:25",
+          "time": "08:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Uljma",
+          "arr": "08:33",
+          "dep": "08:33",
+          "time": "08:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlajkovac",
+          "arr": "08:39",
+          "dep": "08:39",
+          "time": "08:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Vršac",
+          "arr": "08:47",
+          "dep": "08:47",
+          "time": "08:47",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2603",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "10:02",
+          "dep": "10:02",
+          "time": "10:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "10:04",
+          "dep": "10:04",
+          "time": "10:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "10:07",
+          "dep": "10:07",
+          "time": "10:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "10:11",
+          "dep": "10:11",
+          "time": "10:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna stanica",
+          "arr": "10:34",
+          "dep": "10:34",
+          "time": "10:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "10:39",
+          "dep": "10:39",
+          "time": "10:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Novo selo",
+          "arr": "10:55",
+          "dep": "10:55",
+          "time": "10:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Vladimirovac",
+          "arr": "11:07",
+          "dep": "11:07",
+          "time": "11:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Alibunar",
+          "arr": "11:15",
+          "dep": "11:15",
+          "time": "11:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatski Karlovac",
+          "arr": "11:23",
+          "dep": "11:23",
+          "time": "11:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikolinci",
+          "arr": "11:28",
+          "dep": "11:28",
+          "time": "11:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Uljma",
+          "arr": "11:36",
+          "dep": "11:36",
+          "time": "11:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlajkovac",
+          "arr": "11:42",
+          "dep": "11:42",
+          "time": "11:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Vršac",
+          "arr": "11:50",
+          "dep": "11:50",
+          "time": "11:50",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2605",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "11:30",
+          "dep": "11:30",
+          "time": "11:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "11:32",
+          "dep": "11:32",
+          "time": "11:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "11:35",
+          "dep": "11:35",
+          "time": "11:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "11:38",
+          "dep": "11:38",
+          "time": "11:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna stanica",
+          "arr": "11:54",
+          "dep": "11:54",
+          "time": "11:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "12:00",
+          "dep": "12:00",
+          "time": "12:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Novo selo",
+          "arr": "12:14",
+          "dep": "12:14",
+          "time": "12:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Vladimirovac",
+          "arr": "12:26",
+          "dep": "12:26",
+          "time": "12:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Alibunar",
+          "arr": "12:44",
+          "dep": "12:44",
+          "time": "12:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatski Karlovac",
+          "arr": "12:51",
+          "dep": "12:51",
+          "time": "12:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikolinci",
+          "arr": "12:56",
+          "dep": "12:56",
+          "time": "12:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Uljma",
+          "arr": "13:04",
+          "dep": "13:04",
+          "time": "13:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlajkovac",
+          "arr": "13:10",
+          "dep": "13:10",
+          "time": "13:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Vršac",
+          "arr": "13:18",
+          "dep": "13:18",
+          "time": "13:18",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2607",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "15:15",
+          "dep": "15:15",
+          "time": "15:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "15:17",
+          "dep": "15:17",
+          "time": "15:17",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "15:21",
+          "dep": "15:21",
+          "time": "15:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "15:25",
+          "dep": "15:25",
+          "time": "15:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna stanica",
+          "arr": "15:44",
+          "dep": "15:44",
+          "time": "15:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "15:50",
+          "dep": "15:50",
+          "time": "15:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Novo selo",
+          "arr": "16:07",
+          "dep": "16:07",
+          "time": "16:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Vladimirovac",
+          "arr": "16:18",
+          "dep": "16:18",
+          "time": "16:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Alibunar",
+          "arr": "16:27",
+          "dep": "16:27",
+          "time": "16:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatski Karlovac",
+          "arr": "16:35",
+          "dep": "16:35",
+          "time": "16:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikolinci",
+          "arr": "16:40",
+          "dep": "16:40",
+          "time": "16:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Uljma",
+          "arr": "16:48",
+          "dep": "16:48",
+          "time": "16:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlajkovac",
+          "arr": "16:53",
+          "dep": "16:53",
+          "time": "16:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Vršac",
+          "arr": "17:02",
+          "dep": "17:02",
+          "time": "17:02",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2609",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "16:30",
+          "dep": "16:30",
+          "time": "16:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "16:32",
+          "dep": "16:32",
+          "time": "16:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "16:35",
+          "dep": "16:35",
+          "time": "16:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "16:38",
+          "dep": "16:38",
+          "time": "16:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna stanica",
+          "arr": "16:54",
+          "dep": "16:54",
+          "time": "16:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "16:59",
+          "dep": "16:59",
+          "time": "16:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Novo selo",
+          "arr": "17:14",
+          "dep": "17:14",
+          "time": "17:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Vladimirovac",
+          "arr": "17:26",
+          "dep": "17:26",
+          "time": "17:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Alibunar",
+          "arr": "17:35",
+          "dep": "17:35",
+          "time": "17:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatski Karlovac",
+          "arr": "17:42",
+          "dep": "17:42",
+          "time": "17:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikolinci",
+          "arr": "17:47",
+          "dep": "17:47",
+          "time": "17:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Uljma",
+          "arr": "17:55",
+          "dep": "17:55",
+          "time": "17:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlajkovac",
+          "arr": "18:01",
+          "dep": "18:01",
+          "time": "18:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Vršac",
+          "arr": "18:09",
+          "dep": "18:09",
+          "time": "18:09",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2611",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Beograd centar",
+          "arr": "21:05",
+          "dep": "21:05",
+          "time": "21:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "21:07",
+          "dep": "21:07",
+          "time": "21:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "21:10",
+          "dep": "21:10",
+          "time": "21:10",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "21:13",
+          "dep": "21:13",
+          "time": "21:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna stanica",
+          "arr": "21:31",
+          "dep": "21:31",
+          "time": "21:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "21:36",
+          "dep": "21:36",
+          "time": "21:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Novo selo",
+          "arr": "21:51",
+          "dep": "21:51",
+          "time": "21:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Vladimirovac",
+          "arr": "22:02",
+          "dep": "22:02",
+          "time": "22:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Alibunar",
+          "arr": "22:11",
+          "dep": "22:11",
+          "time": "22:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatski Karlovac",
+          "arr": "22:19",
+          "dep": "22:19",
+          "time": "22:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikolinci",
+          "arr": "22:24",
+          "dep": "22:24",
+          "time": "22:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Uljma",
+          "arr": "22:32",
+          "dep": "22:32",
+          "time": "22:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlajkovac",
+          "arr": "22:38",
+          "dep": "22:38",
+          "time": "22:38",
+          "day_offset": 0
+        },
+        {
+          "station": "Vršac",
+          "arr": "22:46",
+          "dep": "22:46",
+          "time": "22:46",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2600",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Vršac",
+          "arr": "04:40",
+          "dep": "04:40",
+          "time": "04:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlajkovac",
+          "arr": "04:48",
+          "dep": "04:48",
+          "time": "04:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Uljma",
+          "arr": "04:55",
+          "dep": "04:55",
+          "time": "04:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikolinci",
+          "arr": "05:02",
+          "dep": "05:02",
+          "time": "05:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatski Karlovac",
+          "arr": "05:08",
+          "dep": "05:08",
+          "time": "05:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Alibunar",
+          "arr": "05:15",
+          "dep": "05:15",
+          "time": "05:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Vladimirovac",
+          "arr": "05:24",
+          "dep": "05:24",
+          "time": "05:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Novo selo",
+          "arr": "05:35",
+          "dep": "05:35",
+          "time": "05:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "05:52",
+          "dep": "05:52",
+          "time": "05:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna stanica",
+          "arr": "06:01",
+          "dep": "06:01",
+          "time": "06:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "06:20",
+          "dep": "06:20",
+          "time": "06:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "06:23",
+          "dep": "06:23",
+          "time": "06:23",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "06:27",
+          "dep": "06:27",
+          "time": "06:27",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "06:29",
+          "dep": "06:29",
+          "time": "06:29",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "2602",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Vršac",
+          "arr": "06:04",
+          "dep": "06:04",
+          "time": "06:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlajkovac",
+          "arr": "06:12",
+          "dep": "06:12",
+          "time": "06:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Uljma",
+          "arr": "06:19",
+          "dep": "06:19",
+          "time": "06:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikolinci",
+          "arr": "06:26",
+          "dep": "06:26",
+          "time": "06:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatski Karlovac",
+          "arr": "06:32",
+          "dep": "06:32",
+          "time": "06:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Alibunar",
+          "arr": "06:39",
+          "dep": "06:39",
+          "time": "06:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Vladimirovac",
+          "arr": "06:48",
+          "dep": "06:48",
+          "time": "06:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Novo selo",
+          "arr": "06:59",
+          "dep": "06:59",
+          "time": "06:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "07:15",
+          "dep": "07:15",
+          "time": "07:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna stanica",
+          "arr": "07:20",
+          "dep": "07:20",
+          "time": "07:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "07:39",
+          "dep": "07:39",
+          "time": "07:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "07:42",
+          "dep": "07:42",
+          "time": "07:42",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "07:46",
+          "dep": "07:46",
+          "time": "07:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "07:48",
+          "dep": "07:48",
+          "time": "07:48",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "2604",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Vršac",
+          "arr": "09:18",
+          "dep": "09:18",
+          "time": "09:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlajkovac",
+          "arr": "09:26",
+          "dep": "09:26",
+          "time": "09:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Uljma",
+          "arr": "09:33",
+          "dep": "09:33",
+          "time": "09:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikolinci",
+          "arr": "09:40",
+          "dep": "09:40",
+          "time": "09:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatski Karlovac",
+          "arr": "09:46",
+          "dep": "09:46",
+          "time": "09:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Alibunar",
+          "arr": "09:53",
+          "dep": "09:53",
+          "time": "09:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Vladimirovac",
+          "arr": "10:02",
+          "dep": "10:02",
+          "time": "10:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Novo selo",
+          "arr": "10:13",
+          "dep": "10:13",
+          "time": "10:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "10:29",
+          "dep": "10:29",
+          "time": "10:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna stanica",
+          "arr": "10:35",
+          "dep": "10:35",
+          "time": "10:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "10:55",
+          "dep": "10:55",
+          "time": "10:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "10:59",
+          "dep": "10:59",
+          "time": "10:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "11:04",
+          "dep": "11:04",
+          "time": "11:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "11:06",
+          "dep": "11:06",
+          "time": "11:06",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "2606",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Vršac",
+          "arr": "12:04",
+          "dep": "12:04",
+          "time": "12:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlajkovac",
+          "arr": "12:12",
+          "dep": "12:12",
+          "time": "12:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Uljma",
+          "arr": "12:19",
+          "dep": "12:19",
+          "time": "12:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikolinci",
+          "arr": "12:26",
+          "dep": "12:26",
+          "time": "12:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatski Karlovac",
+          "arr": "12:32",
+          "dep": "12:32",
+          "time": "12:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Alibunar",
+          "arr": "12:39",
+          "dep": "12:39",
+          "time": "12:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Vladimirovac",
+          "arr": "12:48",
+          "dep": "12:48",
+          "time": "12:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Novo selo",
+          "arr": "12:59",
+          "dep": "12:59",
+          "time": "12:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "13:15",
+          "dep": "13:15",
+          "time": "13:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna stanica",
+          "arr": "13:21",
+          "dep": "13:21",
+          "time": "13:21",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "13:41",
+          "dep": "13:41",
+          "time": "13:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "13:45",
+          "dep": "13:45",
+          "time": "13:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "13:49",
+          "dep": "13:49",
+          "time": "13:49",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "13:51",
+          "dep": "13:51",
+          "time": "13:51",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "2608",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Vršac",
+          "arr": "14:18",
+          "dep": "14:18",
+          "time": "14:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlajkovac",
+          "arr": "14:26",
+          "dep": "14:26",
+          "time": "14:26",
+          "day_offset": 0
+        },
+        {
+          "station": "Uljma",
+          "arr": "14:33",
+          "dep": "14:33",
+          "time": "14:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikolinci",
+          "arr": "14:40",
+          "dep": "14:40",
+          "time": "14:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatski Karlovac",
+          "arr": "14:46",
+          "dep": "14:46",
+          "time": "14:46",
+          "day_offset": 0
+        },
+        {
+          "station": "Alibunar",
+          "arr": "14:53",
+          "dep": "14:53",
+          "time": "14:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Vladimirovac",
+          "arr": "15:02",
+          "dep": "15:02",
+          "time": "15:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Novo selo",
+          "arr": "15:13",
+          "dep": "15:13",
+          "time": "15:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "15:29",
+          "dep": "15:29",
+          "time": "15:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna stanica",
+          "arr": "15:35",
+          "dep": "15:35",
+          "time": "15:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "15:55",
+          "dep": "15:55",
+          "time": "15:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "15:59",
+          "dep": "15:59",
+          "time": "15:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "16:03",
+          "dep": "16:03",
+          "time": "16:03",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "16:05",
+          "dep": "16:05",
+          "time": "16:05",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "2610",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Vršac",
+          "arr": "18:40",
+          "dep": "18:40",
+          "time": "18:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlajkovac",
+          "arr": "18:48",
+          "dep": "18:48",
+          "time": "18:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Uljma",
+          "arr": "18:55",
+          "dep": "18:55",
+          "time": "18:55",
+          "day_offset": 0
+        },
+        {
+          "station": "Nikolinci",
+          "arr": "19:02",
+          "dep": "19:02",
+          "time": "19:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatski Karlovac",
+          "arr": "19:08",
+          "dep": "19:08",
+          "time": "19:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Alibunar",
+          "arr": "19:15",
+          "dep": "19:15",
+          "time": "19:15",
+          "day_offset": 0
+        },
+        {
+          "station": "Vladimirovac",
+          "arr": "19:24",
+          "dep": "19:24",
+          "time": "19:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Banatsko Novo selo",
+          "arr": "19:35",
+          "dep": "19:35",
+          "time": "19:35",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo varoš",
+          "arr": "19:52",
+          "dep": "19:52",
+          "time": "19:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevo glavna stanica",
+          "arr": "20:00",
+          "dep": "20:00",
+          "time": "20:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Pančevački most",
+          "arr": "20:19",
+          "dep": "20:19",
+          "time": "20:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Vukov Spomenik",
+          "arr": "20:24",
+          "dep": "20:24",
+          "time": "20:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Karađorđev park",
+          "arr": "20:28",
+          "dep": "20:28",
+          "time": "20:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Beograd centar",
+          "arr": "20:30",
+          "dep": "20:30",
+          "time": "20:30",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    }
+  ]
+}

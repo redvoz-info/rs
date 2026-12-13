@@ -1,0 +1,3298 @@
+{
+  "Ђунис": {
+    "cyr": "Ђунис",
+    "lat": "Đunis",
+    "search_key": "djunis",
+    "ru": "Джунис",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Јабланица": {
+    "cyr": "Јабланица",
+    "lat": "Jablanica",
+    "search_key": "jablanica",
+    "ru": "Йабланица",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Јагодина": {
+    "cyr": "Јагодина",
+    "lat": "Jagodina",
+    "search_key": "jagodina",
+    "ru": "Ягодина",
+    "aliases": [
+      "Jagodina"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Јасеновик": {
+    "cyr": "Јасеновик",
+    "lat": "Jasenovik",
+    "search_key": "jasenovik",
+    "ru": "Йасеновик",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Јасиково": {
+    "cyr": "Јасиково",
+    "lat": "Jasikovo",
+    "search_key": "jasikovo",
+    "ru": "Йасиково",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Јелен До": {
+    "cyr": "Јелен До",
+    "lat": "Jelen Do",
+    "search_key": "jelen do",
+    "ru": "Йелен До",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Јовановац": {
+    "cyr": "Јовановац",
+    "lat": "Jovanovac",
+    "search_key": "jovanovac",
+    "ru": "Йовановац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Јошаничка Бања": {
+    "cyr": "Јошаничка Бања",
+    "lat": "Jošanička Banja",
+    "search_key": "josanicka banja",
+    "ru": "Йошаничка Баньа",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Љубичевски мост": {
+    "cyr": "Љубичевски мост",
+    "lat": "Ljubičevski most",
+    "search_key": "ljubicevski most",
+    "ru": "Льубичевски мост",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Љутово": {
+    "cyr": "Љутово",
+    "lat": "Ljutovo",
+    "search_key": "ljutovo",
+    "ru": "Льутово",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ћићевац": {
+    "cyr": "Ћићевац",
+    "lat": "Ćićevac",
+    "search_key": "cicevac",
+    "ru": "Чичевац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ћуприја": {
+    "cyr": "Ћуприја",
+    "lat": "Ćuprija",
+    "search_key": "cuprija",
+    "ru": "Чуприя",
+    "aliases": [
+      "Cuprija",
+      "Ćuprija"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Џурово": {
+    "cyr": "Џурово",
+    "lat": "Džurovo",
+    "search_key": "dzurovo",
+    "ru": "Джурово",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Адрани": {
+    "cyr": "Адрани",
+    "lat": "Adrani",
+    "search_key": "adrani",
+    "ru": "Адрани",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Адровац": {
+    "cyr": "Адровац",
+    "lat": "Adrovac",
+    "search_key": "adrovac",
+    "ru": "Адровац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Алекса Шантић": {
+    "cyr": "Алекса Шантић",
+    "lat": "Aleksa Šantić",
+    "search_key": "aleksa santic",
+    "ru": "Алекса Шантич",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Алексинац": {
+    "cyr": "Алексинац",
+    "lat": "Aleksinac",
+    "search_key": "aleksinac",
+    "ru": "Алексинац",
+    "aliases": [
+      "Aleksinac"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Алибунар": {
+    "cyr": "Алибунар",
+    "lat": "Alibunar",
+    "search_key": "alibunar",
+    "ru": "Алибунар",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Багрдан": {
+    "cyr": "Багрдан",
+    "lat": "Bagrdan",
+    "search_key": "bagrdan",
+    "ru": "Багрдан",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Бадњевац": {
+    "cyr": "Бадњевац",
+    "lat": "Badnjevac",
+    "search_key": "badnjevac",
+    "ru": "Бадньевац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Балуга": {
+    "cyr": "Балуга",
+    "lat": "Baluga",
+    "search_key": "baluga",
+    "ru": "Балуга",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Банатски Карловац": {
+    "cyr": "Банатски Карловац",
+    "lat": "Banatski Karlovac",
+    "search_key": "banatski karlovac",
+    "ru": "Банатски Карловац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Банатско Милошево": {
+    "cyr": "Банатско Милошево",
+    "lat": "Banatsko Miloševo",
+    "search_key": "banatsko milosevo",
+    "ru": "Банатско Милошево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Банатско Милошево поље": {
+    "cyr": "Банатско Милошево поље",
+    "lat": "Banatsko Miloševo polje",
+    "search_key": "banatsko milosevo polje",
+    "ru": "Банатско Милошево полье",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Банатско Ново Село": {
+    "cyr": "Банатско Ново Село",
+    "lat": "Banatsko Novo Selo",
+    "search_key": "banatsko novo selo",
+    "ru": "Банатско Ново Село",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Барајево Центар": {
+    "cyr": "Барајево Центар",
+    "lat": "Barajevo Centar",
+    "search_key": "barajevo centar",
+    "ru": "Барайево Центар",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Батајница": {
+    "cyr": "Батајница",
+    "lat": "Batajnica",
+    "search_key": "batajnica",
+    "ru": "Батайница",
+    "aliases": [
+      "Batajnica"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Баточина": {
+    "cyr": "Баточина",
+    "lat": "Batočina",
+    "search_key": "batocina",
+    "ru": "Баточина",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Бачка Топола": {
+    "cyr": "Бачка Топола",
+    "lat": "Bačka Topola",
+    "search_key": "backa topola",
+    "ru": "Бачка-Топола",
+    "aliases": [
+      "Backa Topola"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Бачки Маглић": {
+    "cyr": "Бачки Маглић",
+    "lat": "Bački Maglić",
+    "search_key": "backi maglic",
+    "ru": "Бачки Маглич",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Бајмок": {
+    "cyr": "Бајмок",
+    "lat": "Bajmok",
+    "search_key": "bajmok",
+    "ru": "Баймок",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Бела Река": {
+    "cyr": "Бела Река",
+    "lat": "Bela Reka",
+    "search_key": "bela reka",
+    "ru": "Бела Река",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Белотинце": {
+    "cyr": "Белотинце",
+    "lat": "Belotince",
+    "search_key": "belotince",
+    "ru": "Белотинце",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Београд Центар": {
+    "cyr": "Београд Центар",
+    "lat": "Beograd Centar",
+    "search_key": "beograd centar",
+    "ru": "Белград Центр",
+    "aliases": [
+      "Прокоп",
+      "Prokop",
+      "Beograd",
+      "Белград",
+      "Београд"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Бешка": {
+    "cyr": "Бешка",
+    "lat": "Beška",
+    "search_key": "beska",
+    "ru": "Бешка",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Бистрица на Лиму": {
+    "cyr": "Бистрица на Лиму",
+    "lat": "Bistrica na Limu",
+    "search_key": "bistrica na limu",
+    "ru": "Бистрица на Лиму",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Богараш": {
+    "cyr": "Богараш",
+    "lat": "Bogaraš",
+    "search_key": "bogaras",
+    "ru": "Богараш",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Богојево": {
+    "cyr": "Богојево",
+    "lat": "Bogojevo",
+    "search_key": "bogojevo",
+    "ru": "Богойево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Богојево село": {
+    "cyr": "Богојево село",
+    "lat": "Bogojevo selo",
+    "search_key": "bogojevo selo",
+    "ru": "Богойево село",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Богутовачка Бања": {
+    "cyr": "Богутовачка Бања",
+    "lat": "Bogutovačka Banja",
+    "search_key": "bogutovacka banja",
+    "ru": "Богутовачка Баньа",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Бор": {
+    "cyr": "Бор",
+    "lat": "Bor",
+    "search_key": "bor",
+    "ru": "Бор",
+    "aliases": [
+      "Bor"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Бор Теретна": {
+    "cyr": "Бор Теретна",
+    "lat": "Bor Teretna",
+    "search_key": "bor teretna",
+    "ru": "Бор Теретна",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Борачко": {
+    "cyr": "Борачко",
+    "lat": "Boračko",
+    "search_key": "boracko",
+    "ru": "Борачко",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Бочар": {
+    "cyr": "Бочар",
+    "lat": "Bočar",
+    "search_key": "bocar",
+    "ru": "Бочар",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Бранешци": {
+    "cyr": "Бранешци",
+    "lat": "Branešci",
+    "search_key": "branesci",
+    "ru": "Бранешци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Брасина": {
+    "cyr": "Брасина",
+    "lat": "Brasina",
+    "search_key": "brasina",
+    "ru": "Брасина",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Браљина": {
+    "cyr": "Браљина",
+    "lat": "Braljina",
+    "search_key": "braljina",
+    "ru": "Бральина",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Брвеник": {
+    "cyr": "Брвеник",
+    "lat": "Brvenik",
+    "search_key": "brvenik",
+    "ru": "Брвеник",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Брезоник": {
+    "cyr": "Брезоник",
+    "lat": "Brezonik",
+    "search_key": "brezonik",
+    "ru": "Брезоник",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Брестовац": {
+    "cyr": "Брестовац",
+    "lat": "Brestovac",
+    "search_key": "brestovac",
+    "ru": "Брестовац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Брзан": {
+    "cyr": "Брзан",
+    "lat": "Brzan",
+    "search_key": "brzan",
+    "ru": "Брзан",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Бродарево": {
+    "cyr": "Бродарево",
+    "lat": "Brodarevo",
+    "search_key": "brodarevo",
+    "ru": "Бродарево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Брусник": {
+    "cyr": "Брусник",
+    "lat": "Brusnik",
+    "search_key": "brusnik",
+    "ru": "Брусник",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Буковачки салаши": {
+    "cyr": "Буковачки салаши",
+    "lat": "Bukovački salaši",
+    "search_key": "bukovacki salasi",
+    "ru": "Буковачки салаши",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Буковче": {
+    "cyr": "Буковче",
+    "lat": "Bukovče",
+    "search_key": "bukovce",
+    "ru": "Буковче",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Буђановци": {
+    "cyr": "Буђановци",
+    "lat": "Buđanovci",
+    "search_key": "budjanovci",
+    "ru": "Буджановци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ваљево": {
+    "cyr": "Ваљево",
+    "lat": "Valjevo",
+    "search_key": "valjevo",
+    "ru": "Валево",
+    "aliases": [
+      "Valjevo",
+      "Ваљево"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Велика Жупа": {
+    "cyr": "Велика Жупа",
+    "lat": "Velika Župa",
+    "search_key": "velika zupa",
+    "ru": "Велика Жупа",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Велика Плана": {
+    "cyr": "Велика Плана",
+    "lat": "Velika Plana",
+    "search_key": "velika plana",
+    "ru": "Велика-Плана",
+    "aliases": [
+      "Velika Plana"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Вељково": {
+    "cyr": "Вељково",
+    "lat": "Veljkovo",
+    "search_key": "veljkovo",
+    "ru": "Вельково",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Витановац": {
+    "cyr": "Витановац",
+    "lat": "Vitanovac",
+    "search_key": "vitanovac",
+    "ru": "Витановац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Витковац": {
+    "cyr": "Витковац",
+    "lat": "Vitkovac",
+    "search_key": "vitkovac",
+    "ru": "Витковац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Владимировац": {
+    "cyr": "Владимировац",
+    "lat": "Vladimirovac",
+    "search_key": "vladimirovac",
+    "ru": "Владимировац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Влаоле": {
+    "cyr": "Влаоле",
+    "lat": "Vlaole",
+    "search_key": "vlaole",
+    "ru": "Влаоле",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Влаоле село": {
+    "cyr": "Влаоле село",
+    "lat": "Vlaole selo",
+    "search_key": "vlaole selo",
+    "ru": "Влаоле село",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Влашко Поље": {
+    "cyr": "Влашко Поље",
+    "lat": "Vlaško Polje",
+    "search_key": "vlasko polje",
+    "ru": "Влашко Полье",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Влајковац": {
+    "cyr": "Влајковац",
+    "lat": "Vlajkovac",
+    "search_key": "vlajkovac",
+    "ru": "Влайковац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Вражогрнац": {
+    "cyr": "Вражогрнац",
+    "lat": "Vražogrnac",
+    "search_key": "vrazogrnac",
+    "ru": "Вражогрнац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Вранеши": {
+    "cyr": "Вранеши",
+    "lat": "Vraneši",
+    "search_key": "vranesi",
+    "ru": "Вранеши",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Враново": {
+    "cyr": "Враново",
+    "lat": "Vranovo",
+    "search_key": "vranovo",
+    "ru": "Враново",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Вратарница": {
+    "cyr": "Вратарница",
+    "lat": "Vratarnica",
+    "search_key": "vratarnica",
+    "ru": "Вратарница",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Врба": {
+    "cyr": "Врба",
+    "lat": "Vrba",
+    "search_key": "vrba",
+    "ru": "Врба",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Врбас Нова": {
+    "cyr": "Врбас Нова",
+    "lat": "Vrbas Nova",
+    "search_key": "vrbas nova",
+    "ru": "Врбас",
+    "aliases": [
+      "Vrbas",
+      "Врбас"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Врбница": {
+    "cyr": "Врбница",
+    "lat": "Vrbnica",
+    "search_key": "vrbnica",
+    "ru": "Врбница",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Вреоци": {
+    "cyr": "Вреоци",
+    "lat": "Vreoci",
+    "search_key": "vreoci",
+    "ru": "Вреоци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Вртиште": {
+    "cyr": "Вртиште",
+    "lat": "Vrtište",
+    "search_key": "vrtiste",
+    "ru": "Вртиште",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Вршац": {
+    "cyr": "Вршац",
+    "lat": "Vršac",
+    "search_key": "vrsac",
+    "ru": "Вршац",
+    "aliases": [
+      "Vrsac",
+      "Vršac"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Врњачка Бања": {
+    "cyr": "Врњачка Бања",
+    "lat": "Vrnjačka Banja",
+    "search_key": "vrnjacka banja",
+    "ru": "Врнячка-Баня",
+    "aliases": [
+      "Vrnjacka Banja"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Вуков споменик": {
+    "cyr": "Вуков споменик",
+    "lat": "Vukov spomenik",
+    "search_key": "vukov spomenik",
+    "ru": "Вуков споменик",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Габрић": {
+    "cyr": "Габрић",
+    "lat": "Gabrić",
+    "search_key": "gabric",
+    "ru": "Габрич",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Гајдобра": {
+    "cyr": "Гајдобра",
+    "lat": "Gajdobra",
+    "search_key": "gajdobra",
+    "ru": "Гайдобра",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Гиље": {
+    "cyr": "Гиље",
+    "lat": "Gilje",
+    "search_key": "gilje",
+    "ru": "Гилье",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Глибовац": {
+    "cyr": "Глибовац",
+    "lat": "Glibovac",
+    "search_key": "glibovac",
+    "ru": "Глибовац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Глумач": {
+    "cyr": "Глумач",
+    "lat": "Glumač",
+    "search_key": "glumac",
+    "ru": "Глумач",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Годомин": {
+    "cyr": "Годомин",
+    "lat": "Godomin",
+    "search_key": "godomin",
+    "ru": "Годомин",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Голубинци": {
+    "cyr": "Голубинци",
+    "lat": "Golubinci",
+    "search_key": "golubinci",
+    "ru": "Голубинци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Горичани": {
+    "cyr": "Горичани",
+    "lat": "Goričani",
+    "search_key": "goricani",
+    "ru": "Горичани",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Горњане": {
+    "cyr": "Горњане",
+    "lat": "Gornjane",
+    "search_key": "gornjane",
+    "ru": "Горньане",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Горње Зуниче": {
+    "cyr": "Горње Зуниче",
+    "lat": "Gornje Zuniče",
+    "search_key": "gornje zunice",
+    "ru": "Горнье Зуниче",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Горњи Љубеш": {
+    "cyr": "Горњи Љубеш",
+    "lat": "Gornji Ljubeš",
+    "search_key": "gornji ljubes",
+    "ru": "Горньи Льубеш",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Горњи Брег": {
+    "cyr": "Горњи Брег",
+    "lat": "Gornji Breg",
+    "search_key": "gornji breg",
+    "ru": "Горньи Брег",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Град Сталаћ": {
+    "cyr": "Град Сталаћ",
+    "lat": "Grad Stalać",
+    "search_key": "grad stalac",
+    "ru": "Град Сталач",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Градац": {
+    "cyr": "Градац",
+    "lat": "Gradac",
+    "search_key": "gradac",
+    "ru": "Градац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Грамада": {
+    "cyr": "Грамада",
+    "lat": "Gramada",
+    "search_key": "gramada",
+    "ru": "Грамада",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Грејач": {
+    "cyr": "Грејач",
+    "lat": "Grejač",
+    "search_key": "grejac",
+    "ru": "Грейач",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Грошница": {
+    "cyr": "Грошница",
+    "lat": "Grošnica",
+    "search_key": "grosnica",
+    "ru": "Грошница",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Гружа": {
+    "cyr": "Гружа",
+    "lat": "Gruža",
+    "search_key": "gruza",
+    "ru": "Гружа",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Грљан": {
+    "cyr": "Грљан",
+    "lat": "Grljan",
+    "search_key": "grljan",
+    "ru": "Грльан",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Губеревац": {
+    "cyr": "Губеревац",
+    "lat": "Guberevac",
+    "search_key": "guberevac",
+    "ru": "Губеревац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Гугаљ": {
+    "cyr": "Гугаљ",
+    "lat": "Gugalj",
+    "search_key": "gugalj",
+    "ru": "Гугаль",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Дебели Луг": {
+    "cyr": "Дебели Луг",
+    "lat": "Debeli Lug",
+    "search_key": "debeli lug",
+    "ru": "Дебели Луг",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Дебељача": {
+    "cyr": "Дебељача",
+    "lat": "Debeljača",
+    "search_key": "debeljaca",
+    "ru": "Дебельача",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Дедина": {
+    "cyr": "Дедина",
+    "lat": "Dedina",
+    "search_key": "dedina",
+    "ru": "Дедина",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Дивци": {
+    "cyr": "Дивци",
+    "lat": "Divci",
+    "search_key": "divci",
+    "ru": "Дивци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Долине": {
+    "cyr": "Долине",
+    "lat": "Doline",
+    "search_key": "doline",
+    "ru": "Долине",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Дољевац": {
+    "cyr": "Дољевац",
+    "lat": "Doljevac",
+    "search_key": "doljevac",
+    "ru": "Дольевац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Доња Борина": {
+    "cyr": "Доња Борина",
+    "lat": "Donja Borina",
+    "search_key": "donja borina",
+    "ru": "Доньа Борина",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Доње Зуниче": {
+    "cyr": "Доње Зуниче",
+    "lat": "Donje Zuniče",
+    "search_key": "donje zunice",
+    "ru": "Донье Зуниче",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Доњи Љубеш": {
+    "cyr": "Доњи Љубеш",
+    "lat": "Donji Ljubeš",
+    "search_key": "donji ljubes",
+    "ru": "Доньи Льубеш",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Драгачево": {
+    "cyr": "Драгачево",
+    "lat": "Dragačevo",
+    "search_key": "dragacevo",
+    "ru": "Драгачево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Драгобраћа": {
+    "cyr": "Драгобраћа",
+    "lat": "Dragobraća",
+    "search_key": "dragobraca",
+    "ru": "Драгобрача",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Дреновац": {
+    "cyr": "Дреновац",
+    "lat": "Drenovac",
+    "search_key": "drenovac",
+    "ru": "Дреновац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Дреновачки Кик": {
+    "cyr": "Дреновачки Кик",
+    "lat": "Drenovački Kik",
+    "search_key": "drenovacki kik",
+    "ru": "Дреновачки Кик",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Елемир": {
+    "cyr": "Елемир",
+    "lat": "Elemir",
+    "search_key": "elemir",
+    "ru": "Елемир",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Жедник": {
+    "cyr": "Жедник",
+    "lat": "Žednik",
+    "search_key": "zednik",
+    "ru": "Жедник",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Живково": {
+    "cyr": "Живково",
+    "lat": "Živkovo",
+    "search_key": "zivkovo",
+    "ru": "Живково",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Заблаће": {
+    "cyr": "Заблаће",
+    "lat": "Zablaće",
+    "search_key": "zablace",
+    "ru": "Заблаче",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Завод": {
+    "cyr": "Завод",
+    "lat": "Zavod",
+    "search_key": "zavod",
+    "ru": "Завод",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Заграђе": {
+    "cyr": "Заграђе",
+    "lat": "Zagrađe",
+    "search_key": "zagradje",
+    "ru": "Заградже",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Зајечар": {
+    "cyr": "Зајечар",
+    "lat": "Zaječar",
+    "search_key": "zajecar",
+    "ru": "Заечар",
+    "aliases": [
+      "Zajecar",
+      "Zaječar"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Зворник": {
+    "cyr": "Зворник",
+    "lat": "Zvornik",
+    "search_key": "zvornik",
+    "ru": "Зворник",
+    "aliases": [
+      "Zvornik"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Земун": {
+    "cyr": "Земун",
+    "lat": "Zemun",
+    "search_key": "zemun",
+    "ru": "Земун",
+    "aliases": [
+      "Zemun"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Земун Поље": {
+    "cyr": "Земун Поље",
+    "lat": "Zemun Polje",
+    "search_key": "zemun polje",
+    "ru": "Земун Полье",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Злакуса": {
+    "cyr": "Злакуса",
+    "lat": "Zlakusa",
+    "search_key": "zlakusa",
+    "ru": "Злакуса",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Златибор": {
+    "cyr": "Златибор",
+    "lat": "Zlatibor",
+    "search_key": "zlatibor",
+    "ru": "Златибор",
+    "aliases": [
+      "Zlatibor"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Змајево": {
+    "cyr": "Змајево",
+    "lat": "Zmajevo",
+    "search_key": "zmajevo",
+    "ru": "Змайево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Зрењанин": {
+    "cyr": "Зрењанин",
+    "lat": "Zrenjanin",
+    "search_key": "zrenjanin",
+    "ru": "Зренянин",
+    "aliases": [
+      "Zrenjanin"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Зрењанин фабрика": {
+    "cyr": "Зрењанин фабрика",
+    "lat": "Zrenjanin fabrika",
+    "search_key": "zrenjanin fabrika",
+    "ru": "Зреньанин фабрика",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Иверак": {
+    "cyr": "Иверак",
+    "lat": "Iverak",
+    "search_key": "iverak",
+    "ru": "Иверак",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Инђија": {
+    "cyr": "Инђија",
+    "lat": "Inđija",
+    "search_key": "indjija",
+    "ru": "Инджия",
+    "aliases": [
+      "Indjija",
+      "Inđija"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Казновићи": {
+    "cyr": "Казновићи",
+    "lat": "Kaznovići",
+    "search_key": "kaznovici",
+    "ru": "Казновичи",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Каленићи": {
+    "cyr": "Каленићи",
+    "lat": "Kalenići",
+    "search_key": "kalenici",
+    "ru": "Каленичи",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Каравуково": {
+    "cyr": "Каравуково",
+    "lat": "Karavukovo",
+    "search_key": "karavukovo",
+    "ru": "Каравуково",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Карађорђев парк": {
+    "cyr": "Карађорђев парк",
+    "lat": "Karađorđev park",
+    "search_key": "karadjordjev park",
+    "ru": "Караджорджев парк",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Качарево": {
+    "cyr": "Качарево",
+    "lat": "Kačarevo",
+    "search_key": "kacarevo",
+    "ru": "Качарево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Кикинда": {
+    "cyr": "Кикинда",
+    "lat": "Kikinda",
+    "search_key": "kikinda",
+    "ru": "Кикинда",
+    "aliases": [
+      "Kikinda"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Кисач": {
+    "cyr": "Кисач",
+    "lat": "Kisač",
+    "search_key": "kisac",
+    "ru": "Кисач",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Кленак": {
+    "cyr": "Кленак",
+    "lat": "Klenak",
+    "search_key": "klenak",
+    "ru": "Кленак",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Клење": {
+    "cyr": "Клење",
+    "lat": "Klenje",
+    "search_key": "klenje",
+    "ru": "Кленье",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Кнић": {
+    "cyr": "Кнић",
+    "lat": "Knić",
+    "search_key": "knic",
+    "ru": "Книч",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Кобишница": {
+    "cyr": "Кобишница",
+    "lat": "Kobišnica",
+    "search_key": "kobisnica",
+    "ru": "Кобишница",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ковачевац": {
+    "cyr": "Ковачевац",
+    "lat": "Kovačevac",
+    "search_key": "kovacevac",
+    "ru": "Ковачевац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ковачица": {
+    "cyr": "Ковачица",
+    "lat": "Kovačica",
+    "search_key": "kovacica",
+    "ru": "Ковачица",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ковиљача": {
+    "cyr": "Ковиљача",
+    "lat": "Koviljača",
+    "search_key": "koviljaca",
+    "ru": "Ковильача",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Корман": {
+    "cyr": "Корман",
+    "lat": "Korman",
+    "search_key": "korman",
+    "ru": "Корман",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Косјерић": {
+    "cyr": "Косјерић",
+    "lat": "Kosjerić",
+    "search_key": "kosjeric",
+    "ru": "Косйерич",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Кочане": {
+    "cyr": "Кочане",
+    "lat": "Kočane",
+    "search_key": "kocane",
+    "ru": "Кочане",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Кошеви": {
+    "cyr": "Кошеви",
+    "lat": "Koševi",
+    "search_key": "kosevi",
+    "ru": "Кошеви",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Крагујевац": {
+    "cyr": "Крагујевац",
+    "lat": "Kragujevac",
+    "search_key": "kragujevac",
+    "ru": "Крагуевац",
+    "aliases": [
+      "Kragujevac"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Краљево": {
+    "cyr": "Краљево",
+    "lat": "Kraljevo",
+    "search_key": "kraljevo",
+    "ru": "Кралево",
+    "aliases": [
+      "Kraljevo",
+      "Краљево"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Краљевци": {
+    "cyr": "Краљевци",
+    "lat": "Kraljevci",
+    "search_key": "kraljevci",
+    "ru": "Кральевци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Кривељски Мост": {
+    "cyr": "Кривељски Мост",
+    "lat": "Kriveljski Most",
+    "search_key": "kriveljski most",
+    "ru": "Кривельски Мост",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Кривељски Поток": {
+    "cyr": "Кривељски Поток",
+    "lat": "Kriveljski Potok",
+    "search_key": "kriveljski potok",
+    "ru": "Кривельски Поток",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Крушевац": {
+    "cyr": "Крушевац",
+    "lat": "Kruševac",
+    "search_key": "krusevac",
+    "ru": "Крушевац",
+    "aliases": [
+      "Krusevac",
+      "Kruševac"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Кукићи": {
+    "cyr": "Кукићи",
+    "lat": "Kukići",
+    "search_key": "kukici",
+    "ru": "Кукичи",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Кукујевци-Ердевик": {
+    "cyr": "Кукујевци-Ердевик",
+    "lat": "Kukujevci-Erdevik",
+    "search_key": "kukujevci-erdevik",
+    "ru": "Кукуйевци-Ердевик",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Кумане": {
+    "cyr": "Кумане",
+    "lat": "Kumane",
+    "search_key": "kumane",
+    "ru": "Кумане",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Кусадак": {
+    "cyr": "Кусадак",
+    "lat": "Kusadak",
+    "search_key": "kusadak",
+    "ru": "Кусадак",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Књажевац": {
+    "cyr": "Књажевац",
+    "lat": "Knjaževac",
+    "search_key": "knjazevac",
+    "ru": "Княжевац",
+    "aliases": [
+      "Knjazevac",
+      "Knjaževac"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лазаревац": {
+    "cyr": "Лазаревац",
+    "lat": "Lazarevac",
+    "search_key": "lazarevac",
+    "ru": "Лазаревац",
+    "aliases": [
+      "Lazarevac"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ланиште": {
+    "cyr": "Ланиште",
+    "lat": "Lanište",
+    "search_key": "laniste",
+    "ru": "Ланиште",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лапово": {
+    "cyr": "Лапово",
+    "lat": "Lapovo",
+    "search_key": "lapovo",
+    "ru": "Лапово",
+    "aliases": [
+      "Lapovo"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лапово Варош": {
+    "cyr": "Лапово Варош",
+    "lat": "Lapovo Varoš",
+    "search_key": "lapovo varos",
+    "ru": "Лапово Варош",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лапово Ранжирна": {
+    "cyr": "Лапово Ранжирна",
+    "lat": "Lapovo Ranžirna",
+    "search_key": "lapovo ranzirna",
+    "ru": "Лапово Ранжирна",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ластра": {
+    "cyr": "Ластра",
+    "lat": "Lastra",
+    "search_key": "lastra",
+    "ru": "Ластра",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лајковац": {
+    "cyr": "Лајковац",
+    "lat": "Lajkovac",
+    "search_key": "lajkovac",
+    "ru": "Лайковац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лесковац": {
+    "cyr": "Лесковац",
+    "lat": "Leskovac",
+    "search_key": "leskovac",
+    "ru": "Лесковац",
+    "aliases": [
+      "Leskovac"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лесковице": {
+    "cyr": "Лесковице",
+    "lat": "Leskovice",
+    "search_key": "leskovice",
+    "ru": "Лесковице",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лесково": {
+    "cyr": "Лесково",
+    "lat": "Leskovo",
+    "search_key": "leskovo",
+    "ru": "Лесково",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лешница": {
+    "cyr": "Лешница",
+    "lat": "Lešnica",
+    "search_key": "lesnica",
+    "ru": "Лешница",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Липова": {
+    "cyr": "Липова",
+    "lat": "Lipova",
+    "search_key": "lipova",
+    "ru": "Липова",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Липовица": {
+    "cyr": "Липовица",
+    "lat": "Lipovica",
+    "search_key": "lipovica",
+    "ru": "Липовица",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ловћенац-Мали Иђош": {
+    "cyr": "Ловћенац-Мали Иђош",
+    "lat": "Lovćenac-Mali Iđoš",
+    "search_key": "lovcenac-mali idjos",
+    "ru": "Ловченац-Мали Иджош",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лозница": {
+    "cyr": "Лозница",
+    "lat": "Loznica",
+    "search_key": "loznica",
+    "ru": "Лозница",
+    "aliases": [
+      "Loznica"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лозно": {
+    "cyr": "Лозно",
+    "lat": "Lozno",
+    "search_key": "lozno",
+    "ru": "Лозно",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лужане": {
+    "cyr": "Лужане",
+    "lat": "Lužane",
+    "search_key": "luzane",
+    "ru": "Лужане",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лукићево": {
+    "cyr": "Лукићево",
+    "lat": "Lukićevo",
+    "search_key": "lukicevo",
+    "ru": "Лукичево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лучина": {
+    "cyr": "Лучина",
+    "lat": "Lučina",
+    "search_key": "lucina",
+    "ru": "Лучина",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Лучице": {
+    "cyr": "Лучице",
+    "lat": "Lučice",
+    "search_key": "lucice",
+    "ru": "Лучице",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Мала Крсна": {
+    "cyr": "Мала Крсна",
+    "lat": "Mala Krsna",
+    "search_key": "mala krsna",
+    "ru": "Мала Крсна",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Мала Плана": {
+    "cyr": "Мала Плана",
+    "lat": "Mala Plana",
+    "search_key": "mala plana",
+    "ru": "Мала Плана",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Мали Извор": {
+    "cyr": "Мали Извор",
+    "lat": "Mali Izvor",
+    "search_key": "mali izvor",
+    "ru": "Мали Извор",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Малошиште": {
+    "cyr": "Малошиште",
+    "lat": "Malošište",
+    "search_key": "malosiste",
+    "ru": "Малошиште",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Марковац": {
+    "cyr": "Марковац",
+    "lat": "Markovac",
+    "search_key": "markovac",
+    "ru": "Марковац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Мартинци": {
+    "cyr": "Мартинци",
+    "lat": "Martinci",
+    "search_key": "martinci",
+    "ru": "Мартинци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Матарушка Бања": {
+    "cyr": "Матарушка Бања",
+    "lat": "Mataruška Banja",
+    "search_key": "mataruska banja",
+    "ru": "Матарушка Баньа",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Матејевац": {
+    "cyr": "Матејевац",
+    "lat": "Matejevac",
+    "search_key": "matejevac",
+    "ru": "Матейевац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Мајданпек": {
+    "cyr": "Мајданпек",
+    "lat": "Majdanpek",
+    "search_key": "majdanpek",
+    "ru": "Майданпек",
+    "aliases": [
+      "Majdanpek"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Мајур": {
+    "cyr": "Мајур",
+    "lat": "Majur",
+    "search_key": "majur",
+    "ru": "Майур",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Мезграја": {
+    "cyr": "Мезграја",
+    "lat": "Mezgraja",
+    "search_key": "mezgraja",
+    "ru": "Мезграйа",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Меленци": {
+    "cyr": "Меленци",
+    "lat": "Melenci",
+    "search_key": "melenci",
+    "ru": "Меленци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Међурово": {
+    "cyr": "Међурово",
+    "lat": "Međurovo",
+    "search_key": "medjurovo",
+    "ru": "Меджурово",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Милавчићи": {
+    "cyr": "Милавчићи",
+    "lat": "Milavčići",
+    "search_key": "milavcici",
+    "ru": "Милавчичи",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Милатовац": {
+    "cyr": "Милатовац",
+    "lat": "Milatovac",
+    "search_key": "milatovac",
+    "ru": "Милатовац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Милошево": {
+    "cyr": "Милошево",
+    "lat": "Miloševo",
+    "search_key": "milosevo",
+    "ru": "Милошево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Минићево": {
+    "cyr": "Минићево",
+    "lat": "Minićevo",
+    "search_key": "minicevo",
+    "ru": "Миничево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Младеновац": {
+    "cyr": "Младеновац",
+    "lat": "Mladenovac",
+    "search_key": "mladenovac",
+    "ru": "Младеновац",
+    "aliases": [
+      "Mladenovac"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Млађево": {
+    "cyr": "Млађево",
+    "lat": "Mlađevo",
+    "search_key": "mladjevo",
+    "ru": "Младжево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Мрзеница": {
+    "cyr": "Мрзеница",
+    "lat": "Mrzenica",
+    "search_key": "mrzenica",
+    "ru": "Мрзеница",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Мрсаћ": {
+    "cyr": "Мрсаћ",
+    "lat": "Mrsać",
+    "search_key": "mrsac",
+    "ru": "Мрсач",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Мршинци": {
+    "cyr": "Мршинци",
+    "lat": "Mršinci",
+    "search_key": "mrsinci",
+    "ru": "Мршинци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Наумовићево": {
+    "cyr": "Наумовићево",
+    "lat": "Naumovićevo",
+    "search_key": "naumovicevo",
+    "ru": "Наумовичево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Неготин": {
+    "cyr": "Неготин",
+    "lat": "Negotin",
+    "search_key": "negotin",
+    "ru": "Неготин",
+    "aliases": [
+      "Negotin"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Никинци": {
+    "cyr": "Никинци",
+    "lat": "Nikinci",
+    "search_key": "nikinci",
+    "ru": "Никинци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Николинци": {
+    "cyr": "Николинци",
+    "lat": "Nikolinci",
+    "search_key": "nikolinci",
+    "ru": "Николинци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ниш": {
+    "cyr": "Ниш",
+    "lat": "Niš",
+    "search_key": "nis",
+    "ru": "Ниш",
+    "aliases": [
+      "Nis",
+      "Niš"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Нишевац": {
+    "cyr": "Нишевац",
+    "lat": "Niševac",
+    "search_key": "nisevac",
+    "ru": "Нишевац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Нова Пазова": {
+    "cyr": "Нова Пазова",
+    "lat": "Nova Pazova",
+    "search_key": "nova pazova",
+    "ru": "Нова-Пазова",
+    "aliases": [
+      "Nova Pazova"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Нови Бечеј": {
+    "cyr": "Нови Бечеј",
+    "lat": "Novi Bečej",
+    "search_key": "novi becej",
+    "ru": "Нови Бечей",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Нови Сад (Ранжирна)": {
+    "cyr": "Нови Сад (Ранжирна)",
+    "lat": "Novi Sad (Ranžirna)",
+    "search_key": "novi sad (ranzirna)",
+    "ru": "Нови-Сад (Ранжирна)",
+    "aliases": [
+      "Нови Сад",
+      "Novi Sad",
+      "Ранжирна",
+      "Ranžirna"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ново Село": {
+    "cyr": "Ново Село",
+    "lat": "Novo Selo",
+    "search_key": "novo selo",
+    "ru": "Ново Село",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Нозрина": {
+    "cyr": "Нозрина",
+    "lat": "Nozrina",
+    "search_key": "nozrina",
+    "ru": "Нозрина",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Овча": {
+    "cyr": "Овча",
+    "lat": "Ovča",
+    "search_key": "ovca",
+    "ru": "Овча",
+    "aliases": [
+      "Ovca",
+      "Ovča"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Овчар Бања": {
+    "cyr": "Овчар Бања",
+    "lat": "Ovčar Banja",
+    "search_key": "ovcar banja",
+    "ru": "Овчар Баньа",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Орловат стајалиште": {
+    "cyr": "Орловат стајалиште",
+    "lat": "Orlovat stajalište",
+    "search_key": "orlovat stajaliste",
+    "ru": "Орловат стайалиште",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ором": {
+    "cyr": "Ором",
+    "lat": "Orom",
+    "search_key": "orom",
+    "ru": "Ором",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Остојићево": {
+    "cyr": "Остојићево",
+    "lat": "Ostojićevo",
+    "search_key": "ostojicevo",
+    "ru": "Остойичево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Отањ": {
+    "cyr": "Отањ",
+    "lat": "Otanj",
+    "search_key": "otanj",
+    "ru": "Отань",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Оџаци": {
+    "cyr": "Оџаци",
+    "lat": "Odžaci",
+    "search_key": "odzaci",
+    "ru": "Оджаци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Оџаци Калварија": {
+    "cyr": "Оџаци Калварија",
+    "lat": "Odžaci Kalvarija",
+    "search_key": "odzaci kalvarija",
+    "ru": "Оджаци Калварийа",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Падеј": {
+    "cyr": "Падеј",
+    "lat": "Padej",
+    "search_key": "padej",
+    "ru": "Падей",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Паланка": {
+    "cyr": "Паланка",
+    "lat": "Palanka",
+    "search_key": "palanka",
+    "ru": "Паланка",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Палилула": {
+    "cyr": "Палилула",
+    "lat": "Palilula",
+    "search_key": "palilula",
+    "ru": "Палилула",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Пантелеј": {
+    "cyr": "Пантелеј",
+    "lat": "Pantelej",
+    "search_key": "pantelej",
+    "ru": "Пантелей",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Панчевачки мост": {
+    "cyr": "Панчевачки мост",
+    "lat": "Pančevački most",
+    "search_key": "pancevacki most",
+    "ru": "Панчевачки мост",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Панчево Варош": {
+    "cyr": "Панчево Варош",
+    "lat": "Pančevo Varoš",
+    "search_key": "pancevo varos",
+    "ru": "Панчево Варош",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Панчево Војловица": {
+    "cyr": "Панчево Војловица",
+    "lat": "Pančevo Vojlovica",
+    "search_key": "pancevo vojlovica",
+    "ru": "Панчево Войловица",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Панчево Главна": {
+    "cyr": "Панчево Главна",
+    "lat": "Pančevo Glavna",
+    "search_key": "pancevo glavna",
+    "ru": "Панчево Главная",
+    "aliases": [
+      "Панчево",
+      "Pancevo",
+      "Pančevo"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Панчево Стрелиште": {
+    "cyr": "Панчево Стрелиште",
+    "lat": "Pančevo Strelište",
+    "search_key": "pancevo streliste",
+    "ru": "Панчево Стрелиште",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Параге": {
+    "cyr": "Параге",
+    "lat": "Parage",
+    "search_key": "parage",
+    "ru": "Параге",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Параћин": {
+    "cyr": "Параћин",
+    "lat": "Paraćin",
+    "search_key": "paracin",
+    "ru": "Парачин",
+    "aliases": [
+      "Paracin",
+      "Paraćin"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Петроварадин": {
+    "cyr": "Петроварадин",
+    "lat": "Petrovaradin",
+    "search_key": "petrovaradin",
+    "ru": "Петроварадин (Нови-Сад)",
+    "aliases": [
+      "Нови Сад",
+      "Novi Sad",
+      "Нови-Сад",
+      "Petrovaradin"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Петровац-Гложан": {
+    "cyr": "Петровац-Гложан",
+    "lat": "Petrovac-Gložan",
+    "search_key": "petrovac-glozan",
+    "ru": "Петровац-Гложан",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Печењевце": {
+    "cyr": "Печењевце",
+    "lat": "Pečenjevce",
+    "search_key": "pecenjevce",
+    "ru": "Печеньевце",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Пискања": {
+    "cyr": "Пискања",
+    "lat": "Piskanja",
+    "search_key": "piskanja",
+    "ru": "Писканьа",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Платичево": {
+    "cyr": "Платичево",
+    "lat": "Platičevo",
+    "search_key": "platicevo",
+    "ru": "Платичево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Подвис": {
+    "cyr": "Подвис",
+    "lat": "Podvis",
+    "search_key": "podvis",
+    "ru": "Подвис",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Подунавци": {
+    "cyr": "Подунавци",
+    "lat": "Podunavci",
+    "search_key": "podunavci",
+    "ru": "Подунавци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Пожаревац": {
+    "cyr": "Пожаревац",
+    "lat": "Požarevac",
+    "search_key": "pozarevac",
+    "ru": "Пожаревац",
+    "aliases": [
+      "Pozarevac",
+      "Požarevac"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Пожега": {
+    "cyr": "Пожега",
+    "lat": "Požega",
+    "search_key": "pozega",
+    "ru": "Пожега",
+    "aliases": [
+      "Pozega",
+      "Požega"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Полумир": {
+    "cyr": "Полумир",
+    "lat": "Polumir",
+    "search_key": "polumir",
+    "ru": "Полумир",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Почековина": {
+    "cyr": "Почековина",
+    "lat": "Počekovina",
+    "search_key": "pocekovina",
+    "ru": "Почековина",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Пољице": {
+    "cyr": "Пољице",
+    "lat": "Poljice",
+    "search_key": "poljice",
+    "ru": "Польице",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Прахово": {
+    "cyr": "Прахово",
+    "lat": "Prahovo",
+    "search_key": "prahovo",
+    "ru": "Прахово",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Прахово Пристаниште": {
+    "cyr": "Прахово Пристаниште",
+    "lat": "Prahovo Pristanište",
+    "search_key": "prahovo pristaniste",
+    "ru": "Прахово",
+    "aliases": [
+      "Prahovo"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Прибој": {
+    "cyr": "Прибој",
+    "lat": "Priboj",
+    "search_key": "priboj",
+    "ru": "Прибой",
+    "aliases": [
+      "Priboj"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Прибојска Бања": {
+    "cyr": "Прибојска Бања",
+    "lat": "Pribojska Banja",
+    "search_key": "pribojska banja",
+    "ru": "Прибойска Баньа",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Пригревица": {
+    "cyr": "Пригревица",
+    "lat": "Prigrevica",
+    "search_key": "prigrevica",
+    "ru": "Пригревица",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Пријевор": {
+    "cyr": "Пријевор",
+    "lat": "Prijevor",
+    "search_key": "prijevor",
+    "ru": "Прийевор",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Пријепоље": {
+    "cyr": "Пријепоље",
+    "lat": "Prijepolje",
+    "search_key": "prijepolje",
+    "ru": "Приеполе (город)",
+    "aliases": [
+      "Prijepolje"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Пријепоље Теретна": {
+    "cyr": "Пријепоље Теретна",
+    "lat": "Prijepolje Teretna",
+    "search_key": "prijepolje teretna",
+    "ru": "Приеполе",
+    "aliases": [
+      "Prijepolje",
+      "Пријепоље"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Прогорелица": {
+    "cyr": "Прогорелица",
+    "lat": "Progorelica",
+    "search_key": "progorelica",
+    "ru": "Прогорелица",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Прњавор Мачвански": {
+    "cyr": "Прњавор Мачвански",
+    "lat": "Prnjavor Mačvanski",
+    "search_key": "prnjavor macvanski",
+    "ru": "Прньавор Мачвански",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Пуковац": {
+    "cyr": "Пуковац",
+    "lat": "Pukovac",
+    "search_key": "pukovac",
+    "ru": "Пуковац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Пусто Поље": {
+    "cyr": "Пусто Поље",
+    "lat": "Pusto Polje",
+    "search_key": "pusto polje",
+    "ru": "Пусто Полье",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Путинци": {
+    "cyr": "Путинци",
+    "lat": "Putinci",
+    "search_key": "putinci",
+    "ru": "Путинци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Рабровац": {
+    "cyr": "Рабровац",
+    "lat": "Rabrovac",
+    "search_key": "rabrovac",
+    "ru": "Рабровац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Радинац": {
+    "cyr": "Радинац",
+    "lat": "Radinac",
+    "search_key": "radinac",
+    "ru": "Радинац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ражана": {
+    "cyr": "Ражана",
+    "lat": "Ražana",
+    "search_key": "razana",
+    "ru": "Ражана",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Раковица": {
+    "cyr": "Раковица",
+    "lat": "Rakovica",
+    "search_key": "rakovica",
+    "ru": "Раковица",
+    "aliases": [
+      "Rakovica"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Расна": {
+    "cyr": "Расна",
+    "lat": "Rasna",
+    "search_key": "rasna",
+    "ru": "Расна",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ратаре": {
+    "cyr": "Ратаре",
+    "lat": "Ratare",
+    "search_key": "ratare",
+    "ru": "Ратаре",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ратина": {
+    "cyr": "Ратина",
+    "lat": "Ratina",
+    "search_key": "ratina",
+    "ru": "Ратина",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ратково": {
+    "cyr": "Ратково",
+    "lat": "Ratkovo",
+    "search_key": "ratkovo",
+    "ru": "Ратково",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Рашка": {
+    "cyr": "Рашка",
+    "lat": "Raška",
+    "search_key": "raska",
+    "ru": "Рашка",
+    "aliases": [
+      "Raska",
+      "Raška"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Рајац": {
+    "cyr": "Рајац",
+    "lat": "Rajac",
+    "search_key": "rajac",
+    "ru": "Райац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Раља": {
+    "cyr": "Раља",
+    "lat": "Ralja",
+    "search_key": "ralja",
+    "ru": "Ральа",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Рвати": {
+    "cyr": "Рвати",
+    "lat": "Rvati",
+    "search_key": "rvati",
+    "ru": "Рвати",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Рготина": {
+    "cyr": "Рготина",
+    "lat": "Rgotina",
+    "search_key": "rgotina",
+    "ru": "Рготина",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ргоште": {
+    "cyr": "Ргоште",
+    "lat": "Rgošte",
+    "search_key": "rgoste",
+    "ru": "Ргоште",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ресник": {
+    "cyr": "Ресник",
+    "lat": "Resnik",
+    "search_key": "resnik",
+    "ru": "Ресник",
+    "aliases": [
+      "Resnik"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ресник Крагујевачки": {
+    "cyr": "Ресник Крагујевачки",
+    "lat": "Resnik Kragujevački",
+    "search_key": "resnik kragujevacki",
+    "ru": "Ресник Крагуйевачки",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Рибница Златиборска": {
+    "cyr": "Рибница Златиборска",
+    "lat": "Ribnica Zlatiborska",
+    "search_key": "ribnica zlatiborska",
+    "ru": "Рибница Златиборска",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Рипањ": {
+    "cyr": "Рипањ",
+    "lat": "Ripanj",
+    "search_key": "ripanj",
+    "ru": "Рипань",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ристановића Поље": {
+    "cyr": "Ристановића Поље",
+    "lat": "Ristanovića Polje",
+    "search_key": "ristanovica polje",
+    "ru": "Ристановича Полье",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Рогљево": {
+    "cyr": "Рогљево",
+    "lat": "Rogljevo",
+    "search_key": "rogljevo",
+    "ru": "Рогльево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Рудница": {
+    "cyr": "Рудница",
+    "lat": "Rudnica",
+    "search_key": "rudnica",
+    "ru": "Рудница",
+    "aliases": [
+      "Rudnica"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Рума": {
+    "cyr": "Рума",
+    "lat": "Ruma",
+    "search_key": "ruma",
+    "ru": "Рума",
+    "aliases": [
+      "Ruma"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Самаила": {
+    "cyr": "Самаила",
+    "lat": "Samaila",
+    "search_key": "samaila",
+    "ru": "Самаила",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Самари": {
+    "cyr": "Самари",
+    "lat": "Samari",
+    "search_key": "samari",
+    "ru": "Самари",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Светозар Милетић": {
+    "cyr": "Светозар Милетић",
+    "lat": "Svetozar Miletić",
+    "search_key": "svetozar miletic",
+    "ru": "Светозар Милетич",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Сврљиг": {
+    "cyr": "Сврљиг",
+    "lat": "Svrljig",
+    "search_key": "svrljig",
+    "ru": "Сврльиг",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Сврљишки Миљковац": {
+    "cyr": "Сврљишки Миљковац",
+    "lat": "Svrljiški Miljkovac",
+    "search_key": "svrljiski miljkovac",
+    "ru": "Сврльишки Мильковац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Севојно": {
+    "cyr": "Севојно",
+    "lat": "Sevojno",
+    "search_key": "sevojno",
+    "ru": "Севойно",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Селачка Река": {
+    "cyr": "Селачка Река",
+    "lat": "Selačka Reka",
+    "search_key": "selacka reka",
+    "ru": "Селачка Река",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Сента": {
+    "cyr": "Сента",
+    "lat": "Senta",
+    "search_key": "senta",
+    "ru": "Сента",
+    "aliases": [
+      "Senta"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Сикирица-Ратари": {
+    "cyr": "Сикирица-Ратари",
+    "lat": "Sikirica-Ratari",
+    "search_key": "sikirica-ratari",
+    "ru": "Сикирица-Ратари",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Сирча": {
+    "cyr": "Сирча",
+    "lat": "Sirča",
+    "search_key": "sirca",
+    "ru": "Сирча",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Словац": {
+    "cyr": "Словац",
+    "lat": "Slovac",
+    "search_key": "slovac",
+    "ru": "Словац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Смедерево": {
+    "cyr": "Смедерево",
+    "lat": "Smederevo",
+    "search_key": "smederevo",
+    "ru": "Смедерево",
+    "aliases": [
+      "Smederevo"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Сомбор": {
+    "cyr": "Сомбор",
+    "lat": "Sombor",
+    "search_key": "sombor",
+    "ru": "Сомбор",
+    "aliases": [
+      "Sombor"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Сонта": {
+    "cyr": "Сонта",
+    "lat": "Sonta",
+    "search_key": "sonta",
+    "ru": "Сонта",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Сопот Космајски": {
+    "cyr": "Сопот Космајски",
+    "lat": "Sopot Kosmajski",
+    "search_key": "sopot kosmajski",
+    "ru": "Сопот Космайски",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Сремска Митровица": {
+    "cyr": "Сремска Митровица",
+    "lat": "Sremska Mitrovica",
+    "search_key": "sremska mitrovica",
+    "ru": "Сремска-Митровица",
+    "aliases": [
+      "S.Mitrovica",
+      "Sremska Mitrovica",
+      "Митровица"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Сремски Карловци": {
+    "cyr": "Сремски Карловци",
+    "lat": "Sremski Karlovci",
+    "search_key": "sremski karlovci",
+    "ru": "Сремски-Карловци",
+    "aliases": [
+      "Sremski Karlovci",
+      "Карловци"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Сталаћ": {
+    "cyr": "Сталаћ",
+    "lat": "Stalać",
+    "search_key": "stalac",
+    "ru": "Сталач",
+    "aliases": [
+      "Stalac",
+      "Stalać"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Стапари": {
+    "cyr": "Стапари",
+    "lat": "Stapari",
+    "search_key": "stapari",
+    "ru": "Стапари",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Стара Пазова": {
+    "cyr": "Стара Пазова",
+    "lat": "Stara Pazova",
+    "search_key": "stara pazova",
+    "ru": "Стара-Пазова",
+    "aliases": [
+      "Stara Pazova"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Старо Село": {
+    "cyr": "Старо Село",
+    "lat": "Staro Selo",
+    "search_key": "staro selo",
+    "ru": "Старо Село",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Старо Трубарево": {
+    "cyr": "Старо Трубарево",
+    "lat": "Staro Trubarevo",
+    "search_key": "staro trubarevo",
+    "ru": "Старо Трубарево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Степановићево": {
+    "cyr": "Степановићево",
+    "lat": "Stepanovićevo",
+    "search_key": "stepanovicevo",
+    "ru": "Степановичево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Стопања": {
+    "cyr": "Стопања",
+    "lat": "Stopanja",
+    "search_key": "stopanja",
+    "ru": "Стопаньа",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Суботица": {
+    "cyr": "Суботица",
+    "lat": "Subotica",
+    "search_key": "subotica",
+    "ru": "Суботица",
+    "aliases": [
+      "Subotica"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Суботица предграђе": {
+    "cyr": "Суботица предграђе",
+    "lat": "Subotica predgrađe",
+    "search_key": "subotica predgradje",
+    "ru": "Суботица предградже",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Суповачки мост": {
+    "cyr": "Суповачки мост",
+    "lat": "Supovački most",
+    "search_key": "supovacki most",
+    "ru": "Суповачки мост",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Сушица": {
+    "cyr": "Сушица",
+    "lat": "Sušica",
+    "search_key": "susica",
+    "ru": "Сушица",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "ТПС Нови Сад": {
+    "cyr": "ТПС Нови Сад",
+    "lat": "TPS Novi Sad",
+    "search_key": "tps novi sad",
+    "ru": "Нови-Сад (ТПС)",
+    "aliases": [
+      "Нови Сад",
+      "Novi Sad",
+      "Нови-Сад",
+      "NS",
+      "ТПС"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Табаковац": {
+    "cyr": "Табаковац",
+    "lat": "Tabakovac",
+    "search_key": "tabakovac",
+    "ru": "Табаковац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Табаковачка Река": {
+    "cyr": "Табаковачка Река",
+    "lat": "Tabakovačka Reka",
+    "search_key": "tabakovacka reka",
+    "ru": "Табаковачка Река",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Таванкут": {
+    "cyr": "Таванкут",
+    "lat": "Tavankut",
+    "search_key": "tavankut",
+    "ru": "Таванкут",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Тамнич": {
+    "cyr": "Тамнич",
+    "lat": "Tamnič",
+    "search_key": "tamnic",
+    "ru": "Тамнич",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Тешица": {
+    "cyr": "Тешица",
+    "lat": "Tešica",
+    "search_key": "tesica",
+    "ru": "Тешица",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Тимок": {
+    "cyr": "Тимок",
+    "lat": "Timok",
+    "search_key": "timok",
+    "ru": "Тимок",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Томашевац": {
+    "cyr": "Томашевац",
+    "lat": "Tomaševac",
+    "search_key": "tomasevac",
+    "ru": "Томашевац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Томинац": {
+    "cyr": "Томинац",
+    "lat": "Tominac",
+    "search_key": "tominac",
+    "ru": "Томинац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Томића Брдо": {
+    "cyr": "Томића Брдо",
+    "lat": "Tomića Brdo",
+    "search_key": "tomica brdo",
+    "ru": "Томича Брдо",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Тошин бунар": {
+    "cyr": "Тошин бунар",
+    "lat": "Tošin bunar",
+    "search_key": "tosin bunar",
+    "ru": "Тошин Бунар",
+    "aliases": [
+      "Tosin bunar"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Трбушани": {
+    "cyr": "Трбушани",
+    "lat": "Trbušani",
+    "search_key": "trbusani",
+    "ru": "Трбушани",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Трипкова": {
+    "cyr": "Трипкова",
+    "lat": "Tripkova",
+    "search_key": "tripkova",
+    "ru": "Трипкова",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Трнавац": {
+    "cyr": "Трнавац",
+    "lat": "Trnavac",
+    "search_key": "trnavac",
+    "ru": "Трнавац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Трстеник": {
+    "cyr": "Трстеник",
+    "lat": "Trstenik",
+    "search_key": "trstenik",
+    "ru": "Трстеник",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Трупале": {
+    "cyr": "Трупале",
+    "lat": "Trupale",
+    "search_key": "trupale",
+    "ru": "Трупале",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Трњани": {
+    "cyr": "Трњани",
+    "lat": "Trnjani",
+    "search_key": "trnjani",
+    "ru": "Трньани",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Тубићи": {
+    "cyr": "Тубићи",
+    "lat": "Tubići",
+    "search_key": "tubici",
+    "ru": "Тубичи",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ужице": {
+    "cyr": "Ужице",
+    "lat": "Užice",
+    "search_key": "uzice",
+    "ru": "Ужице",
+    "aliases": [
+      "Uzice",
+      "Užice"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Ужице Теретна": {
+    "cyr": "Ужице Теретна",
+    "lat": "Užice Teretna",
+    "search_key": "uzice teretna",
+    "ru": "Ужице Теретна",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Уздин": {
+    "cyr": "Уздин",
+    "lat": "Uzdin",
+    "search_key": "uzdin",
+    "ru": "Уздин",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Узићи": {
+    "cyr": "Узићи",
+    "lat": "Uzići",
+    "search_key": "uzici",
+    "ru": "Узичи",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Ушће": {
+    "cyr": "Ушће",
+    "lat": "Ušće",
+    "search_key": "usce",
+    "ru": "Ушче",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Уљма": {
+    "cyr": "Уљма",
+    "lat": "Uljma",
+    "search_key": "uljma",
+    "ru": "Ульма",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Футог": {
+    "cyr": "Футог",
+    "lat": "Futog",
+    "search_key": "futog",
+    "ru": "Футог",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Хаџићево": {
+    "cyr": "Хаџићево",
+    "lat": "Hadžićevo",
+    "search_key": "hadzicevo",
+    "ru": "Хаджичево",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Церово": {
+    "cyr": "Церово",
+    "lat": "Cerovo",
+    "search_key": "cerovo",
+    "ru": "Церово",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Церово-Ражањ": {
+    "cyr": "Церово-Ражањ",
+    "lat": "Cerovo-Ražanj",
+    "search_key": "cerovo-razanj",
+    "ru": "Церово-Ражань",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Црвени Крст": {
+    "cyr": "Црвени Крст",
+    "lat": "Crveni Krst",
+    "search_key": "crveni krst",
+    "ru": "Црвени Крст",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Црепаја": {
+    "cyr": "Црепаја",
+    "lat": "Crepaja",
+    "search_key": "crepaja",
+    "ru": "Црепайа",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Црномасница": {
+    "cyr": "Црномасница",
+    "lat": "Crnomasnica",
+    "search_key": "crnomasnica",
+    "ru": "Црномасница",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Чапљинац": {
+    "cyr": "Чапљинац",
+    "lat": "Čapljinac",
+    "search_key": "capljinac",
+    "ru": "Чапльинац",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Чачак": {
+    "cyr": "Чачак",
+    "lat": "Čačak",
+    "search_key": "cacak",
+    "ru": "Чачак",
+    "aliases": [
+      "Cacak",
+      "Čačak"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Читлук": {
+    "cyr": "Читлук",
+    "lat": "Čitluk",
+    "search_key": "citluk",
+    "ru": "Читлук",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Чока": {
+    "cyr": "Чока",
+    "lat": "Čoka",
+    "search_key": "coka",
+    "ru": "Чока",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Чокоњар": {
+    "cyr": "Чокоњар",
+    "lat": "Čokonjar",
+    "search_key": "cokonjar",
+    "ru": "Чоконьар",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Шабац": {
+    "cyr": "Шабац",
+    "lat": "Šabac",
+    "search_key": "sabac",
+    "ru": "Шабац",
+    "aliases": [
+      "Sabac",
+      "Šabac"
+    ],
+    "popular": false,
+    "country": "RS"
+  },
+  "Шебешић": {
+    "cyr": "Шебешић",
+    "lat": "Šebešić",
+    "search_key": "sebesic",
+    "ru": "Шебешич",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Шид": {
+    "cyr": "Шид",
+    "lat": "Šid",
+    "search_key": "sid",
+    "ru": "Шид",
+    "aliases": [
+      "Sid",
+      "Šid"
+    ],
+    "popular": true,
+    "country": "RS"
+  },
+  "Штрпци": {
+    "cyr": "Штрпци",
+    "lat": "Štrpci",
+    "search_key": "strpci",
+    "ru": "Штрпци",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Шумарице": {
+    "cyr": "Шумарице",
+    "lat": "Šumarice",
+    "search_key": "sumarice",
+    "ru": "Шумарице",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  },
+  "Шушулајка": {
+    "cyr": "Шушулајка",
+    "lat": "Šušulajka",
+    "search_key": "susulajka",
+    "ru": "Шушулайка",
+    "aliases": [],
+    "popular": false,
+    "country": "RS"
+  }
+}

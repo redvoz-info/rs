@@ -1,0 +1,640 @@
+{
+  "skipped": false,
+  "file": "Majdanpek - Zaječar.pdf",
+  "slug": "majdanpek_zajecar",
+  "pages": 1,
+  "layout": "butterfly",
+  "logical_tables": 1,
+  "parsed_at": "2026-12-13T22:49:47",
+  "typo_fixes": [],
+  "trains": [
+    {
+      "number": "2761",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Majdanpek",
+          "arr": "09:30",
+          "dep": "09:30",
+          "time": "09:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Debeli Lug",
+          "arr": "09:34",
+          "dep": "09:34",
+          "time": "09:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovo",
+          "arr": "09:51",
+          "dep": "09:51",
+          "time": "09:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Jasikovo",
+          "arr": "09:58",
+          "dep": "09:58",
+          "time": "09:58",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlaole selo",
+          "arr": "10:04",
+          "dep": "10:04",
+          "time": "10:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlaole",
+          "arr": "10:09",
+          "dep": "10:09",
+          "time": "10:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornjane",
+          "arr": "10:16",
+          "dep": "10:16",
+          "time": "10:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Šušulajka",
+          "arr": "10:19",
+          "dep": "10:19",
+          "time": "10:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Cerovo",
+          "arr": "10:30",
+          "dep": "10:30",
+          "time": "10:30",
+          "day_offset": 0
+        },
+        {
+          "station": "Kriveljski Most",
+          "arr": "10:34",
+          "dep": "10:34",
+          "time": "10:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Kriveljski Potok",
+          "arr": "10:41",
+          "dep": "10:41",
+          "time": "10:41",
+          "day_offset": 0
+        },
+        {
+          "station": "Brezonik",
+          "arr": "10:52",
+          "dep": "10:52",
+          "time": "10:52",
+          "day_offset": 0
+        },
+        {
+          "station": "Bor",
+          "arr": "11:05",
+          "dep": "11:05",
+          "time": "11:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Bor teretna",
+          "arr": "11:11",
+          "dep": "11:11",
+          "time": "11:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Zagrađe",
+          "arr": "11:44",
+          "dep": "11:44",
+          "time": "11:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Rgotina",
+          "arr": "11:56",
+          "dep": "11:56",
+          "time": "11:56",
+          "day_offset": 0
+        },
+        {
+          "station": "Vražogrnac",
+          "arr": "12:13",
+          "dep": "12:13",
+          "time": "12:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Zaječar",
+          "arr": "12:23",
+          "dep": "12:23",
+          "time": "12:23",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2763",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Majdanpek",
+          "arr": "17:50",
+          "dep": "17:50",
+          "time": "17:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Debeli Lug",
+          "arr": "17:54",
+          "dep": "17:54",
+          "time": "17:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovo",
+          "arr": "18:11",
+          "dep": "18:11",
+          "time": "18:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Jasikovo",
+          "arr": "18:18",
+          "dep": "18:18",
+          "time": "18:18",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlaole selo",
+          "arr": "18:24",
+          "dep": "18:24",
+          "time": "18:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlaole",
+          "arr": "18:29",
+          "dep": "18:29",
+          "time": "18:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornjane",
+          "arr": "18:36",
+          "dep": "18:36",
+          "time": "18:36",
+          "day_offset": 0
+        },
+        {
+          "station": "Šušulajka",
+          "arr": "18:39",
+          "dep": "18:39",
+          "time": "18:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Cerovo",
+          "arr": "18:50",
+          "dep": "18:50",
+          "time": "18:50",
+          "day_offset": 0
+        },
+        {
+          "station": "Kriveljski Most",
+          "arr": "18:54",
+          "dep": "18:54",
+          "time": "18:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Kriveljski Potok",
+          "arr": "19:01",
+          "dep": "19:01",
+          "time": "19:01",
+          "day_offset": 0
+        },
+        {
+          "station": "Brezonik",
+          "arr": "19:12",
+          "dep": "19:12",
+          "time": "19:12",
+          "day_offset": 0
+        },
+        {
+          "station": "Bor",
+          "arr": "19:25",
+          "dep": "19:25",
+          "time": "19:25",
+          "day_offset": 0
+        },
+        {
+          "station": "Bor teretna",
+          "arr": "19:31",
+          "dep": "19:31",
+          "time": "19:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Zagrađe",
+          "arr": "20:04",
+          "dep": "20:04",
+          "time": "20:04",
+          "day_offset": 0
+        },
+        {
+          "station": "Rgotina",
+          "arr": "20:16",
+          "dep": "20:16",
+          "time": "20:16",
+          "day_offset": 0
+        },
+        {
+          "station": "Vražogrnac",
+          "arr": "20:33",
+          "dep": "20:33",
+          "time": "20:33",
+          "day_offset": 0
+        },
+        {
+          "station": "Zaječar",
+          "arr": "20:43",
+          "dep": "20:43",
+          "time": "20:43",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "down"
+    },
+    {
+      "number": "2760",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zaječar",
+          "arr": "06:20",
+          "dep": "06:20",
+          "time": "06:20",
+          "day_offset": 0
+        },
+        {
+          "station": "Vražogrnac",
+          "arr": "06:31",
+          "dep": "06:31",
+          "time": "06:31",
+          "day_offset": 0
+        },
+        {
+          "station": "Rgotina",
+          "arr": "06:47",
+          "dep": "06:47",
+          "time": "06:47",
+          "day_offset": 0
+        },
+        {
+          "station": "Zagrađe",
+          "arr": "06:59",
+          "dep": "06:59",
+          "time": "06:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Bor teretna",
+          "arr": "07:32",
+          "dep": "07:32",
+          "time": "07:32",
+          "day_offset": 0
+        },
+        {
+          "station": "Bor",
+          "arr": "07:39",
+          "dep": "07:39",
+          "time": "07:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Brezonik",
+          "arr": "07:51",
+          "dep": "07:51",
+          "time": "07:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Kriveljski Potok",
+          "arr": "08:02",
+          "dep": "08:02",
+          "time": "08:02",
+          "day_offset": 0
+        },
+        {
+          "station": "Kriveljski Most",
+          "arr": "08:09",
+          "dep": "08:09",
+          "time": "08:09",
+          "day_offset": 0
+        },
+        {
+          "station": "Cerovo",
+          "arr": "08:14",
+          "dep": "08:14",
+          "time": "08:14",
+          "day_offset": 0
+        },
+        {
+          "station": "Šušulajka",
+          "arr": "08:24",
+          "dep": "08:24",
+          "time": "08:24",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornjane",
+          "arr": "08:28",
+          "dep": "08:28",
+          "time": "08:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlaole",
+          "arr": "08:34",
+          "dep": "08:34",
+          "time": "08:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlaole selo",
+          "arr": "08:39",
+          "dep": "08:39",
+          "time": "08:39",
+          "day_offset": 0
+        },
+        {
+          "station": "Jasikovo",
+          "arr": "08:45",
+          "dep": "08:45",
+          "time": "08:45",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovo",
+          "arr": "08:53",
+          "dep": "08:53",
+          "time": "08:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Debeli Lug",
+          "arr": "09:08",
+          "dep": "09:08",
+          "time": "09:08",
+          "day_offset": 0
+        },
+        {
+          "station": "Majdanpek",
+          "arr": "09:15",
+          "dep": "09:15",
+          "time": "09:15",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    },
+    {
+      "number": "2762",
+      "type": "Re",
+      "brand": null,
+      "classes": [
+        "2"
+      ],
+      "reservation": null,
+      "days": "daily",
+      "calendar": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "exclude_holidays": false,
+        "exclude_holiday_eve": false,
+        "active_ranges": [],
+        "suspended": false,
+        "note": ""
+      },
+      "notes": [],
+      "stops": [
+        {
+          "station": "Zaječar",
+          "arr": "14:40",
+          "dep": "14:40",
+          "time": "14:40",
+          "day_offset": 0
+        },
+        {
+          "station": "Vražogrnac",
+          "arr": "14:51",
+          "dep": "14:51",
+          "time": "14:51",
+          "day_offset": 0
+        },
+        {
+          "station": "Rgotina",
+          "arr": "15:07",
+          "dep": "15:07",
+          "time": "15:07",
+          "day_offset": 0
+        },
+        {
+          "station": "Zagrađe",
+          "arr": "15:19",
+          "dep": "15:19",
+          "time": "15:19",
+          "day_offset": 0
+        },
+        {
+          "station": "Bor teretna",
+          "arr": "15:53",
+          "dep": "15:53",
+          "time": "15:53",
+          "day_offset": 0
+        },
+        {
+          "station": "Bor",
+          "arr": "15:59",
+          "dep": "15:59",
+          "time": "15:59",
+          "day_offset": 0
+        },
+        {
+          "station": "Brezonik",
+          "arr": "16:11",
+          "dep": "16:11",
+          "time": "16:11",
+          "day_offset": 0
+        },
+        {
+          "station": "Kriveljski Potok",
+          "arr": "16:22",
+          "dep": "16:22",
+          "time": "16:22",
+          "day_offset": 0
+        },
+        {
+          "station": "Kriveljski Most",
+          "arr": "16:29",
+          "dep": "16:29",
+          "time": "16:29",
+          "day_offset": 0
+        },
+        {
+          "station": "Cerovo",
+          "arr": "16:34",
+          "dep": "16:34",
+          "time": "16:34",
+          "day_offset": 0
+        },
+        {
+          "station": "Šušulajka",
+          "arr": "16:44",
+          "dep": "16:44",
+          "time": "16:44",
+          "day_offset": 0
+        },
+        {
+          "station": "Gornjane",
+          "arr": "16:48",
+          "dep": "16:48",
+          "time": "16:48",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlaole",
+          "arr": "16:54",
+          "dep": "16:54",
+          "time": "16:54",
+          "day_offset": 0
+        },
+        {
+          "station": "Vlaole selo",
+          "arr": "17:00",
+          "dep": "17:00",
+          "time": "17:00",
+          "day_offset": 0
+        },
+        {
+          "station": "Jasikovo",
+          "arr": "17:05",
+          "dep": "17:05",
+          "time": "17:05",
+          "day_offset": 0
+        },
+        {
+          "station": "Leskovo",
+          "arr": "17:13",
+          "dep": "17:13",
+          "time": "17:13",
+          "day_offset": 0
+        },
+        {
+          "station": "Debeli Lug",
+          "arr": "17:28",
+          "dep": "17:28",
+          "time": "17:28",
+          "day_offset": 0
+        },
+        {
+          "station": "Majdanpek",
+          "arr": "17:35",
+          "dep": "17:35",
+          "time": "17:35",
+          "day_offset": 0
+        }
+      ],
+      "source_table": 1,
+      "direction": "up"
+    }
+  ]
+}
