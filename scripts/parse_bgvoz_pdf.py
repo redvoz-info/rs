@@ -73,16 +73,21 @@ STATION_MAP: dict[str, str] = {
     "раковица": "Раковица",
 }
 
-# Контрольные списки days для автосверки (8036 оставлен daily согласно официальному PDF)
+# Точечные исправления опечаток заливки в официальном PDF (по эталону сайта Србијавоз)
+PDF_DAYS_OVERRIDES: dict[str, str] = {
+    "8036": "workdays",
+}
+
+# Контрольные списки days с сайта Србијавоз для автосверки
 EXPECTED_DAILY = [
     "8001", "8002", "8005", "8009", "8010", "8013", "8014", "8016", "8017",
     "8019", "8021", "8022", "8023", "8024", "8025", "8026", "8029", "8030",
-    "8033", "8034", "8036", "8037", "8039", "8040", "8041", "8044", "8045",
-    "8050", "8340",
+    "8033", "8034", "8037", "8039", "8040", "8041", "8044", "8045", "8050",
+    "8340",
 ]
 EXPECTED_WORKDAYS = [
     "8000", "8003", "8004", "8007", "8008", "8011", "8012", "8015", "8020",
-    "8027", "8028", "8031", "8032", "8035", "8042", "8043", "8048",
+    "8027", "8028", "8031", "8032", "8035", "8036", "8042", "8043", "8048",
 ]
 
 TIME_STRICT_RE = re.compile(r"^\d{2}:\d{2}$")
@@ -301,12 +306,12 @@ def parse_pdf(pdf_path: Path) -> tuple[dict[str, dict[str, Any]], dict[str, Any]
             for x_lo, x_hi, cx, train_num in col_bounds:
                 table_trains_list.append(train_num)
 
-                # Определяем days по заливке колонки в теле таблицы
+                # Определяем days по заливке колонки в теле таблицы (с учётом точечных правок PDF)
                 is_workdays = any(
                     r.x0 <= cx <= r.x1 and r.y1 > body_y_low and r.y0 < body_y_high
                     for r in workdays_rects
                 )
-                days = "workdays" if is_workdays else "daily"
+                days = PDF_DAYS_OVERRIDES.get(train_num, "workdays" if is_workdays else "daily")
 
                 raw_stops: list[dict[str, str]] = []
                 for y_lo, y_hi, _ry, _raw_st, norm_st in row_bounds:
