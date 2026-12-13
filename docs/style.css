@@ -34,6 +34,21 @@
   --tomorrow-bg: #e2e8f0;
   --tomorrow-text: #1e293b;
 
+  --suspended-bg: #e2e8f0;
+  --suspended-text: #475569;
+  --suspended-border: #94a3b8;
+
+  --soko-bg: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
+  --soko-text: #ffffff;
+  --ir-bg: rgba(124, 58, 237, 0.12);
+  --ir-text: #6d28d9;
+  --rex-bg: rgba(14, 165, 233, 0.14);
+  --rex-text: #0369a1;
+  --re-bg: #e2e8f0;
+  --re-text: #334155;
+  --res-bg: rgba(245, 158, 11, 0.16);
+  --res-text: #92400e;
+
   --viber-bg: #7360f2;
   --viber-hover: #5e4cd9;
 }
@@ -73,6 +88,21 @@
 
     --tomorrow-bg: #1e293b;
     --tomorrow-text: #cbd5e1;
+
+    --suspended-bg: rgba(148, 163, 184, 0.16);
+    --suspended-text: #cbd5e1;
+    --suspended-border: #64748b;
+
+    --soko-bg: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
+    --soko-text: #ffffff;
+    --ir-bg: rgba(167, 139, 250, 0.2);
+    --ir-text: #ddd6fe;
+    --rex-bg: rgba(56, 189, 248, 0.2);
+    --rex-text: #bae6fd;
+    --re-bg: #1e293b;
+    --re-text: #cbd5e1;
+    --res-bg: rgba(245, 158, 11, 0.22);
+    --res-text: #fcd34d;
   }
 }
 
@@ -110,6 +140,21 @@
 
   --tomorrow-bg: #1e293b;
   --tomorrow-text: #cbd5e1;
+
+  --suspended-bg: rgba(148, 163, 184, 0.16);
+  --suspended-text: #cbd5e1;
+  --suspended-border: #64748b;
+
+  --soko-bg: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
+  --soko-text: #ffffff;
+  --ir-bg: rgba(167, 139, 250, 0.2);
+  --ir-text: #ddd6fe;
+  --rex-bg: rgba(56, 189, 248, 0.2);
+  --rex-text: #bae6fd;
+  --re-bg: #1e293b;
+  --re-text: #cbd5e1;
+  --res-bg: rgba(245, 158, 11, 0.22);
+  --res-text: #fcd34d;
 }
 
 *,
@@ -250,11 +295,10 @@ body {
   color: var(--text-muted);
 }
 
-/* Вкладки режима (BG:VOZ / Soko i Regio) */
+/* Вкладки режима (BG:VOZ / Srbija / Međunarodni) */
 .mode-tabs {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 8px;
+  display: flex;
+  gap: 6px;
   padding: 4px;
   border-radius: 14px;
   background: var(--surface);
@@ -262,15 +306,22 @@ body {
 }
 
 .mode-tab {
+  flex: 1 1 0;
   min-height: 44px;
+  padding: 6px 10px;
   border: none;
   border-radius: 10px;
   background: transparent;
   color: var(--text-muted);
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-weight: 700;
   cursor: pointer;
+  white-space: nowrap;
   transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.mode-tab[hidden] {
+  display: none;
 }
 
 .mode-tab.active {
@@ -305,6 +356,241 @@ body {
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+
+.route-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.route-panel[hidden] {
+  display: none;
+}
+
+/* Комбобокс с живым автодополнением (вкладка Srbija) */
+.combobox {
+  position: relative;
+}
+
+.station-input {
+  width: 100%;
+  min-height: 50px;
+  padding: 11px 40px 11px 14px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-elevated);
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 600;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.station-input::placeholder {
+  color: var(--text-muted);
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.station-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.input-clear-btn {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input-clear-btn[hidden] {
+  display: none;
+}
+
+.input-clear-btn:hover {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.autocomplete-list {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 4px);
+  z-index: 30;
+  max-height: 260px;
+  overflow-y: auto;
+  background: var(--surface);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.18);
+  padding: 4px;
+}
+
+.autocomplete-list[hidden] {
+  display: none;
+}
+
+.autocomplete-item {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.autocomplete-item:hover,
+.autocomplete-item.highlighted {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.autocomplete-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.autocomplete-empty {
+  padding: 12px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* Быстрые чипы популярных станций и недавних маршрутов */
+.chips-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.station-chip,
+.recent-chip {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface-elevated);
+  color: var(--text);
+  font-size: 0.79rem;
+  font-weight: 600;
+  padding: 5px 11px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.station-chip:hover,
+.recent-chip:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.station-chip.active {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .station-chip.active {
+  color: #0b1120;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .station-chip.active {
+    color: #0b1120;
+  }
+}
+
+.recent-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--border);
+}
+
+.recent-wrap[hidden] {
+  display: none;
+}
+
+.recent-label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+/* Переключатель дня (Danas | Sutra | Datum) */
+.date-bar {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.25fr;
+  gap: 6px;
+  padding: 4px;
+  border-radius: 13px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.date-tab {
+  position: relative;
+  min-height: 40px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.date-tab.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.date-picker-tab {
+  overflow: hidden;
+}
+
+.date-picker-input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
 }
 
 .field-group {
@@ -460,6 +746,224 @@ body {
 
 .train-card.status-change {
   border-left-color: var(--change-border);
+}
+
+.train-card.status-suspended {
+  border-left-color: var(--suspended-border);
+  opacity: 0.78;
+}
+
+/* Бейджи типа поезда, классов и бронирования (Srbija) */
+.train-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.type-badge,
+.class-badge,
+.res-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.type-badge.soko {
+  background: var(--soko-bg);
+  color: var(--soko-text);
+}
+
+.type-badge.ic {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.type-badge.ir {
+  background: var(--ir-bg);
+  color: var(--ir-text);
+}
+
+.type-badge.rex {
+  background: var(--rex-bg);
+  color: var(--rex-text);
+}
+
+.type-badge.re {
+  background: var(--re-bg);
+  color: var(--re-text);
+}
+
+.class-badge {
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.res-badge {
+  background: var(--res-bg);
+  color: var(--res-text);
+  font-weight: 700;
+}
+
+.day-offset-pill {
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--delay-text);
+  background: var(--delay-bg);
+  padding: 2px 7px;
+  border-radius: 999px;
+  align-self: center;
+}
+
+.status-badge.suspended {
+  background: var(--suspended-bg);
+  color: var(--suspended-text);
+}
+
+/* Информационный баннер заметок поезда (автобусный подвоз, сезонные окна и т.п.) */
+.train-notes-box {
+  padding: 8px 11px;
+  border-radius: 10px;
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.81rem;
+  line-height: 1.4;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Раскрывающийся спойлер остановок */
+.stops-spoiler {
+  border-top: 1px solid var(--border);
+  padding-top: 8px;
+}
+
+.stops-spoiler summary {
+  list-style: none;
+  cursor: pointer;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  user-select: none;
+}
+
+.stops-spoiler summary::-webkit-details-marker {
+  display: none;
+}
+
+.stops-spoiler summary::after {
+  content: "▾";
+  transition: transform 0.15s ease;
+}
+
+.stops-spoiler[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.stops-timeline {
+  margin: 10px 0 2px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.stop-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 18px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 2px;
+  font-size: 0.83rem;
+  color: var(--text-muted);
+}
+
+.stop-row::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--border);
+}
+
+.stop-row:first-child::before {
+  top: 50%;
+}
+
+.stop-row:last-child::before {
+  bottom: 50%;
+}
+
+.stop-dot {
+  position: relative;
+  z-index: 1;
+  width: 8px;
+  height: 8px;
+  margin-left: 5px;
+  border-radius: 50%;
+  background: var(--border);
+}
+
+.stop-row.in-trip {
+  color: var(--text);
+}
+
+.stop-row.in-trip::before {
+  background: var(--accent);
+}
+
+.stop-row.in-trip .stop-dot {
+  background: var(--accent);
+}
+
+.stop-row.endpoint {
+  font-weight: 800;
+  color: var(--text);
+}
+
+.stop-row.endpoint .stop-dot {
+  width: 10px;
+  height: 10px;
+  margin-left: 4px;
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.stop-time {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.show-all-btn {
+  width: 100%;
+  min-height: 42px;
+  border-radius: 12px;
+  border: 1px dashed var(--border);
+  background: var(--surface);
+  color: var(--accent);
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.show-all-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
 }
 
 .train-top {

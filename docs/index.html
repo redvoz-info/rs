@@ -5,17 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#f3f5f9" media="(prefers-color-scheme: light)">
-  <meta name="description" content="RED VOZ — aktuelni red vožnje BG:VOZ i statusi vozova uživo: otkazivanja, kašnjenja i izmene.">
+  <meta name="description" content="RED VOZ — brza provera reda vožnje vozova u Srbiji (BG:VOZ, Soko, Regio), otkazivanja i kašnjenja u realnom vremenu. Nezavisni servis za putnike.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="RED VOZ • Red vožnje BG:VOZ uživo">
-  <meta property="og:description" content="Aktuelni red vožnje BG:VOZ i statusi vozova uživo.">
+  <meta property="og:title" content="RED VOZ • Red vožnje vozova u Srbiji uživo">
+  <meta property="og:description" content="BG:VOZ, Soko i Regio polasci, otkazani vozovi (❌), kašnjenja (⏳) i zamene autobusom (🚌) u realnom vremenu. Nezavisni informativni servis.">
   <meta property="og:url" content="https://redvoz-info.github.io/rs/">
   <meta property="og:locale" content="sr_RS">
   <meta property="og:image" content="https://redvoz-info.github.io/rs/og-preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <title>RED VOZ • Red vožnje BG:VOZ uživo</title>
+  <title>RED VOZ • Red vožnje uživo (BG:VOZ, Soko, Regio)</title>
   <link rel="icon" type="image/png" href="logo.png">
   <link rel="apple-touch-icon" sizes="512x512" href="icon-512.png">
   <link rel="stylesheet" href="style.css">
@@ -28,7 +28,7 @@
           <img src="logo.png" alt="RED VOZ" class="brand-logo">
           <div class="brand-text">
             <h1>RED VOZ</h1>
-            <p class="subtitle">Aktuelni red vožnje BG:VOZ i statusi vozova uživo</p>
+            <p class="subtitle">Aktuelni red vožnje (BG:VOZ, Soko, Regio) i statusi uživo</p>
           </div>
         </div>
         <button
@@ -50,36 +50,122 @@
         <div class="day-pill" id="dayTypeBadge">—</div>
       </div>
 
-      <nav id="modeTabs" class="mode-tabs" aria-label="Izbor sistema" hidden>
-        <button type="button" class="mode-tab active" data-mode="bg">BG:VOZ</button>
-        <button type="button" class="mode-tab" data-mode="sr">Soko i Regio</button>
+      <nav id="modeTabs" class="mode-tabs" aria-label="Izbor sistema">
+        <button type="button" class="mode-tab active" data-mode="bg">🚆 BG:VOZ</button>
+        <button type="button" class="mode-tab" data-mode="sr">⚡ Srbija</button>
+        <button type="button" class="mode-tab" data-mode="intl" id="intlTab" hidden>🌍 Međunarodni</button>
       </nav>
     </header>
 
     <main class="app-main">
+      <!-- Панель выбора маршрута: BG:VOZ (2 клика) и Srbija (умный поиск) -->
       <section class="route-card" aria-label="Izbor relacije">
-        <div class="field-group">
-          <label for="fromSelect" class="field-label">Polazak (Od)</label>
-          <div class="select-wrap">
-            <select id="fromSelect" class="station-select" aria-label="Stanica polaska"></select>
+        <div id="bgRoutePanel" class="route-panel">
+          <div class="field-group">
+            <label for="fromSelect" class="field-label">Polazak (Od)</label>
+            <div class="select-wrap">
+              <select id="fromSelect" class="station-select" aria-label="Stanica polaska"></select>
+            </div>
+          </div>
+
+          <div class="swap-row">
+            <button id="swapBtn" type="button" class="swap-btn">
+              <span aria-hidden="true">⇄</span> Obrni smer
+            </button>
+          </div>
+
+          <div class="field-group">
+            <label for="toSelect" class="field-label">Dolazak (Do)</label>
+            <div class="select-wrap">
+              <select id="toSelect" class="station-select" aria-label="Stanica dolaska"></select>
+            </div>
           </div>
         </div>
 
-        <div class="swap-row">
-          <button id="swapBtn" type="button" class="swap-btn">
-            <span aria-hidden="true">⇄</span> Obrni smer
-          </button>
-        </div>
+        <div id="srRoutePanel" class="route-panel" hidden>
+          <div class="field-group">
+            <label for="srFromInput" class="field-label">Polazak (Od)</label>
+            <div class="combobox" id="srFromBox">
+              <input
+                id="srFromInput"
+                class="station-input"
+                type="text"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="Unesite stanicu polaska (npr. Beograd, Niš)…"
+                aria-label="Stanica polaska u Srbiji"
+                aria-autocomplete="list"
+                aria-controls="srFromDropdown"
+                aria-expanded="false"
+              >
+              <button
+                id="srFromClear"
+                type="button"
+                class="input-clear-btn"
+                aria-label="Obriši polazak"
+                hidden
+              >✕</button>
+              <div id="srFromDropdown" class="autocomplete-list" role="listbox" hidden></div>
+            </div>
+            <div id="popularChips" class="chips-row" aria-label="Popularne stanice"></div>
+          </div>
 
-        <div class="field-group">
-          <label for="toSelect" class="field-label">Dolazak (Do)</label>
-          <div class="select-wrap">
-            <select id="toSelect" class="station-select" aria-label="Stanica dolaska"></select>
+          <div class="swap-row">
+            <button id="srSwapBtn" type="button" class="swap-btn">
+              <span aria-hidden="true">⇄</span> Obrni smer
+            </button>
+          </div>
+
+          <div class="field-group">
+            <label for="srToInput" class="field-label">Dolazak (Do)</label>
+            <div class="combobox" id="srToBox">
+              <input
+                id="srToInput"
+                class="station-input"
+                type="text"
+                autocomplete="off"
+                spellcheck="false"
+                placeholder="Unesite stanicu dolaska…"
+                aria-label="Stanica dolaska u Srbiji"
+                aria-autocomplete="list"
+                aria-controls="srToDropdown"
+                aria-expanded="false"
+              >
+              <button
+                id="srToClear"
+                type="button"
+                class="input-clear-btn"
+                aria-label="Obriši dolazak"
+                hidden
+              >✕</button>
+              <div id="srToDropdown" class="autocomplete-list" role="listbox" hidden></div>
+            </div>
+          </div>
+
+          <div id="recentRoutesWrap" class="recent-wrap" hidden>
+            <span class="recent-label">Nedavne relacije:</span>
+            <div id="recentRoutes" class="chips-row"></div>
           </div>
         </div>
       </section>
 
       <section class="results-section" aria-label="Naredni polasci">
+        <div id="dateBar" class="date-bar" role="group" aria-label="Izbor datuma">
+          <button type="button" class="date-tab active" data-date-mode="today">Danas</button>
+          <button type="button" class="date-tab" data-date-mode="tomorrow">Sutra</button>
+          <label class="date-tab date-picker-tab" for="datePicker">
+            <span id="datePickerLabel">📅 Datum</span>
+            <input
+              id="datePicker"
+              class="date-picker-input"
+              type="date"
+              min="2026-12-13"
+              max="2027-12-11"
+              aria-label="Izaberi datum"
+            >
+          </label>
+        </div>
+
         <div class="results-header">
           <h2 id="routeHeading" class="results-title">Naredni polasci</h2>
           <span id="resultsCount" class="results-count"></span>

@@ -23,8 +23,13 @@ STATE_FILE = "seen_news.json"
 
 SCHEDULE_FILES = (
     os.path.join("data", "schedule", "bg_voz.json"),
+    os.path.join("data", "schedule", "serbia.json"),
     os.path.join("data", "schedule", "soko_regio.json"),
 )
+
+# Контекстные регулярки для безопасного извлечения 3-5-значных номеров поездов
+TRAIN_NUM_RU_RE = re.compile(r"№\s*(\d{3,5})\b")
+TRAIN_NUM_SR_RE = re.compile(r"(?:voz(?:a|ova)?\s*br\.?|br\.)\s*(\d{3,5})\b", re.IGNORECASE)
 
 STATUS_DIR = os.path.join("data", "status")
 STATUS_FILES = {
@@ -229,21 +234,52 @@ def cyr_to_lat(text: str) -> str:
 
 
 def _strip_dates_and_times(text: str) -> str:
-    # Убираем даты (Д.М.ГГ / Д.М.ГГГГ), время (ЧЧ:ММ) и годы, чтобы не путать их с номерами поездов
+    # Убираем даты (Д.М.ГГ / Д.М.ГГГГ), время (ЧЧ:ММ), годы и минуты задержки, чтобы не путать их с номерами поездов
     cleaned = re.sub(r"\b\d{1,2}\.\d{1,2}\.\d{2,4}\.?", " ", text)
     cleaned = re.sub(r"\b\d{1,2}:\d{2}\b", " ", cleaned)
     cleaned = re.sub(r"\b20\d{2}\.?\s*(?:god\w*|г\.?|год\w*)", " ", cleaned, flags=re.IGNORECASE)
+    cleaned = re.sub(r"\b\d{1,3}\s*(?:min\w*|мин\w*|sat\w*|час\w*)", " ", cleaned, flags=re.IGNORECASE)
     return cleaned
 
 
+def extract_train_numbers_from_text(ru_text: str = "", serbian_text: str = "") -> list[str]:
+    # Извлекаем 3-5-значные номера поездов строго по контексту (сначала из ru_text, затем fallback по сербскому тексту)
+    found: list[str] = []
+    seen_nums: set[str] = set()
+
+    if ru_text:
+        cleaned_ru = _strip_dates_and_times(ru_text)
+        for num in TRAIN_NUM_RU_RE.findall(cleaned_ru):
+            if 2020 <= int(num) <= 2039:
+                continue
+            if num not in seen_nums:
+                found.append(num)
+                seen_nums.add(num)
+
+    if not found and serbian_text:
+        cleaned_sr = _strip_dates_and_times(serbian_text)
+        for num in TRAIN_NUM_SR_RE.findall(cleaned_sr):
+            if 2020 <= int(num) <= 2039:
+                continue
+            if num not in seen_nums:
+                found.append(num)
+                seen_nums.add(num)
+
+    return found
+
+
 def extract_matched_trains(serbian_text: str, schedule_data: dict[str, dict[str, str]]) -> list[str]:
-    # Детерминированно находим номера поездов из локального справочника расписаний
+    # Детерминированно находим 3-5-значные номера поездов из локального справочника расписаний
     if not schedule_data:
         return []
     cleaned = _strip_dates_and_times(serbian_text)
     matched: list[str] = []
     seen_nums: set[str] = set()
-    for num in re.findall(r"\b\d{2,5}\b", cleaned):
+    # Сначала контекстные совпадения (voz br. / br.), затем остальные 3-5-значные числа из справочника
+    candidates = TRAIN_NUM_SR_RE.findall(cleaned) + re.findall(r"\b\d{3,5}\b", cleaned)
+    for num in candidates:
+        if 2020 <= int(num) <= 2039 and num not in schedule_data:
+            continue
         if num in schedule_data and num not in seen_nums:
             matched.append(num)
             seen_nums.add(num)
@@ -451,7 +487,7 @@ def normalize_analysis(
     for entry in raw_trains:
         if not isinstance(entry, dict):
             continue
-        num_match = re.search(r"\d{2,5}", str(entry.get("number", "")))
+        num_match = re.search(r"\b\d{3,5}\b", str(entry.get("number", "")))
         if not num_match:
             continue
         num = num_match.group(0)
@@ -654,9 +690,20 @@ def rotate_status_files(now: datetime | None = None):
             print(f"Ротация статусов: обновлён {filepath}")
 
 
-def update_train_statuses(analysis: dict, now: datetime | None = None):
-    # Записываем статусы поездов напрямую из структурированного JSON (поддерживаются смешанные новости)
-    trains = analysis.get("trains") or []
+def update_train_statuses(
+    analysis: dict,
+    now: datetime | None = None,
+    ru_text: str = "",
+    serbian_text: str = "",
+):
+    # Записываем статусы поездов из структурированного JSON с безопасным контекстным fallback для 3-5-значных номеров
+    trains = list(analysis.get("trains") or [])
+    if not trains and (ru_text or serbian_text):
+        fallback_status = analysis.get("general_status", "change")
+        if fallback_status in STATUS_FILES:
+            for num in extract_train_numbers_from_text(ru_text=ru_text, serbian_text=serbian_text):
+                trains.append({"number": num, "status": fallback_status, "note_ru": ""})
+
     if not trains:
         print("Номера поездов не найдены, пропуск записи статуса.")
         return
@@ -675,13 +722,14 @@ def update_train_statuses(analysis: dict, now: datetime | None = None):
     if not valid_dates:
         return
 
-    # Группируем поезда по целевому файлу статуса
+    # Группируем поезда по целевому файлу статуса (принимаем только валидные 3-5-значные номера)
     per_status: dict[str, dict[str, str]] = {}
     for train in trains:
         st = train.get("status")
-        if st not in STATUS_FILES:
+        num = str(train.get("number", "")).strip()
+        if st not in STATUS_FILES or not re.fullmatch(r"\d{3,5}", num):
             continue
-        per_status.setdefault(st, {})[train["number"]] = train.get("note_ru", "")
+        per_status.setdefault(st, {})[num] = train.get("note_ru", "")
 
     for st, trains_map in per_status.items():
         target_file = STATUS_FILES[st]
@@ -724,8 +772,8 @@ def main():
             print(f"Пропуск новости ID {item['id']} из-за сбоя Gemini API: {exc}")
             continue
 
-        update_train_statuses(analysis, now=now)
         ru_text, sr_text = format_messages(analysis)
+        update_train_statuses(analysis, now=now, ru_text=ru_text, serbian_text=item["text"])
 
         tg_ok = False
         if ru_text:
