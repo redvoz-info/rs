@@ -1,0 +1,9 @@
+{
+  "Вуков споменик": {
+    "status": "closed",
+    "reason_ru": "Станция временно закрыта для посадки и высадки пассажиров (не работают эскалаторы)",
+    "reason_sr": "Stanica je privremeno zatvorena za prijem i otpremu putnika (kvar eskalatora)",
+    "since": "2026-12-25",
+    "until": null
+  }
+}

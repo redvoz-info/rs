@@ -15,6 +15,7 @@
     delays: "status/delays.json",
     replacements: "status/replacements.json",
     changes: "status/changes.json",
+    station_closures: "status/station_closures.json",
   };
 
   // Приоритетный порядок станций БГ:ВОЗ по ходу веток (график 2026/2027)
@@ -137,6 +138,7 @@
       delays: {},
       replacements: {},
       changes: {},
+      station_closures: {},
     },
     recentSrRoutes: [],
     autocompleteHighlight: {
@@ -176,6 +178,7 @@
     routeHeading: document.getElementById("routeHeading"),
     resultsCount: document.getElementById("resultsCount"),
     statusBanner: document.getElementById("statusBanner"),
+    stationClosureBanner: document.getElementById("stationClosureBanner"),
     trainsList: document.getElementById("trainsList"),
     refreshBtn: document.getElementById("refreshBtn"),
     refreshLabel: document.getElementById("refreshLabel"),
@@ -240,6 +243,33 @@
     const meta = state.stations[cyrKey];
     if (meta && meta.lat) return meta.lat;
     return cyrToLat(cyrKey);
+  }
+
+  /**
+   * Возвращает объект временного закрытия станции на дату dateStr или null, если станция открыта.
+   */
+  function getStationClosure(stationCyr, dateStr) {
+    if (!stationCyr) return null;
+    const closures = state.statuses.station_closures || {};
+    const info = closures[stationCyr];
+    if (!info || typeof info !== "object" || info.status !== "closed") {
+      return null;
+    }
+    const targetDate = dateStr || getEffectiveDate(getBelgradeNow());
+    if (info.since && targetDate < String(info.since)) {
+      return null;
+    }
+    if (info.until && targetDate > String(info.until)) {
+      return null;
+    }
+    return info;
+  }
+
+  /**
+   * Форматирует отображаемое название станции в списках/чипах: префикс «🚫 » только для закрытых.
+   */
+  function formatStationLabel(stationCyr, labelText, dateStr) {
+    return getStationClosure(stationCyr, dateStr) ? `🚫 ${labelText}` : labelText;
   }
 
   function formatStatusReason(rawText) {
@@ -866,12 +896,13 @@
   // === ПАНЕЛЬ BG:VOZ (2-кликовый select) ===
   function populateBgFromSelect(preferredFrom) {
     const stations = getOrderedBgStations(state.schedules.bg);
+    const targetDate = getEffectiveDate(getBelgradeNow());
     els.fromSelect.innerHTML = "";
 
     for (const station of stations) {
       const opt = document.createElement("option");
       opt.value = station;
-      opt.textContent = cyrToLat(station);
+      opt.textContent = formatStationLabel(station, cyrToLat(station), targetDate);
       els.fromSelect.appendChild(opt);
     }
 
@@ -889,12 +920,13 @@
     const allOrdered = getOrderedBgStations(state.schedules.bg);
     const reachable = getReachableDestinations(state.schedules.bg, state.bg.from);
     const destStations = allOrdered.filter((st) => reachable.has(st));
+    const targetDate = getEffectiveDate(getBelgradeNow());
 
     els.toSelect.innerHTML = "";
     for (const station of destStations) {
       const opt = document.createElement("option");
       opt.value = station;
-      opt.textContent = cyrToLat(station);
+      opt.textContent = formatStationLabel(station, cyrToLat(station), targetDate);
       els.toSelect.appendChild(opt);
     }
 
@@ -910,10 +942,27 @@
     els.toSelect.value = state.bg.to;
   }
 
+  /**
+   * Обновляет подписи станций в селектах/чипах (нужно при смене даты или обновлении статусов).
+   */
+  function refreshStationLabels() {
+    const targetDate = getEffectiveDate(getBelgradeNow());
+    for (const selectEl of [els.fromSelect, els.toSelect]) {
+      for (const opt of selectEl.options) {
+        opt.textContent = formatStationLabel(opt.value, cyrToLat(opt.value), targetDate);
+      }
+    }
+    if (state.loaded.sr || state.loaded.intl) {
+      renderPopularChips();
+      renderRecentRoutes();
+    }
+  }
+
   // === ПАНЕЛЬ SRBIJA (автодополнение + популярные чипы + недавние маршруты) ===
   function renderPopularChips() {
     els.popularChips.innerHTML = "";
     const route = getModeRoute();
+    const targetDate = getEffectiveDate(getBelgradeNow());
     const availableKeys = new Set(state.stationIndex.map((s) => s.cyr));
     const chipsList = POPULAR_CHIP_ORDER.filter((cyr) => availableKeys.has(cyr));
 
@@ -923,7 +972,8 @@
       btn.className = "station-chip";
       if (route.from === cyr) btn.classList.add("active");
       const lat = getStationLat(cyr);
-      btn.textContent = lat === "Pančevo Glavna" ? "Pančevo" : lat;
+      const shortLabel = lat === "Pančevo Glavna" ? "Pančevo" : lat;
+      btn.textContent = formatStationLabel(cyr, shortLabel, targetDate);
       btn.title = lat;
       btn.addEventListener("click", () => {
         selectSrFrom(cyr);
@@ -941,12 +991,15 @@
 
     els.recentRoutesWrap.hidden = false;
     els.recentRoutes.innerHTML = "";
+    const targetDate = getEffectiveDate(getBelgradeNow());
 
     for (const item of state.recentSrRoutes) {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "recent-chip";
-      btn.textContent = `${getStationLat(item.from)} → ${getStationLat(item.to)}`;
+      const fromText = formatStationLabel(item.from, getStationLat(item.from), targetDate);
+      const toText = formatStationLabel(item.to, getStationLat(item.to), targetDate);
+      btn.textContent = `${fromText} → ${toText}`;
       btn.addEventListener("click", () => {
         state.sr.from = item.from;
         state.sr.to = item.to;
@@ -1006,6 +1059,7 @@
           : "Stanica nije pronađena.";
       dd.appendChild(empty);
     } else {
+      const targetDate = getEffectiveDate(getBelgradeNow());
       for (let i = 0; i < matches.length; i += 1) {
         const st = matches[i];
         const btn = document.createElement("button");
@@ -1015,7 +1069,7 @@
         btn.dataset.cyr = st.cyr;
 
         const nameSpan = document.createElement("span");
-        nameSpan.textContent = st.lat;
+        nameSpan.textContent = formatStationLabel(st.cyr, st.lat, targetDate);
         btn.appendChild(nameSpan);
 
         if (st.popular) {
@@ -1164,7 +1218,13 @@
       dot.className = "stop-dot";
 
       const name = document.createElement("span");
-      name.textContent = getStationLat(st.station);
+      const stopClosure = getStationClosure(st.station, train.serviceDate);
+      if (stopClosure) {
+        li.classList.add("stop-closed");
+        name.textContent = `🚫 ${getStationLat(st.station)}`;
+      } else {
+        name.textContent = getStationLat(st.station);
+      }
 
       const tm = document.createElement("span");
       tm.className = "stop-time";
@@ -1180,12 +1240,50 @@
     return details;
   }
 
-  function renderTrainCard(train, isRichMode) {
+  function renderStationClosureBanner(route, targetDate) {
+    const items = [];
+    const seenStations = new Set();
+
+    for (const stationCyr of [route.from, route.to]) {
+      if (!stationCyr || seenStations.has(stationCyr)) continue;
+      seenStations.add(stationCyr);
+      const closure = getStationClosure(stationCyr, targetDate);
+      if (!closure) continue;
+      const stationName = getStationLat(stationCyr);
+      const reasonSr = String(closure.reason_sr || "").trim();
+      const text = reasonSr
+        ? `🚫 Stanica ${stationName} je privremeno zatvorena — ${reasonSr}`
+        : `🚫 Stanica ${stationName} je privremeno zatvorena`;
+      items.push(text);
+    }
+
+    if (items.length === 0) {
+      els.stationClosureBanner.hidden = true;
+      els.stationClosureBanner.innerHTML = "";
+      return;
+    }
+
+    els.stationClosureBanner.innerHTML = "";
+    for (const line of items) {
+      const div = document.createElement("div");
+      div.textContent = line;
+      els.stationClosureBanner.appendChild(div);
+    }
+    els.stationClosureBanner.hidden = false;
+  }
+
+  function renderTrainCard(train, isRichMode, route) {
     const statuses = getTrainStatuses(train.trainNum, train.serviceDate, train.depMin, train.suspended);
     const primaryCss = statuses[0].css;
+    const hasClosedEndpoint = Boolean(
+      getStationClosure(route.from, train.serviceDate) ||
+        getStationClosure(route.to, train.serviceDate)
+    );
 
     const card = document.createElement("article");
-    card.className = `train-card status-${primaryCss}`;
+    card.className = hasClosedEndpoint
+      ? `train-card status-${primaryCss} has-station-closed`
+      : `train-card status-${primaryCss}`;
 
     // Для Srbija / Međunarodni: шапка с бейджами типа, классов, номера и брони
     if (isRichMode) {
@@ -1282,6 +1380,15 @@
     const statusList = document.createElement("div");
     statusList.className = "status-list";
 
+    if (hasClosedEndpoint) {
+      const closedBadge = document.createElement("div");
+      closedBadge.className = "status-badge station-closed";
+      const closedLabel = document.createElement("span");
+      closedLabel.textContent = "🚫 STANICA ZATVORENA";
+      closedBadge.appendChild(closedLabel);
+      statusList.appendChild(closedBadge);
+    }
+
     for (const st of statuses) {
       const badge = document.createElement("div");
       badge.className = `status-badge ${st.css}`;
@@ -1339,6 +1446,8 @@
     const isRichMode = state.mode !== "bg";
 
     if (state.mode === "sr" && !state.loaded.sr) {
+      els.stationClosureBanner.hidden = true;
+      els.stationClosureBanner.innerHTML = "";
       els.routeHeading.textContent = "Srbija — učitavanje";
       els.resultsCount.textContent = "";
       els.trainsList.innerHTML = '<div class="empty-card">Učitavanje reda vožnje za Srbiju…</div>';
@@ -1346,6 +1455,8 @@
     }
 
     if (!route.from || !route.to) {
+      els.stationClosureBanner.hidden = true;
+      els.stationClosureBanner.innerHTML = "";
       els.routeHeading.textContent = "Naredni polasci";
       els.resultsCount.textContent = "";
       els.trainsList.innerHTML =
@@ -1356,6 +1467,7 @@
     const targetDate = getEffectiveDate(nowInfo);
     const isTodayMode = state.dateMode === "today";
 
+    renderStationClosureBanner(route, targetDate);
     els.routeHeading.textContent = `${getStationLat(route.from)} → ${getStationLat(route.to)}`;
     const { trains, hiddenEarlierCount } = findTrainsForRoute(
       schedule,
@@ -1384,6 +1496,7 @@
         tomBtn.addEventListener("click", () => {
           state.dateMode = "tomorrow";
           state.showAllTodaySr = false;
+          refreshStationLabels();
           renderTrains();
         });
         els.trainsList.appendChild(tomBtn);
@@ -1419,7 +1532,7 @@
     }
 
     for (const train of trains) {
-      els.trainsList.appendChild(renderTrainCard(train, isRichMode));
+      els.trainsList.appendChild(renderTrainCard(train, isRichMode, route));
     }
   }
 
@@ -1535,14 +1648,16 @@
     els.refreshLabel.textContent = "Osvežavanje…";
 
     try {
-      const [bgVoz, holidays, cancellations, delays, replacements, changes] = await Promise.all([
-        fetchJsonWithFallback(DATA_PATHS.bg_voz),
-        fetchJsonWithFallback(DATA_PATHS.holidays).catch(() => null),
-        fetchJsonWithFallback(DATA_PATHS.cancellations).catch(() => ({})),
-        fetchJsonWithFallback(DATA_PATHS.delays).catch(() => ({})),
-        fetchJsonWithFallback(DATA_PATHS.replacements).catch(() => ({})),
-        fetchJsonWithFallback(DATA_PATHS.changes).catch(() => ({})),
-      ]);
+      const [bgVoz, holidays, cancellations, delays, replacements, changes, stationClosures] =
+        await Promise.all([
+          fetchJsonWithFallback(DATA_PATHS.bg_voz),
+          fetchJsonWithFallback(DATA_PATHS.holidays).catch(() => null),
+          fetchJsonWithFallback(DATA_PATHS.cancellations).catch(() => ({})),
+          fetchJsonWithFallback(DATA_PATHS.delays).catch(() => ({})),
+          fetchJsonWithFallback(DATA_PATHS.replacements).catch(() => ({})),
+          fetchJsonWithFallback(DATA_PATHS.changes).catch(() => ({})),
+          fetchJsonWithFallback(DATA_PATHS.station_closures).catch(() => ({})),
+        ]);
 
       state.schedules.bg = bgVoz;
       state.loaded.bg = true;
@@ -1551,6 +1666,7 @@
       state.statuses.delays = delays;
       state.statuses.replacements = replacements;
       state.statuses.changes = changes;
+      state.statuses.station_closures = stationClosures;
 
       if (!isInitial && state.loaded.sr) {
         await ensureSerbiaLoaded(true);
@@ -1585,6 +1701,7 @@
         checkInternationalAvailability();
       } else {
         renderModeTabs();
+        refreshStationLabels();
       }
 
       renderTrains();
@@ -1769,6 +1886,7 @@
       if (!btn) return;
       state.dateMode = btn.dataset.dateMode;
       state.showAllTodaySr = false;
+      refreshStationLabels();
       renderTrains();
     });
 
@@ -1784,6 +1902,7 @@
         state.dateMode = "custom";
       }
       state.showAllTodaySr = false;
+      refreshStationLabels();
       renderTrains();
     });
 

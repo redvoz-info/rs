@@ -31,6 +31,10 @@
   --change-text: #854d0e;
   --change-border: #eab308;
 
+  --station-closed-bg: #fee2e2;
+  --station-closed-text: #991b1b;
+  --station-closed-border: #dc2626;
+
   --tomorrow-bg: #e2e8f0;
   --tomorrow-text: #1e293b;
 
@@ -86,6 +90,10 @@
     --change-text: #fde047;
     --change-border: #eab308;
 
+    --station-closed-bg: rgba(220, 38, 38, 0.22);
+    --station-closed-text: #fca5a5;
+    --station-closed-border: #ef4444;
+
     --tomorrow-bg: #1e293b;
     --tomorrow-text: #cbd5e1;
 
@@ -137,6 +145,10 @@
   --change-bg: rgba(234, 179, 8, 0.2);
   --change-text: #fde047;
   --change-border: #eab308;
+
+  --station-closed-bg: rgba(220, 38, 38, 0.22);
+  --station-closed-text: #fca5a5;
+  --station-closed-border: #ef4444;
 
   --tomorrow-bg: #1e293b;
   --tomorrow-text: #cbd5e1;
@@ -713,6 +725,25 @@ body {
   font-weight: 600;
 }
 
+/* Предупреждающий баннер о временно закрытой станции */
+.station-closure-banner {
+  padding: 11px 14px;
+  border-radius: 12px;
+  background: var(--station-closed-bg);
+  color: var(--station-closed-text);
+  border: 1px solid var(--station-closed-border);
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.4;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.station-closure-banner[hidden] {
+  display: none;
+}
+
 .trains-list {
   display: flex;
   flex-direction: column;
@@ -751,6 +782,10 @@ body {
 .train-card.status-suspended {
   border-left-color: var(--suspended-border);
   opacity: 0.78;
+}
+
+.train-card.status-ok.has-station-closed {
+  border-left-color: var(--station-closed-border);
 }
 
 /* Бейджи типа поезда, классов и бронирования (Srbija) */
@@ -943,6 +978,15 @@ body {
   box-shadow: 0 0 0 3px var(--accent-soft);
 }
 
+.stop-row.stop-closed {
+  color: var(--station-closed-text);
+  font-weight: 700;
+}
+
+.stop-row.stop-closed .stop-dot {
+  background: var(--station-closed-border);
+}
+
 .stop-time {
   font-variant-numeric: tabular-nums;
   font-weight: 600;
@@ -1080,6 +1124,12 @@ body {
 .status-badge.change {
   background: var(--change-bg);
   color: var(--change-text);
+}
+
+.status-badge.station-closed {
+  background: var(--station-closed-bg);
+  color: var(--station-closed-text);
+  border: 1px solid var(--station-closed-border);
 }
 
 .status-detail {

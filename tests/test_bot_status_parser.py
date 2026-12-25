@@ -94,6 +94,131 @@ class TestBotStatusParser(unittest.TestCase):
             self.assertEqual(delays["2026-12-14"], {"540": "+25 мин", "3402": ""})
             self.assertEqual(cancels["2026-12-14"], {"611": "", "8025": ""})
 
+    def test_station_closure_and_reopen_vukov_spomenik(self) -> None:
+        """Закрытие и последующее открытие станции «Вуков споменик» (кириллица, латиница, падежи)."""
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            closures_path = os.path.join(tmp_dir, "station_closures.json")
+            now = datetime(2026, 12, 25, 13, 0, tzinfo=bot.TIMEZONE)
+
+            with mock.patch.object(bot, "STATION_CLOSURES_FILE", closures_path):
+                closed = bot.update_station_closures(
+                    ru_text=(
+                        "🚫 СТАНЦИЯ ЗАКРЫТА: Вуков споменик — Станция временно закрыта "
+                        "для посадки и высадки пассажиров (не работают эскалаторы)"
+                    ),
+                    sr_text=(
+                        "🚫 STANICA ZATVORENA: Vukov spomenik — Stanica je privremeno zatvorena "
+                        "za prijem i otpremu putnika (kvar eskalatora)"
+                    ),
+                    raw_serbian_text=(
+                        "Zbog kvara eskalatora, vozovi BG:VOZA na relaciji Batajnica — Ovča "
+                        "prolaze bez zaustavljanja kroz stajalište Vukov spomenik do daljeg."
+                    ),
+                    now=now,
+                )
+                self.assertEqual(closed, ["Вуков споменик"])
+
+                saved = json.loads(Path(closures_path).read_text(encoding="utf-8"))
+                self.assertIn("Вуков споменик", saved)
+                self.assertEqual(saved["Вуков споменик"]["status"], "closed")
+                self.assertEqual(saved["Вуков споменик"]["since"], "2026-12-25")
+                self.assertIsNone(saved["Вуков споменик"]["until"])
+                # Убеждаемся, что станции маршрута (Батайница/Овча) не попали в закрытия
+                self.assertEqual(list(saved.keys()), ["Вуков споменик"])
+
+                # 2-дневная ротация через 10 дней НЕ удаляет бессрочное закрытие (until=None)
+                later = datetime(2027, 1, 5, 10, 0, tzinfo=bot.TIMEZONE)
+                bot.cleanup_expired_station_closures(now=later)
+                still_closed = json.loads(Path(closures_path).read_text(encoding="utf-8"))
+                self.assertIn("Вуков споменик", still_closed)
+
+                # Открытие станции с упоминанием в косвенном падеже
+                reopened = bot.update_station_closures(
+                    ru_text="✅ СТАНЦИЯ ОТКРЫТА: на станции Вуковог споменика снова работают эскалаторы",
+                    sr_text="✅ STANICA OTVORENA: u stajalištu Vukovom spomeniku ponovo staju vozovi",
+                    raw_serbian_text="Vozovi ponovo staju u stajalištu Vukov spomenik.",
+                    now=later,
+                )
+                self.assertEqual(reopened, ["Вуков споменик"])
+                after_open = json.loads(Path(closures_path).read_text(encoding="utf-8"))
+                self.assertEqual(after_open, {})
+
+    def test_station_closure_until_and_aliases_and_bgvoz_stations(self) -> None:
+        """Проверка конечной даты until, автоудаления при until < today, алиасов и станций bg_voz.json."""
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            closures_path = os.path.join(tmp_dir, "station_closures.json")
+            day1 = datetime(2026, 12, 25, 10, 0, tzinfo=bot.TIMEZONE)
+
+            with mock.patch.object(bot, "STATION_CLOSURES_FILE", closures_path):
+                # Алиас «Прокоп» -> «Београд Центар» с датой окончания
+                closed_prokop = bot.update_station_closures(
+                    ru_text="🚫 СТАНЦИЯ ЗАКРЫТА: Прокоп — ремонт платформы до 28.12.2026",
+                    sr_text="🚫 STANICA ZATVORENA: Prokop — radovi na peronu do 28.12.2026.",
+                    raw_serbian_text="Radovi u stanici Prokop do 28.12.2026.",
+                    now=day1,
+                )
+                self.assertEqual(closed_prokop, ["Београд Центар"])
+
+                # Станция из bg_voz.json, которой нет в stations.json («Крњача мост»)
+                closed_bg = bot.update_station_closures(
+                    ru_text="🚫 СТАНЦИЯ ЗАКРЫТА: Крняча мост — технические работы",
+                    sr_text="🚫 STANICA ZATVORENA: Krnjača most — tehnički radovi",
+                    raw_serbian_text="Stajalište Krnjača most je privremeno zatvoreno.",
+                    now=day1,
+                )
+                self.assertEqual(closed_bg, ["Крњача мост"])
+
+                data = json.loads(Path(closures_path).read_text(encoding="utf-8"))
+                self.assertEqual(data["Београд Центар"]["until"], "2026-12-28")
+                self.assertIsNone(data["Крњача мост"]["until"])
+
+                # В день until (2026-12-28) запись ещё активна
+                bot.cleanup_expired_station_closures(now=datetime(2026, 12, 28, 12, 0, tzinfo=bot.TIMEZONE))
+                data_on_day = json.loads(Path(closures_path).read_text(encoding="utf-8"))
+                self.assertIn("Београд Центар", data_on_day)
+
+                # На следующий день (2026-12-29 > 2026-12-28) запись с until удаляется, а бессрочная остаётся
+                bot.cleanup_expired_station_closures(now=datetime(2026, 12, 29, 8, 0, tzinfo=bot.TIMEZONE))
+                data_after = json.loads(Path(closures_path).read_text(encoding="utf-8"))
+                self.assertNotIn("Београд Центар", data_after)
+                self.assertIn("Крњача мост", data_after)
+
+    def test_format_messages_station_closure_and_reopen_prefixes(self) -> None:
+        """format_messages формирует строгие префиксы для закрытия и открытия станций."""
+        closed_analysis = bot.normalize_analysis(
+            {
+                "date_start": "2026-12-25",
+                "date_end": "2026-12-25",
+                "trains": [],
+                "general_status": "station_closed",
+                "general_ru": "🚫 СТАНЦИЯ ЗАКРЫТА: Вуков споменик — не работают эскалаторы",
+                "general_sr": "🚫 STANICA ZATVORENA: Vukov spomenik — kvar eskalatora",
+            },
+            "2026-12-25",
+            [],
+            {},
+        )
+        ru_c, sr_c = bot.format_messages(closed_analysis)
+        self.assertTrue(ru_c.startswith("🚫 СТАНЦИЯ ЗАКРЫТА:"))
+        self.assertTrue(sr_c.startswith("🚫 STANICA ZATVORENA:"))
+
+        opened_analysis = bot.normalize_analysis(
+            {
+                "date_start": "2026-12-26",
+                "date_end": "2026-12-26",
+                "trains": [],
+                "general_status": "station_opened",
+                "general_ru": "✅ СТАНЦИЯ ОТКРЫТА: Вуков споменик — работа эскалаторов восстановлена",
+                "general_sr": "✅ STANICA OTVORENA: Vukov spomenik — eskalatori ponovo rade",
+            },
+            "2026-12-26",
+            [],
+            {},
+        )
+        ru_o, sr_o = bot.format_messages(opened_analysis)
+        self.assertTrue(ru_o.startswith("✅ СТАНЦИЯ ОТКРЫТА:"))
+        self.assertTrue(sr_o.startswith("✅ STANICA OTVORENA:"))
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
